@@ -89,3 +89,20 @@ img, video, svg { display: block; max-width: 100%; }
 @media (prefers-reduced-motion: reduce) {
   * { animation-duration: .01ms !important; transition-duration: .01ms !important; }
 }
+
+/* Top marquee: two identical tracks, slide one full width, loop. */
+.marquee { overflow: hidden; mask-image: linear-gradient(90deg, transparent, #000 6%, #000 94%, transparent); }
+.marquee-track { display: flex; width: max-content; animation: marquee 45s linear infinite; }
+.marquee:hover .marquee-track, .marquee:focus-within .marquee-track { animation-play-state: paused; }
+@keyframes marquee { to { transform: translateX(-50%); } }
+/* EKG separator: faint full trace, plus a bright segment that sweeps across it like a monitor. */
+.ekg path { stroke: currentColor; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
+.ekg-base { opacity: .35; }
+.ekg-pulse { color: #b3262e; stroke-dasharray: 28 100; stroke-dashoffset: 28; animation: ekg 1.6s cubic-bezier(.45,0,.55,1) infinite; }
+@keyframes ekg { 0% { stroke-dashoffset: 28; } 70%, 100% { stroke-dashoffset: -100; } }
+/* Always one scrolling row, even with reduced motion (just slower, and hover/focus still pauses it).
+   !important beats the global reduced-motion rule above that zeroes every animation. */
+@media (prefers-reduced-motion: reduce) {
+  .marquee-track { animation-duration: 90s !important; }
+  .ekg-pulse { animation-duration: 3s !important; }
+}

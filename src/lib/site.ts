@@ -157,3 +157,11 @@ export const UTILITY_NAV = [
 
 /** Date the clinical content was last reviewed. Bump when content changes. */
 export const REVIEWED = "2026-09-08";
+
+// Scrolling strip at the very top of every page. Keep each claim verifiable (CA B&P Code §651).
+export const MARQUEE = [
+  "Your advocate, and no one else's",
+  "Independent practice: no hospital or insurer between you and your care",
+  "Named a San Diego Top Doctor by fellow physicians",
+  "Board certified in cardiology and interventional cardiology",
+];

@@ -3,12 +3,28 @@ import Link from "next/link";
 import Image from "next/image";
 import { useState } from "react";
 import { AnimatePresence, motion } from "framer-motion";
-import { NAV, UTILITY_NAV, LOCATIONS, SITE } from "@/lib/site";
+import { NAV, UTILITY_NAV, LOCATIONS, SITE, MARQUEE } from "@/lib/site";
 
 export default function Header() {
   const [open, setOpen] = useState(false);
   return (
     <header className="bg-cream">
+      <div className="marquee border-b border-rule bg-cream-2 py-2 font-serif text-[1.05rem] italic text-navy">
+        <div className="marquee-track">
+          {[0, 1].map((copy) => (
+            <ul key={copy} aria-hidden={copy === 1 || undefined} className="m-0 flex shrink-0 list-none items-center p-0">
+              {MARQUEE.map((m) => (
+                <li key={m} className="flex items-center whitespace-nowrap px-6">
+                  <svg aria-hidden="true" className="ekg mr-6 h-6 w-16 shrink-0" viewBox="0 0 56 20" fill="none">
+                    <path className="ekg-base" d="M0 12h16l3-4 3 4h3l3 6 4-17 4 14 3-3h17" />
+                    <path className="ekg-pulse" pathLength="100" d="M0 12h16l3-4 3 4h3l3 6 4-17 4 14 3-3h17" />
+                  </svg>{m}
+                </li>
+              ))}
+            </ul>
+          ))}
+        </div>
+      </div>
       <div className="bg-navy text-[.78rem] tracking-[.06em] text-[#f4eee0b8]">
         <div className="container-x flex min-h-8 flex-wrap items-center justify-center gap-x-5 gap-y-1 py-1 sm:justify-end">
           {UTILITY_NAV.map((u) => (
