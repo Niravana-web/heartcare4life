@@ -9,7 +9,7 @@ import { put } from "@vercel/blob";
 const RECIPIENTS = (process.env.FORM_RECIPIENTS ?? "takur01@yahoo.com,lokesh.tamiri@niravana.in")
   .split(",").map((s) => s.trim()).filter(Boolean);
 // Must be on a domain verified in Resend.
-const FROM = process.env.FORM_FROM ?? "Heartcare4Life Website <forms@heartcare4life.com>";
+const FROM = process.env.FORM_FROM ?? "Heartcare4Life Website <heartcare4life@niravana.in>" // niravana.in is verified in Resend;
 
 const KIND_LABELS: Record<string, string> = {
   appointment: "Online appointment request",
