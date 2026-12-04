@@ -42,8 +42,9 @@ export function GET(req: Request) {
           </div>
         </div>
 
-        <div style={{ width: 470, height: "100%", display: "flex", alignItems: "flex-end", justifyContent: "center", background: NAVY, overflow: "hidden" }}>
-          <img src={asset(SITE.ogImage)} width={500} height={604} alt="" style={{ marginBottom: -24 }} />
+        {/* Photo chosen by Dr. Nanavati for social previews; pre-cropped to this 470×630 panel (2x). */}
+        <div style={{ width: 470, height: "100%", display: "flex", background: NAVY, overflow: "hidden", borderLeft: `6px solid ${NAVY}` }}>
+          <img src={asset("/images/dr-vimal-nanavati-speaking-card.jpg")} width={470} height={630} alt="" />
         </div>
       </div>
     ),
