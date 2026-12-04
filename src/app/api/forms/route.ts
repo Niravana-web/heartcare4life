@@ -2,7 +2,7 @@ import { NextResponse } from "next/server";
 import { put } from "@vercel/blob";
 
 // Every website form posts here. Each submission is:
-//   1. saved as a private JSON file in Vercel Blob (needs BLOB_READ_WRITE_TOKEN — created by connecting a Blob store to the project), and
+//   1. saved as a private JSON file in Vercel Blob (needs BLOB_STORE_ID or BLOB_READ_WRITE_TOKEN, set by connecting a Blob store to the project), and
 //   2. emailed to the office via Resend (needs RESEND_API_KEY).
 // The visitor sees success if at least one of those worked; if both fail they are told to call the office.
 
@@ -24,7 +24,9 @@ const esc = (s: string) => s.replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&
 const humanize = (k: string) => k.replace(/([a-z])([A-Z])/g, "$1 $2").replace(/^./, (c) => c.toUpperCase());
 
 async function save(id: string, record: Record<string, unknown>) {
-  if (!process.env.BLOB_READ_WRITE_TOKEN) throw new Error("BLOB_READ_WRITE_TOKEN not set");
+  // New Blob stores connect with BLOB_STORE_ID, and @vercel/blob signs in with the
+  // deployment's OIDC token. Older stores use BLOB_READ_WRITE_TOKEN. Either works.
+  if (!process.env.BLOB_STORE_ID && !process.env.BLOB_READ_WRITE_TOKEN) throw new Error("No Blob store connected (BLOB_STORE_ID or BLOB_READ_WRITE_TOKEN)");
   await put(`form-submissions/${id}.json`, JSON.stringify(record, null, 2), {
     access: "private",
     contentType: "application/json",
