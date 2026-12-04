@@ -43,6 +43,38 @@ export const DOCTOR = {
     { name: "Board Certified in Interventional Cardiology", by: "American Board of Internal Medicine", category: "certification" },
     { name: "Fellow of the American College of Cardiology (FACC)", by: "American College of Cardiology", category: "membership" },
   ],
+  /**
+   * His profiles on the main doctor directories, checked 2026-12-05 (several carry NPI
+   * 1851408082). Emitted as schema sameAs so search and answer engines tie these
+   * profiles, and their reviews, to the physician on this site.
+   */
+  profiles: [
+    "https://www.healthgrades.com/physician/dr-vimal-nanavati-2j4nv",
+    "https://doctor.webmd.com/doctor/vimal-nanavati-e9f4b3b3-9f3c-41c0-9bb2-65cfa8a416ae-overview",
+    "https://health.usnews.com/doctors/vimal-nanavati-516217",
+    "https://www.doximity.com/pub/vimal-nanavati-md",
+    "https://www.zocdoc.com/doctor/vimal-nanavati-md-facc-101224",
+    "https://www.vitals.com/doctors/Dr_Vimal_Nanavati.html",
+    "https://providers.sharecare.com/doctor/dr-vimal-i-nanavati",
+    "https://npiregistry.cms.hhs.gov/provider-view/1851408082",
+  ],
+  /** Mirrors Education on the bio page (content/pages/dr-vimal-nanavati.md). */
+  alumniOf: [
+    "University of Illinois at Chicago",
+    "Lutheran General Hospital",
+    "Loyola University Chicago Stritch School of Medicine",
+    "Loyola University Chicago",
+  ],
+  /** Mirrors Honors and Awards on the bio page. */
+  awards: [
+    "San Diego County Top Doctor, 2021 (San Diego Physicians)",
+    "San Diego County Top Doctor, 2020 (San Diego County Medical Society)",
+    "San Diego County Top Doctor, 2019 (San Diego Medical Society)",
+    "San Diego County Top Doctor, 2018 (San Diego County Medical Society)",
+    "San Diego County Top Doctor, 2017 (San Diego Magazine and San Diego Medical Society)",
+    "Top Doctor San Diego, 2016 (San Diego Magazine)",
+    "Top Doctor San Diego, 2014 (San Diego Magazine and San Diego County Medical Society)",
+  ],
 };
 
 export type Location = {

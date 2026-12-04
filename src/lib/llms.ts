@@ -12,6 +12,9 @@ const HEAD = () => `# ${SITE.name} — Dr. Vimal Nanavati, MD, FACC
 ## Key facts
 - Practice: ${SITE.name} (legal name ${SITE.legalName}), founded ${SITE.founded}. Website: ${SITE.url}
 - Physician: ${DOCTOR.fullName}. ${DOCTOR.boardCertified}. ${DOCTOR.yearsExperience} years of experience. Recruited to Northern California from Ohio in 1997 to start a quality cardiology program for the Northern Coast of California. Profile: ${SITE.url}${DOCTOR.route}
+- Also listed as: Vimal I. Nanavati, MD. Individual NPI ${DOCTOR.npi}; practice NPI ${SITE.npi}.
+- Education: ${DOCTOR.alumniOf.join("; ")}.
+- Honors: ${DOCTOR.awards.join("; ")}.
 - Specialties: cardiology, interventional cardiology, preventive cardiology, structural heart (left atrial appendage closure), venous ablation, advanced lipid testing, telehealth second opinions, international patient consultations.
 - Serves: Bonita / Chula Vista / South San Diego County; North San Diego / La Jolla / University City; Redding / Shasta County / Northern California; international patients via telehealth.
 
@@ -30,6 +33,7 @@ ${HOURS.map((h) => `- ${h.days}: ${h.hours}`).join("\n")}
 ## Reputation
 - ${testimonials.length} patient testimonials published by patients (Google ${testimonials.filter((t) => t.source === "Google").length}, Healthgrades ${testimonials.filter((t) => t.source === "Healthgrades").length}, Zocdoc ${testimonials.filter((t) => t.source === "Zocdoc").length}, website ${testimonials.filter((t) => t.source === "Website").length}). These are selected testimonials, not an aggregate rating; see the live Google Business Profile for the current star average: ${SITE.url}/testimonials
 - YouTube channel "Heart Matters": ${SITE.social.youtube}
+- Independent directory profiles: ${DOCTOR.profiles.join(", ")}
 
 _Last generated: ${new Date().toISOString().slice(0, 10)}_
 `;

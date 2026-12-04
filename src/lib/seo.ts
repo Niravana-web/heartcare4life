@@ -117,7 +117,8 @@ export function physicianLd() {
     "@type": ["Physician", "Person"],
     "@id": ID.doctor,
     name: DOCTOR.fullName,
-    alternateName: [DOCTOR.name, "Vimal Nanavati MD", "Dr. V. Nanavati"],
+    // Directories list him with his middle initial; both forms help engines match the entity.
+    alternateName: [DOCTOR.name, "Vimal Nanavati MD", "Vimal I. Nanavati, MD", "Dr. Vimal I. Nanavati", "Dr. V. Nanavati"],
     givenName: DOCTOR.givenName,
     familyName: DOCTOR.familyName,
     honorificPrefix: "Dr.",
@@ -142,7 +143,13 @@ export function physicianLd() {
     ...(DOCTOR.npi
       ? { identifier: { "@type": "PropertyValue", propertyID: "NPI", value: DOCTOR.npi, url: `https://npiregistry.cms.hhs.gov/provider-view/${DOCTOR.npi}` } }
       : {}),
-    sameAs: [SITE.social.linkedin, SITE.social.youtube, SITE.social.x, SITE.social.instagram, SITE.social.facebook],
+    alumniOf: DOCTOR.alumniOf.map((name) => ({ "@type": "EducationalOrganization", name })),
+    award: DOCTOR.awards,
+    memberOf: [
+      { "@type": "Organization", name: "American College of Cardiology" },
+      { "@type": "Organization", name: "California Medical Association" },
+    ],
+    sameAs: [SITE.social.linkedin, SITE.social.youtube, SITE.social.x, SITE.social.instagram, SITE.social.facebook, ...DOCTOR.profiles],
   };
 }
 
