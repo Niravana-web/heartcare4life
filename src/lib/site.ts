@@ -8,7 +8,7 @@ export const SITE = {
   description:
     "Dr. Vimal Nanavati, MD, FACC, is a board-certified interventional cardiologist serving Bonita (South San Diego), Redding (Northern California) and North San Diego, CA. Diagnostic cardiology, coronary stenting, left atrial appendage closure, venous ablation, advanced lipid testing and telehealth second opinions.",
   logo: "/images/heartcare4life-logo.png",
-  ogImage: "/images/dr-vimal-nanavati-hme.png", // portrait: JSON-LD image
+  ogImage: "/images/dr-vimal-nanavati-speaking.jpg", // photo chosen by Dr. Nanavati: JSON-LD image for the practice and offices
   shareImage: "/og/home?v=2", // 1200×630 social card: default og:image. Bump v when the card changes (LinkedIn caches by URL).
   founded: 1997,
   social: {
@@ -30,7 +30,7 @@ export const DOCTOR = {
   specialty: ["Cardiology", "Interventional Cardiology"],
   boardCertified: "Board Certified in Cardiology and Interventional Cardiology",
   yearsExperience: 32,
-  image: "/images/dr-vimal-nanavati-prfle.jpg",
+  image: "/images/dr-vimal-nanavati-speaking.jpg", // photo chosen by Dr. Nanavati
   route: "/dr-vimal-nanavati",
   // Individual NPI-1, verified against the CMS NPI Registry: sole national match for
   // this name, and the registry's location, phone and taxonomy (Internal Medicine,
