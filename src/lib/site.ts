@@ -12,7 +12,7 @@ export const SITE = {
   shareImage: "/og/home?v=2", // 1200×630 social card: default og:image. Bump v when the card changes (LinkedIn caches by URL).
   founded: 1997,
   social: {
-    facebook: "https://www.facebook.com/people/Vimal-Nanavati-MD-Advanced-Heart-Care-Inc/100092422823918/",
+    facebook: "https://www.facebook.com/profile.php?id=61597176935734", // Page created 2026-12-06 in the Niravana portfolio
     x: "https://x.com/heartdoc530",
     linkedin: "https://www.linkedin.com/in/dr-v-nanavati-74a13591/",
     instagram: "https://www.instagram.com/heartdoc530/",
