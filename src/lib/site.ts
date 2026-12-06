@@ -16,6 +16,7 @@ export const SITE = {
     x: "https://x.com/heartdoc530",
     linkedin: "https://www.linkedin.com/in/dr-v-nanavati-74a13591/",
     instagram: "https://www.instagram.com/heartdoc530/",
+    instagramOffice: "https://www.instagram.com/advancedheartcareinc/", // practice account, created 2026-12-06
     youtube: "https://www.youtube.com/@drvnanavati",
   },
 };
