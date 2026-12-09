@@ -12,7 +12,9 @@
 
 ## The short answer
 
-Angioplasty and bypass surgery both restore blood flow to heart muscle starved by blocked arteries. Angioplasty is a catheter procedure. A doctor threads a thin tube through an artery in your wrist or groin. A balloon opens the narrowing. A small metal mesh stent usually stays behind to hold it open. Bypass surgery is open heart surgery. A heart surgeon builds new routes around the blockages. The new routes use blood vessels borrowed from your chest, arm, or leg. For one blocked artery, or two in a simple pattern, angioplasty is usually a reasonable first choice. For left main disease, for three vessel disease, and especially for people with diabetes, bypass surgery has the stronger long term survival record. The right answer depends on which arteries are narrowed and how well your heart pumps. It also depends on your other health problems, and on what matters most to you. Neither option cures the disease itself. Both work best alongside medicine and lifestyle change.
+Angioplasty and bypass surgery both restore blood flow to heart muscle starved by blocked arteries. Angioplasty is a catheter procedure. A doctor threads a thin tube through an artery in your wrist or groin. A balloon opens the narrowing. A small metal mesh stent usually stays behind to hold it open. Bypass surgery is open heart surgery. A heart surgeon builds new routes around the blockages. The new routes use blood vessels borrowed from your chest, arm, or leg.
+
+For one blocked artery, or two in a simple pattern, angioplasty is usually a reasonable first choice. For left main disease, for three vessel disease, and especially for people with diabetes, bypass surgery has the stronger long term survival record. The right answer depends on which arteries are narrowed and how well your heart pumps. It also depends on your other health problems, and on what matters most to you. Neither option cures the disease itself. Both work best alongside medicine and lifestyle change.
 
 ## How they differ at a glance
 
@@ -36,7 +38,9 @@ The tradeoff is how long the result lasts at the treated spot. Stented segments 
 
 Coronary artery bypass grafting routes blood around blockages instead of through them. For the main vessel, surgeons prefer an artery from inside the chest wall, the internal mammary artery. Artery grafts stay open for decades. Vein grafts from the leg cover the other targets. The [NHLBI overview of bypass grafting](https://www.nhlbi.nih.gov/health/coronary-artery-bypass-grafting) explains the operation and its risks in plain language.
 
-A graft attaches beyond the diseased segment. So bypass protects the whole area downstream, not just one narrowed point. That is why it holds up better when disease is spread out or full of calcium. Randomized trials, summarized in [American College of Cardiology guidelines](https://www.acc.org/Guidelines), show a survival advantage for surgery in patients with diabetes and multi vessel disease. The same holds for most left main disease with complex anatomy. That is a real finding, and it points away from the catheter based option. Dr. Nanavati will tell you so directly when your arteries fit that picture.
+A graft attaches beyond the diseased segment. So bypass protects the whole area downstream, not just one narrowed point. That is why it holds up better when disease is spread out or full of calcium. Randomized trials, summarized in [American College of Cardiology guidelines](https://www.acc.org/Guidelines), show a survival advantage for surgery in patients with diabetes and multi vessel disease.
+
+The same holds for most left main disease with complex anatomy. That is a real finding, and it points away from the catheter based option. Dr. Nanavati will tell you so directly when your arteries fit that picture.
 
 The cost is a harder recovery. Expect several days in hospital and weeks of limited lifting. Expect a stretch of fatigue and broken sleep as well. Feeling foggy in the first weeks is common, and it usually passes.
 

@@ -14,7 +14,9 @@
 
 ## What is transthoracic echocardiography?
 
-Transthoracic echocardiography, usually shortened to TTE, is an ultrasound scan of the heart taken through the chest wall. A small handheld probe called a transducer is pressed against the skin with a layer of gel. It sends harmless high-frequency sound waves into the chest, then listens for the echoes that bounce back from heart muscle, valves, and blood. A computer turns those echoes into moving pictures on a screen. The study shows the size and shape of each chamber, and how strongly the heart squeezes. It also shows whether valves open and close properly, and how blood moves through the heart. It involves no radiation, no needles, and no dye. Nothing is inserted into the body. Most scans take thirty to forty five minutes, and you lie on an exam table throughout. This is the standard echocardiogram. It is the most common heart imaging test performed.
+Transthoracic echocardiography, usually shortened to TTE, is an ultrasound scan of the heart taken through the chest wall. A small handheld probe called a transducer is pressed against the skin with a layer of gel. It sends harmless high-frequency sound waves into the chest, then listens for the echoes that bounce back from heart muscle, valves, and blood. A computer turns those echoes into moving pictures on a screen.
+
+The study shows the size and shape of each chamber, and how strongly the heart squeezes. It also shows whether valves open and close properly, and how blood moves through the heart. It involves no radiation, no needles, and no dye. Nothing is inserted into the body. Most scans take thirty to forty five minutes, and you lie on an exam table throughout. This is the standard echocardiogram. It is the most common heart imaging test performed.
 
 The scan can be done in the office, which makes it a practical first look when heart symptoms appear.
 

@@ -50,7 +50,7 @@ The data has limits. Manufacturers submit it, and entries are sometimes attribut
 
 Search the federal database yourself, free and without an account:
 
-**[https://openpaymentsdata.cms.gov/](https://openpaymentsdata.cms.gov/)**
+**[Search the CMS Open Payments database (openpaymentsdata.cms.gov)](https://openpaymentsdata.cms.gov/)**
 
 You can search by physician name, by city or state, or by manufacturer. Results cover all physicians and teaching hospitals nationwide.
 

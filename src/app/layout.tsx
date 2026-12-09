@@ -6,9 +6,8 @@ import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 import CallBar from "@/components/CallBar";
 import SmoothScroll from "@/components/SmoothScroll";
-import JsonLd from "@/components/JsonLd";
-import { SITE, LOCATIONS } from "@/lib/site";
-import { graph, organizationLd, physicianLd, websiteLd, locationLd } from "@/lib/seo";
+import SiteJsonLd from "@/components/SiteJsonLd";
+import { SITE } from "@/lib/site";
 
 // Self-hosted: Google Fonts intermittently returns URLs Turbopack cannot resolve,
 // which failed production builds (vercel/next.js#99114). Latin subset, variable weight.
@@ -26,10 +25,6 @@ export const metadata: Metadata = {
   metadataBase: new URL(SITE.url),
   title: { default: `${SITE.name} | Dr. Vimal Nanavati | Interventional Cardiologist Bonita, San Diego & Redding, CA`, template: `%s | ${SITE.name}` },
   description: SITE.description,
-  applicationName: SITE.name,
-  authors: [{ name: "Dr. Vimal Nanavati", url: SITE.url + "/dr-vimal-nanavati" }],
-  creator: "Dr. Vimal Nanavati",
-  publisher: SITE.name,
   formatDetection: { telephone: true },
   // Google reads the favicon from the home page's <link rel="icon"> and caches it
   // for a long time. src/app/favicon.ico is emitted by Next automatically; the PNG
@@ -58,7 +53,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
         <Script src="https://www.googletagmanager.com/gtag/js?id=G-QGBG8R4KY7" strategy="lazyOnload" />
         <Script id="ga4" strategy="lazyOnload">{`window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-QGBG8R4KY7');`}</Script>
         <SmoothScroll />
-        <JsonLd data={graph(organizationLd(), physicianLd(), websiteLd(), ...LOCATIONS.map(locationLd))} />
+        <SiteJsonLd />
         <Header />
         <main id="main" className="flex-1">{children}</main>
         <Footer />

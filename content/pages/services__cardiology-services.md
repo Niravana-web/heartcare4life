@@ -14,7 +14,9 @@
 
 ## What are Cardiology Services?
 
-Cardiology services are the tests, treatments, and ongoing care for the heart and blood vessels. They evaluate problems and then manage them over time. A cardiologist is a physician with additional training in this system. An interventional cardiologist has further training in catheter-based procedures that open blocked arteries. In practice, cardiology care follows a path. It begins with a consultation and a physical examination. Testing comes next, and it measures the heart's electrical activity, structure, and blood supply. A treatment plan follows, and it may involve lifestyle change, medication, a procedure, or a combination. Prevention is a large part of the work. Managing blood pressure, cholesterol, and diabetes prevents more heart attacks than any procedure does. Dr. Vimal Nanavati, MD, FACC, is board certified in both cardiology and interventional cardiology. He has 32 years of experience, and he founded HeartCare4life, also known as Advanced Heart Care, Inc., in 1997.
+Cardiology services are the tests, treatments, and ongoing care for the heart and blood vessels. They evaluate problems and then manage them over time. A cardiologist is a physician with additional training in this system. An interventional cardiologist has further training in catheter-based procedures that open blocked arteries. In practice, cardiology care follows a path. It begins with a consultation and a physical examination. Testing comes next, and it measures the heart's electrical activity, structure, and blood supply.
+
+A treatment plan follows, and it may involve lifestyle change, medication, a procedure, or a combination. Prevention is a large part of the work. Managing blood pressure, cholesterol, and diabetes prevents more heart attacks than any procedure does. Dr. Vimal Nanavati, MD, FACC, is board certified in both cardiology and interventional cardiology. He has 32 years of experience, and he founded HeartCare4life, also known as Advanced Heart Care, Inc., in 1997.
 
 ## Why Dr. Nanavati may recommend this
 

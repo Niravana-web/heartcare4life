@@ -17,7 +17,9 @@
 
 ## What is chest pain?
 
-Chest pain is any discomfort felt between the neck and the upper abdomen. It is a symptom, not a diagnosis, and it has many possible causes. The one that must be ruled out first is reduced blood flow to the heart muscle. A narrowed coronary artery starves the heart of oxygen during exertion. The result is angina: pressure, squeezing, tightness or burning that comes on with activity and eases with rest. A heart attack happens when that flow stops completely. The discomfort is then usually more intense, and it does not ease. Not all chest pain is cardiac. Acid reflux, muscle strain, rib inflammation, anxiety and pneumonia all cause it. So does inflammation of the sac around the heart. The difficulty is that these can feel alike. That is why the [American Heart Association](https://www.heart.org/en/health-topics/heart-attack) advises treating unexplained chest pain as an emergency until a clinician says otherwise.
+Chest pain is any discomfort felt between the neck and the upper abdomen. It is a symptom, not a diagnosis, and it has many possible causes. The one that must be ruled out first is reduced blood flow to the heart muscle. A narrowed coronary artery starves the heart of oxygen during exertion. The result is angina: pressure, squeezing, tightness or burning that comes on with activity and eases with rest. A heart attack happens when that flow stops completely.
+
+The discomfort is then usually more intense, and it does not ease. Not all chest pain is cardiac. Acid reflux, muscle strain, rib inflammation, anxiety and pneumonia all cause it. So does inflammation of the sac around the heart. The difficulty is that these can feel alike. That is why the [American Heart Association](https://www.heart.org/en/health-topics/heart-attack) advises treating unexplained chest pain as an emergency until a clinician says otherwise.
 
 ## Symptoms to watch for
 
@@ -66,7 +68,9 @@ Treatment follows the cause. Care moves through three levels when the cause is [
 
 ## What to expect at your visit
 
-Bring a medication list. Also bring any records from an emergency room or urgent care visit for the same pain. Be ready to describe what brings the pain on and how long it lasts. Say what relieves it and whether it has changed. Your visit includes an exam, blood pressure and an ECG. Stress testing and echocardiography are done in the office. Staff explain how to prepare, including whether to hold caffeine or a particular medication. You leave with an explanation of the likely cause and the tests being ordered. You also get clear instructions on when to call 911 in the meantime. More preparation details are on the [FAQs page](/faqs).
+Bring a medication list. Also bring any records from an emergency room or urgent care visit for the same pain. Be ready to describe what brings the pain on and how long it lasts. Say what relieves it and whether it has changed. Your visit includes an exam, blood pressure and an ECG. Stress testing and echocardiography are done in the office.
+
+Staff explain how to prepare, including whether to hold caffeine or a particular medication. You leave with an explanation of the likely cause and the tests being ordered. You also get clear instructions on when to call 911 in the meantime. More preparation details are on the [FAQs page](/faqs).
 
 ## When to see a cardiologist
 

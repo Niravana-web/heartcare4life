@@ -12,7 +12,9 @@
 
 ## The short answer
 
-Every interventional cardiologist is also a cardiologist. The reverse is not true. Think of two kinds of heart doctor. The first trains in internal medicine, then does a heart fellowship. This is the general or clinical cardiologist. They spend a career finding heart disease and keeping it under control. Their tools are office visits, tests, and pills. The second does all of that training, then adds a year or more. That extra year covers treatment through thin tubes called catheters. It earns a second board certificate in interventional cardiology. That work includes opening blocked arteries with balloons and stents. Neither role is better. They answer different needs. A general heart doctor handles most heart problems alone. That includes high blood pressure, cholesterol, heart failure, and stable chest pain. You need the second kind when a blockage may need catheter treatment. Many heart doctors, including Dr. Nanavati, hold both certificates. One doctor can then carry the case from start to finish.
+Every interventional cardiologist is also a cardiologist. The reverse is not true. Think of two kinds of heart doctor. The first trains in internal medicine, then does a heart fellowship. This is the general or clinical cardiologist. They spend a career finding heart disease and keeping it under control. Their tools are office visits, tests, and pills. The second does all of that training, then adds a year or more. That extra year covers treatment through thin tubes called catheters.
+
+It earns a second board certificate in interventional cardiology. That work includes opening blocked arteries with balloons and stents. Neither role is better. They answer different needs. A general heart doctor handles most heart problems alone. That includes high blood pressure, cholesterol, heart failure, and stable chest pain. You need the second kind when a blockage may need catheter treatment. Many heart doctors, including Dr. Nanavati, hold both certificates. One doctor can then carry the case from start to finish.
 
 ## How they differ at a glance
 

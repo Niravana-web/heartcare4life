@@ -19,3 +19,9 @@ If you're interested in submitting a testimonial for [Dr. Vimal Nanavati](/dr-vi
 Thanks!
 
 Fields marked (*) are required
+
+### What makes a helpful testimonial
+
+Other patients find it most useful to read what brought you to the office, how the visit or procedure went, and how you are doing now. A few sentences are enough. You are welcome to sign with your initials only.
+
+Please leave out details you would not want to see published, such as dates of birth, account numbers or the names of other people. We publish a testimonial on this website only if you tell us we may. You can also read what other patients have written on our [testimonials page](/testimonials).

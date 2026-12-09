@@ -16,7 +16,9 @@
 
 ## What is a temporary pacemaker?
 
-A temporary pacemaker is a short-term device that keeps the heart beating at a safe rate. Nothing is implanted under the skin, unlike a permanent pacemaker. A small generator, often called a pacing box, sits outside the body and connects to the heart through a thin wire. The wire is threaded through a vein in the neck, chest, or groin, then positioned inside the right side of the heart. The box sends gentle electrical pulses whenever your own heartbeat is too slow or pauses. Temporary pacing is used for hours to days. That is long enough to carry a patient through an emergency, a reaction to medication, or the period after heart surgery. It buys time. The underlying cause is treated or passes, and the wire is then removed. If the slow rhythm proves permanent, a permanent pacemaker is planned instead.
+A temporary pacemaker is a short-term device that keeps the heart beating at a safe rate. Nothing is implanted under the skin, unlike a permanent pacemaker. A small generator, often called a pacing box, sits outside the body and connects to the heart through a thin wire. The wire is threaded through a vein in the neck, chest, or groin, then positioned inside the right side of the heart.
+
+The box sends gentle electrical pulses whenever your own heartbeat is too slow or pauses. Temporary pacing is used for hours to days. That is long enough to carry a patient through an emergency, a reaction to medication, or the period after heart surgery. It buys time. The underlying cause is treated or passes, and the wire is then removed. If the slow rhythm proves permanent, a permanent pacemaker is planned instead.
 
 Temporary pacing is always done in a hospital setting, where the heart rhythm is watched continuously.
 

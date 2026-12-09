@@ -13,7 +13,9 @@
 ---
 ## What is a heart murmur?
 
-A heart murmur is an extra swishing or whooshing sound a doctor hears through a stethoscope. Turbulent blood flow in or near the heart makes that sound. A murmur is a sound, not a disease. Normal blood flow is smooth and quiet. Blood becomes turbulent and audible when it speeds up, squeezes through a narrowed valve, or leaks backward through one that does not close. Murmurs are sorted into two groups. Innocent murmurs occur in structurally normal hearts. They are common in children, in pregnancy, with fever, and with anemia or an overactive thyroid. Abnormal murmurs signal a real problem. Most often a valve has stiffened or started to leak. Doctors grade a murmur by loudness and describe when it occurs in the heartbeat. The stethoscope alone cannot settle the question. An ultrasound of the heart is what distinguishes a harmless murmur from valve disease, as the [American Heart Association](https://www.heart.org/en/health-topics/heart-valve-problems-and-disease) explains.
+A heart murmur is an extra swishing or whooshing sound a doctor hears through a stethoscope. Turbulent blood flow in or near the heart makes that sound. A murmur is a sound, not a disease. Normal blood flow is smooth and quiet. Blood becomes turbulent and audible when it speeds up, squeezes through a narrowed valve, or leaks backward through one that does not close. Murmurs are sorted into two groups. Innocent murmurs occur in structurally normal hearts.
+
+They are common in children, in pregnancy, with fever, and with anemia or an overactive thyroid. Abnormal murmurs signal a real problem. Most often a valve has stiffened or started to leak. Doctors grade a murmur by loudness and describe when it occurs in the heartbeat. The stethoscope alone cannot settle the question. An ultrasound of the heart is what distinguishes a harmless murmur from valve disease, as the [American Heart Association](https://www.heart.org/en/health-topics/heart-valve-problems-and-disease) explains.
 
 ## Symptoms to watch for
 
@@ -62,7 +64,9 @@ Many murmurs need nothing more than reassurance and a repeat listen. When a valv
 
 ## What to expect at your visit
 
-Bring the note or report that mentioned the murmur. Also bring your medication list and any previous echocardiogram results for comparison. Your appointment includes a full cardiac exam, blood pressure and an [electrocardiogram](/services/electrocardiogram-ecg-ekg). If an echocardiogram is ordered, you lie on your left side. A technologist moves a probe over your chest with gel. It is painless and involves no needles. Dr. Nanavati reviews the images with you. He tells you plainly whether the murmur is innocent. If it is not, he tells you which valve is involved and when the next study is due. The [FAQs page](/faqs) covers what to bring.
+Bring the note or report that mentioned the murmur. Also bring your medication list and any previous echocardiogram results for comparison. Your appointment includes a full cardiac exam, blood pressure and an [electrocardiogram](/services/electrocardiogram-ecg-ekg). If an echocardiogram is ordered, you lie on your left side.
+
+A technologist moves a probe over your chest with gel. It is painless and involves no needles. Dr. Nanavati reviews the images with you. He tells you plainly whether the murmur is innocent. If it is not, he tells you which valve is involved and when the next study is due. The [FAQs page](/faqs) covers what to bring.
 
 ## When to see a cardiologist
 

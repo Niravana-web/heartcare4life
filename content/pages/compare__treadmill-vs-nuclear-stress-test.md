@@ -12,7 +12,9 @@
 
 ## The short answer
 
-A plain treadmill test and a nuclear stress test look for the same thing. Both hunt for coronary artery blockages that only show up when the heart works hard. The difference is whether pictures are taken. In a treadmill test, the data are your EKG tracing, your blood pressure, your symptoms, and how long you last. In a nuclear study, a small amount of radioactive tracer is injected. A camera then photographs blood flow in the heart muscle at rest and at peak stress. The treadmill test is simpler, cheaper, and free of radiation. It is perfectly adequate for many patients who walk well and have a normal resting EKG. The nuclear study is more accurate. It shows exactly which wall of the heart is short of blood, which matters when the stakes are higher. Your ability to exercise and your baseline EKG usually decide which one you need.
+A plain treadmill test and a nuclear stress test look for the same thing. Both hunt for coronary artery blockages that only show up when the heart works hard. The difference is whether pictures are taken. In a treadmill test, the data are your EKG tracing, your blood pressure, your symptoms, and how long you last. In a nuclear study, a small amount of radioactive tracer is injected.
+
+A camera then photographs blood flow in the heart muscle at rest and at peak stress. The treadmill test is simpler, cheaper, and free of radiation. It is perfectly adequate for many patients who walk well and have a normal resting EKG. The nuclear study is more accurate. It shows exactly which wall of the heart is short of blood, which matters when the stakes are higher. Your ability to exercise and your baseline EKG usually decide which one you need.
 
 ## How they differ at a glance
 

@@ -16,7 +16,9 @@
 
 ## What is a nuclear stress test?
 
-A nuclear stress test shows how well blood reaches your heart muscle, both at rest and under stress. A very small amount of radioactive tracer is injected into a vein in your arm. The tracer travels in the blood and collects in heart muscle that is getting a good supply. A special camera then takes pictures of your heart. Two sets of images are recorded, one at rest and one after your heart has been made to work harder. That is done either by walking on a treadmill or by a medicine that mimics exercise. Comparing the two sets reveals areas that receive less blood when demand rises. That pattern points to a narrowed coronary artery. The test is also called myocardial perfusion imaging, or MPI. It does not open blockages. It tells your cardiologist whether a narrowing is actually limiting flow. It also shows how much heart muscle is affected.
+A nuclear stress test shows how well blood reaches your heart muscle, both at rest and under stress. A very small amount of radioactive tracer is injected into a vein in your arm. The tracer travels in the blood and collects in heart muscle that is getting a good supply. A special camera then takes pictures of your heart. Two sets of images are recorded, one at rest and one after your heart has been made to work harder.
+
+That is done either by walking on a treadmill or by a medicine that mimics exercise. Comparing the two sets reveals areas that receive less blood when demand rises. That pattern points to a narrowed coronary artery. The test is also called myocardial perfusion imaging, or MPI. It does not open blockages. It tells your cardiologist whether a narrowing is actually limiting flow. It also shows how much heart muscle is affected.
 
 The cameras used are SPECT or PET scanners. Both are open at the sides, so the scan feels nothing like a closed MRI tube.
 

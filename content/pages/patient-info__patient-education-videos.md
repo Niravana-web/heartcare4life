@@ -21,3 +21,15 @@ Click on the desired multimedia patient education videos to learn more on variou
 **[EMBED]** https://www.ypo.education/c-MjUxNzU2OA==/
 
 Disclaimer: All information presented on this page is intended for informational purposes only and not for the purpose of rendering medical advice. The information contained herein is not intended to provide medical advice, diagnose, treat, cure or prevent any disease.
+
+## How to Use This Library
+
+Choose a topic in the library above to watch a short animation. Each one explains the anatomy involved, the usual symptoms, and how a condition is diagnosed and treated. Watching before your appointment can help you write down the questions you want to ask.
+
+## Related Pages on This Site
+
+- Heart conditions explained in plain language: [coronary artery disease](/conditions/coronary-artery-disease), [atrial fibrillation](/conditions/atrial-fibrillation), [chest pain](/conditions/chest-pain) and [heart palpitations](/conditions/heart-palpitations)
+- Tests and procedures performed by Dr. Nanavati: [echocardiogram](/services/echocardiogram), [stress testing](/services/advanced-stress-testing), [coronary stenting](/services/coronary-stenting) and [left atrial appendage closure](/services/left-atrial-appendage-closure)
+- Dr. Nanavati's own talks on heart attack warning signs, atrial fibrillation and the latest cardiology trials: [videos](/videos)
+
+The animations are general education and cannot replace a conversation about your own heart. Bring your questions to your next visit. If a video raises a concern about symptoms you are having now, such as chest pain, shortness of breath or fainting, call 911 rather than waiting for an appointment. For anything else, call South San Diego at (619) 585-0476 or Northern California at (530) 433-5427.

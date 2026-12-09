@@ -54,6 +54,8 @@ In October 2024 he took on two further roles at UC Irvine. He worked as a Clinic
 
 Dr. Nanavati has taken on a series of leadership roles within the California Medical Association. He has served as Chair of Cal-Pac since October 2024, having been Chair Elect from October 2022 to October 2024. He chaired the Organized Medical Staff Section, known as OMSS, from October 2020 to October 2024, and has served as its Immediate Past Chair since October 2024.
 
+He also takes part in national meetings of organized medicine. Read about his time [connecting with colleagues at the American Medical Association](/news/connecting-with-colleagues-at-the-american-medical-association).
+
 ### Hospital Leadership
 
 At Paradise Valley Hospital, Dr. Nanavati served as Chief of Staff from January 2019 to January 2020, then chaired the Credentials Committee from January 2020 to January 2022. He was Chair of the Department of Cardiology at Alvarado Hospital from December 2020 to May 2021.

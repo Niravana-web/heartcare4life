@@ -17,7 +17,9 @@
 ---
 ## What is atrial fibrillation?
 
-Atrial fibrillation is an irregular and often rapid heart rhythm. It begins in the two upper chambers of the heart. Most people call it AFib or AF. The upper chambers quiver instead of squeezing in a steady, coordinated way. Blood is still pumped, but less efficiently. The lower chambers respond at an uneven pace. That is why the pulse feels chaotic. AFib may come in short bursts that stop on their own. It may also become the heart's everyday rhythm. Some people feel every episode. Others feel nothing and learn about it during a routine exam. The most important consequence is stroke. Blood can pool while the upper chambers quiver. A clot then forms and travels to the brain. The [National Heart, Lung, and Blood Institute](https://www.nhlbi.nih.gov/health/atrial-fibrillation) identifies AFib as a major stroke risk factor. AFib is also treatable, and treatment lowers that risk substantially.
+Atrial fibrillation is an irregular and often rapid heart rhythm. It begins in the two upper chambers of the heart. Most people call it AFib or AF. The upper chambers quiver instead of squeezing in a steady, coordinated way. Blood is still pumped, but less efficiently. The lower chambers respond at an uneven pace. That is why the pulse feels chaotic. AFib may come in short bursts that stop on their own. It may also become the heart's everyday rhythm.
+
+Some people feel every episode. Others feel nothing and learn about it during a routine exam. The most important consequence is stroke. Blood can pool while the upper chambers quiver. A clot then forms and travels to the brain. The [National Heart, Lung, and Blood Institute](https://www.nhlbi.nih.gov/health/atrial-fibrillation) identifies AFib as a major stroke risk factor. AFib is also treatable, and treatment lowers that risk substantially.
 
 ## Symptoms to watch for
 
@@ -68,7 +70,9 @@ AFib care has two separate jobs. It prevents stroke and manages the rhythm itsel
 
 ## What to expect at your visit
 
-Bring every medication bottle or an accurate list. Also bring any tracings from a smart watch or home device. Be ready to describe when episodes start, how long they last and what triggers them. Your appointment includes an exam, a blood pressure and pulse check and an ECG. Echocardiography and monitor placement are typically arranged the same day. You will leave with a clear answer on three points. You will know whether you need a blood thinner and how your rate will be controlled. You will also know the plan if AFib returns. The [FAQs page](/faqs) answers common questions about preparing for a first visit.
+Bring every medication bottle or an accurate list. Also bring any tracings from a smart watch or home device. Be ready to describe when episodes start, how long they last and what triggers them. Your appointment includes an exam, a blood pressure and pulse check and an ECG.
+
+Echocardiography and monitor placement are typically arranged the same day. You will leave with a clear answer on three points. You will know whether you need a blood thinner and how your rate will be controlled. You will also know the plan if AFib returns. The [FAQs page](/faqs) answers common questions about preparing for a first visit.
 
 ## When to see a cardiologist
 

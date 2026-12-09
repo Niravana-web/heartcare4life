@@ -14,7 +14,9 @@
 
 ## What is an Echocardiogram?
 
-An echocardiogram, often shortened to an echo, is a painless ultrasound scan of the heart. A small handheld probe called a transducer is pressed against the chest. It sends high frequency sound waves into the body. Then it listens for the echoes that bounce back from the heart's walls, valves, and moving blood. A computer turns those echoes into a live moving picture. The scan shows the size and thickness of each chamber and how strongly the heart squeezes. It also shows whether the valves open and close properly, whether blood is leaking backward, and whether fluid has collected in the sac around the heart. It measures the ejection fraction too, the percentage of blood pumped out with each beat. There is no radiation, no needles in a standard study, and no recovery time. We perform a routine echocardiogram in our office, and it takes about 30 to 60 minutes. Dr. Vimal Nanavati reviews the images and explains what they show.
+An echocardiogram, often shortened to an echo, is a painless ultrasound scan of the heart. A small handheld probe called a transducer is pressed against the chest. It sends high frequency sound waves into the body. Then it listens for the echoes that bounce back from the heart's walls, valves, and moving blood. A computer turns those echoes into a live moving picture. The scan shows the size and thickness of each chamber and how strongly the heart squeezes.
+
+It also shows whether the valves open and close properly, whether blood is leaking backward, and whether fluid has collected in the sac around the heart. It measures the ejection fraction too, the percentage of blood pumped out with each beat. There is no radiation, no needles in a standard study, and no recovery time. We perform a routine echocardiogram in our office, and it takes about 30 to 60 minutes. Dr. Vimal Nanavati reviews the images and explains what they show.
 
 ## Why Dr. Nanavati may recommend this
 

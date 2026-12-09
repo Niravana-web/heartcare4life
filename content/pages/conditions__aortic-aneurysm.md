@@ -13,7 +13,9 @@
 ---
 ## What is an aortic aneurysm?
 
-An aortic aneurysm is a bulge in the wall of the aorta. The aorta is the large artery that carries blood from your heart to the rest of your body. One section of the artery wall weakens and stretches outward. It looks a little like a worn spot on a garden hose. Aneurysms are named for where they sit. A thoracic aortic aneurysm forms in the chest. An abdominal aortic aneurysm, often shortened to AAA, forms in the belly. Most grow slowly and cause no symptoms. Many are found by accident on a scan ordered for something else. The concern is that a large aneurysm can tear or burst. That is a life threatening emergency. Size predicts that risk. So cardiologists measure a known aneurysm on a schedule. They also control the blood pressure and cholesterol that drive it. Smoking, older age, high blood pressure and a family history raise risk the most, according to the [National Heart, Lung, and Blood Institute](https://www.nhlbi.nih.gov/health/aortic-aneurysm).
+An aortic aneurysm is a bulge in the wall of the aorta. The aorta is the large artery that carries blood from your heart to the rest of your body. One section of the artery wall weakens and stretches outward. It looks a little like a worn spot on a garden hose. Aneurysms are named for where they sit. A thoracic aortic aneurysm forms in the chest. An abdominal aortic aneurysm, often shortened to AAA, forms in the belly. Most grow slowly and cause no symptoms.
+
+Many are found by accident on a scan ordered for something else. The concern is that a large aneurysm can tear or burst. That is a life threatening emergency. Size predicts that risk. So cardiologists measure a known aneurysm on a schedule. They also control the blood pressure and cholesterol that drive it. Smoking, older age, high blood pressure and a family history raise risk the most, according to the [National Heart, Lung, and Blood Institute](https://www.nhlbi.nih.gov/health/aortic-aneurysm).
 
 ## Symptoms to watch for
 
@@ -62,7 +64,9 @@ Small aneurysms are usually watched, not operated on. The plan has three layers.
 
 ## What to expect at your visit
 
-Bring a full list of your medications and doses. Also bring any prior imaging reports or discs and the name of your primary care physician. Your visit includes a discussion of symptoms and family history. It also includes a physical exam, blood pressure in both arms and an [electrocardiogram](/services/electrocardiogram-ecg-ekg) when indicated. An ordered ultrasound is usually done in the office. For an abdominal study you may be asked not to eat beforehand, and the office will tell you when you schedule. You will leave knowing the measurement and what it means. You will also know when the next scan is due and which numbers you are working to change. Questions are welcome. The [FAQs page](/faqs) covers what most patients ask before a first appointment.
+Bring a full list of your medications and doses. Also bring any prior imaging reports or discs and the name of your primary care physician. Your visit includes a discussion of symptoms and family history. It also includes a physical exam, blood pressure in both arms and an [electrocardiogram](/services/electrocardiogram-ecg-ekg) when indicated. An ordered ultrasound is usually done in the office.
+
+For an abdominal study you may be asked not to eat beforehand, and the office will tell you when you schedule. You will leave knowing the measurement and what it means. You will also know when the next scan is due and which numbers you are working to change. Questions are welcome. The [FAQs page](/faqs) covers what most patients ask before a first appointment.
 
 ## When to see a cardiologist
 

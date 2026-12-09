@@ -12,7 +12,9 @@
 
 ## The short answer
 
-Both tests show the coronary arteries, but they get to the picture very differently. A coronary CT angiogram is a scan. You lie in a CT machine, and contrast dye goes in through an arm vein. A computer then builds the arteries in three dimensions. Nothing enters your heart. An invasive angiogram is a catheter procedure. A thin tube is guided from your wrist or groin to the mouth of each coronary artery. Dye is injected right there, and live X ray images are recorded. Say you have new chest pain, no known heart disease, and low to intermediate risk. The CT scan is usually the better first test then. It is very good at ruling disease out. Now say you have unstable symptoms, a heart attack, strongly abnormal stress testing, or known severe disease. The catheter study is the right choice then. It both confirms the problem and allows immediate treatment.
+Both tests show the coronary arteries, but they get to the picture very differently. A coronary CT angiogram is a scan. You lie in a CT machine, and contrast dye goes in through an arm vein. A computer then builds the arteries in three dimensions. Nothing enters your heart. An invasive angiogram is a catheter procedure. A thin tube is guided from your wrist or groin to the mouth of each coronary artery.
+
+Dye is injected right there, and live X ray images are recorded. Say you have new chest pain, no known heart disease, and low to intermediate risk. The CT scan is usually the better first test then. It is very good at ruling disease out. Now say you have unstable symptoms, a heart attack, strongly abnormal stress testing, or known severe disease. The catheter study is the right choice then. It both confirms the problem and allows immediate treatment.
 
 ## How they differ at a glance
 

@@ -16,7 +16,9 @@
 
 ## What is Coronary Stenting?
 
-Coronary stenting places a small expandable metal mesh tube inside a heart artery, where it holds the vessel open after a blockage has been widened. A tiny balloon stretches the blockage open first, a step called [angioplasty](/services/angioplasty). The stent then travels to the same spot on a balloon catheter, and it expands until it presses firmly into the artery wall, where it stays permanently. Within weeks the artery lining grows over the mesh, making it part of the vessel. Most stents used today are drug-eluting. That means they carry a medication coating, released slowly to discourage scar tissue from narrowing the artery again. Stenting is done through a catheter inserted at the wrist or groin, so there is no chest incision. The work happens in a hospital catheterization laboratory rather than in the office. Dr. Vimal Nanavati is board certified in interventional cardiology, and he performs these procedures at affiliated hospitals.
+Coronary stenting places a small expandable metal mesh tube inside a heart artery, where it holds the vessel open after a blockage has been widened. A tiny balloon stretches the blockage open first, a step called [angioplasty](/services/angioplasty). The stent then travels to the same spot on a balloon catheter, and it expands until it presses firmly into the artery wall, where it stays permanently. Within weeks the artery lining grows over the mesh, making it part of the vessel.
+
+Most stents used today are drug-eluting. That means they carry a medication coating, released slowly to discourage scar tissue from narrowing the artery again. Stenting is done through a catheter inserted at the wrist or groin, so there is no chest incision. The work happens in a hospital catheterization laboratory rather than in the office. Dr. Vimal Nanavati is board certified in interventional cardiology, and he performs these procedures at affiliated hospitals.
 
 ## Why Dr. Nanavati may recommend this
 

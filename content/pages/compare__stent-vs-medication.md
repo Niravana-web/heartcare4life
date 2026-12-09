@@ -12,7 +12,11 @@
 
 ## The short answer
 
-It depends almost entirely on one thing: whether your disease is stable or unstable. During a heart attack, or with unstable chest pain, opening the blocked artery with a stent saves heart muscle. It saves lives. There is no serious debate there. Stable disease is a different picture. Stable means predictable chest pressure that comes with effort and settles with rest. Large randomized trials have found that adding a stent to good medication does not reduce the risk of death or future heart attack for most patients. What a stent does reliably do in stable disease is relieve symptoms. It often does that faster and more fully than pills. So the honest framing is not which option is better. It is what you are trying to achieve. If the goal is living longer, medicine and risk factor control do the heavy lifting. If the goal is walking uphill without chest pain, a stent may be worth it.
+It depends almost entirely on one thing: whether your disease is stable or unstable. During a heart attack, or with unstable chest pain, opening the blocked artery with a stent saves heart muscle. It saves lives. There is no serious debate there. Stable disease is a different picture. Stable means predictable chest pressure that comes with effort and settles with rest.
+
+Large randomized trials have found that adding a stent to good medication does not reduce the risk of death or future heart attack for most patients. What a stent does reliably do in stable disease is relieve symptoms. It often does that faster and more fully than pills.
+
+So the honest framing is not which option is better. It is what you are trying to achieve. If the goal is living longer, medicine and risk factor control do the heavy lifting. If the goal is walking uphill without chest pain, a stent may be worth it.
 
 ## How they differ at a glance
 

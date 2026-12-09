@@ -16,7 +16,9 @@
 
 ## What is a treadmill stress test?
 
-A treadmill stress test records your heart while you walk, so your cardiologist can see how it responds to physical effort. Sticky electrodes on your chest connect to an electrocardiogram machine, which traces your heart's electrical activity continuously. A cuff checks your blood pressure every few minutes. You start walking slowly on a level treadmill, and every three minutes the belt speeds up and the incline rises. The goal is to reach a target heart rate for your age. You may instead reach the point where symptoms or fatigue stop you. Many heart problems stay hidden at rest and only appear when the heart has to work harder. This test brings them out. It also measures your exercise capacity and blood pressure response. It shows whether symptoms like chest tightness match what the tracing shows. It is also called an exercise stress test or a cardiac stress test.
+A treadmill stress test records your heart while you walk, so your cardiologist can see how it responds to physical effort. Sticky electrodes on your chest connect to an electrocardiogram machine, which traces your heart's electrical activity continuously. A cuff checks your blood pressure every few minutes. You start walking slowly on a level treadmill, and every three minutes the belt speeds up and the incline rises.
+
+The goal is to reach a target heart rate for your age. You may instead reach the point where symptoms or fatigue stop you. Many heart problems stay hidden at rest and only appear when the heart has to work harder. This test brings them out. It also measures your exercise capacity and blood pressure response. It shows whether symptoms like chest tightness match what the tracing shows. It is also called an exercise stress test or a cardiac stress test.
 
 The whole appointment usually runs about an hour, with roughly ten to fifteen minutes on the treadmill.
 

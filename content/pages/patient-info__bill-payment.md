@@ -19,4 +19,14 @@ Payments can be made in person at either office at the time of your visit. To ma
 
 We accept most insurance plans; see [Medical Insurance Information](/patient-info/insurance). Online bill payment will be added to this page when it becomes available.
 
+## Questions About a Bill
 
+Have your statement and your insurance card with you when you call. The date of service and the office you visited help our billing staff find the right account quickly.
+
+If a charge looks unfamiliar, ask us before you pay it. Many billing questions come from an insurance claim that is still being processed, a claim that was sent to an old plan, or a change in coverage at the start of a new year. Letting us know about a new insurance card early prevents most of these problems.
+
+## Copays, Deductibles and Coinsurance
+
+What you owe after a visit depends on your plan, not on our office. A **copay** is a fixed amount for a visit. A **deductible** is the amount you pay each year before your plan starts sharing costs, so balances are often higher in the first months of the year. **Coinsurance** is the percentage of a covered charge you pay after the deductible is met. Your insurer's explanation of benefits shows how each claim was processed.
+
+If your insurer denies a claim, call the number on your insurance card to ask why, and call our office as well. A missing referral or prior authorization can often be corrected and the claim resubmitted.

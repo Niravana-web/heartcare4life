@@ -17,7 +17,9 @@
 
 ## What is an implantable loop recorder?
 
-An implantable loop recorder is a small heart monitor that sits just under the skin of the chest. The device is roughly the size of a small USB stick. It records the electrical activity of your heart continuously for up to three years. It has no wires and never touches the heart itself. Placement is a short outpatient procedure, done with numbing medicine through a tiny incision. Interrogation is the follow-up step. A wireless reader collects the stored recordings, and your cardiologist reviews what the device captured. A loop recorder listens for years rather than days. So it catches rhythm problems that a short-term monitor never sees, because they appear too rarely for a brief test to find. Doctors use it most often for unexplained fainting, infrequent palpitations, and stroke with no clear cause. The recorder does not treat your heart. It gathers evidence, so the right treatment can be chosen with confidence.
+An implantable loop recorder is a small heart monitor that sits just under the skin of the chest. The device is roughly the size of a small USB stick. It records the electrical activity of your heart continuously for up to three years. It has no wires and never touches the heart itself. Placement is a short outpatient procedure, done with numbing medicine through a tiny incision. Interrogation is the follow-up step.
+
+A wireless reader collects the stored recordings, and your cardiologist reviews what the device captured. A loop recorder listens for years rather than days. So it catches rhythm problems that a short-term monitor never sees, because they appear too rarely for a brief test to find. Doctors use it most often for unexplained fainting, infrequent palpitations, and stroke with no clear cause. The recorder does not treat your heart. It gathers evidence, so the right treatment can be chosen with confidence.
 
 Doctors also call the device an ILR, an insertable cardiac monitor, or simply a loop recorder. All of these names describe the same tool.
 
@@ -51,7 +53,9 @@ Preparation is simple, and a few steps make the day easier.
 
 Placement usually takes about fifteen to twenty minutes. You stay awake and comfortable throughout.
 
-You lie flat on a procedure table, and a small intravenous line may be started. The skin over the left side of your upper chest is cleaned, then numbed with local anesthetic. You will feel a brief sting from the numbing medicine, and after that you feel pressure rather than pain. A tiny incision is made near the breastbone, often less than half an inch. The device is slipped into a small pocket just under the skin. There are no leads to thread into the heart, so nothing enters your bloodstream.
+You lie flat on a procedure table, and a small intravenous line may be started. The skin over the left side of your upper chest is cleaned, then numbed with local anesthetic. You will feel a brief sting from the numbing medicine, and after that you feel pressure rather than pain.
+
+A tiny incision is made near the breastbone, often less than half an inch. The device is slipped into a small pocket just under the skin. There are no leads to thread into the heart, so nothing enters your bloodstream.
 
 The recorder is then switched on and programmed. Your team sets the heart rate limits that trigger automatic recording. The incision is closed with dissolvable stitches or surgical adhesive, and a small dressing covers it. Before you leave, staff show you how to use the patient assistant. Press it during a symptom. That tags the moment, so your cardiologist can look directly at it later.
 

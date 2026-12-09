@@ -15,7 +15,9 @@
 
 ## How the heart works
 
-The heart is a muscular pump about the size of your fist. It sits between the lungs in the middle of the chest. It has four chambers. The two upper chambers, the atria, receive blood. The two lower chambers, the ventricles, pump it out. The right side sends oxygen poor blood to the lungs. The left side pumps oxygen rich blood to the whole body. Four valves keep blood moving in one direction. They snap shut to stop it flowing backward. The heart muscle feeds itself through the coronary arteries, which wrap around the outside. An electrical system sets the pace. It starts at the sinus node and spreads through the muscle, so the chambers squeeze in order. A healthy adult heart beats roughly 60 to 100 times a minute at rest. That range is described by the [National Heart, Lung, and Blood Institute](https://www.nhlbi.nih.gov/health/heart).
+The heart is a muscular pump about the size of your fist. It sits between the lungs in the middle of the chest. It has four chambers. The two upper chambers, the atria, receive blood. The two lower chambers, the ventricles, pump it out. The right side sends oxygen poor blood to the lungs. The left side pumps oxygen rich blood to the whole body. Four valves keep blood moving in one direction. They snap shut to stop it flowing backward.
+
+The heart muscle feeds itself through the coronary arteries, which wrap around the outside. An electrical system sets the pace. It starts at the sinus node and spreads through the muscle, so the chambers squeeze in order. A healthy adult heart beats roughly 60 to 100 times a minute at rest. That range is described by the [National Heart, Lung, and Blood Institute](https://www.nhlbi.nih.gov/health/heart).
 
 ## The four chambers and four valves
 
@@ -51,7 +53,9 @@ Echocardiography, ECG, stress testing and vascular ultrasound are all performed 
 
 ## Treatment options
 
-Treatment is matched to the part of the heart that is affected. Narrowed coronary arteries are treated with cholesterol and blood pressure medication. When needed, an affiliated hospital adds [angioplasty](/services/angioplasty) and [coronary stenting](/services/coronary-stenting). Electrical problems are treated with rate control medication, ablation, or a pacemaker. That device is checked by [pacemaker interrogation](/services/pacemaker-interrogation). Valve disease is monitored with serial echocardiograms. It is referred for repair or replacement when it becomes severe. Weak pumping is treated with medications that protect and unload the heart muscle. Underlying all of it is prevention. That work is guided by [heart healthy living](https://www.nhlbi.nih.gov/health/heart-healthy-living) plus [advanced lipid testing](/services/advanced-lipid-testing). [Cardiac rehabilitation](/services/cardiac-rehabilitation) helps after an event.
+Treatment is matched to the part of the heart that is affected. Narrowed coronary arteries are treated with cholesterol and blood pressure medication. When needed, an affiliated hospital adds [angioplasty](/services/angioplasty) and [coronary stenting](/services/coronary-stenting). Electrical problems are treated with rate control medication, ablation, or a pacemaker. That device is checked by [pacemaker interrogation](/services/pacemaker-interrogation).
+
+Valve disease is monitored with serial echocardiograms. It is referred for repair or replacement when it becomes severe. Weak pumping is treated with medications that protect and unload the heart muscle. Underlying all of it is prevention. That work is guided by [heart healthy living](https://www.nhlbi.nih.gov/health/heart-healthy-living) plus [advanced lipid testing](/services/advanced-lipid-testing). [Cardiac rehabilitation](/services/cardiac-rehabilitation) helps after an event.
 
 ## What to expect at your visit
 

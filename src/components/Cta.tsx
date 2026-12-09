@@ -1,3 +1,7 @@
+"use client";
+// Client component on purpose: it is static markup, and as a client component the
+// RSC payload carries only a module reference instead of the whole tree, which keeps
+// every page's HTML lean (text-to-HTML ratio).
 import Link from "next/link";
 import { LOCATIONS } from "@/lib/site";
 

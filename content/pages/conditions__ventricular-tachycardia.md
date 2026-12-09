@@ -15,7 +15,9 @@
 ---
 ## What is ventricular tachycardia?
 
-Ventricular tachycardia is a fast heart rhythm that starts in the ventricles. The ventricles are the heart's two lower pumping chambers. Doctors often shorten the name to VT. VT means three or more beats in a row from the ventricles at a rate above 100 beats per minute. The signal bypasses the heart's normal wiring. The chambers do not fill properly between beats, so less blood reaches the body with each contraction. Short runs lasting a few seconds are called non sustained VT and may cause only a flutter. Runs lasting longer than 30 seconds are called sustained VT. So is any run that drops your blood pressure. Sustained VT is a medical emergency. VT most often occurs in a heart scarred by a previous heart attack, weakened by cardiomyopathy, or affected by an inherited electrical disorder. Untreated sustained VT can deteriorate into ventricular fibrillation and cardiac arrest. That is why the [American Heart Association](https://www.heart.org/en/health-topics/arrhythmia) classifies it among the most serious arrhythmias.
+Ventricular tachycardia is a fast heart rhythm that starts in the ventricles. The ventricles are the heart's two lower pumping chambers. Doctors often shorten the name to VT. VT means three or more beats in a row from the ventricles at a rate above 100 beats per minute. The signal bypasses the heart's normal wiring. The chambers do not fill properly between beats, so less blood reaches the body with each contraction. Short runs lasting a few seconds are called non sustained VT and may cause only a flutter.
+
+Runs lasting longer than 30 seconds are called sustained VT. So is any run that drops your blood pressure. Sustained VT is a medical emergency. VT most often occurs in a heart scarred by a previous heart attack, weakened by cardiomyopathy, or affected by an inherited electrical disorder. Untreated sustained VT can deteriorate into ventricular fibrillation and cardiac arrest. That is why the [American Heart Association](https://www.heart.org/en/health-topics/arrhythmia) classifies it among the most serious arrhythmias.
 
 ## Symptoms to watch for
 
@@ -68,7 +70,9 @@ Treatment has two aims. It stops episodes and prevents sudden cardiac arrest. Ne
 
 ## What to expect at your visit
 
-Bring your medication list, any hospital discharge paperwork and prior ECGs. Bring your device card too if you have a pacemaker or defibrillator. Describe every episode. Say how it started, how long it lasted, whether you fainted and what stopped it. The visit includes an exam, blood pressure and an ECG. Device interrogation and echocardiography are performed in the office. You will leave with a specific plan. It covers medication, monitoring, activity limits and exactly when to call 911. Family members are welcome, and CPR training is encouraged. The [FAQs page](/faqs) answers common questions.
+Bring your medication list, any hospital discharge paperwork and prior ECGs. Bring your device card too if you have a pacemaker or defibrillator. Describe every episode. Say how it started, how long it lasted, whether you fainted and what stopped it. The visit includes an exam, blood pressure and an ECG.
+
+Device interrogation and echocardiography are performed in the office. You will leave with a specific plan. It covers medication, monitoring, activity limits and exactly when to call 911. Family members are welcome, and CPR training is encouraged. The [FAQs page](/faqs) answers common questions.
 
 ## When to see a cardiologist
 

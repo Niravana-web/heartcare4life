@@ -1,6 +1,7 @@
 import PageHeader from "@/components/PageHeader";
 import Prose from "@/components/Prose";
 import Form from "@/components/Form";
+import FormNotes from "@/components/FormNotes";
 import LocationsBlock from "@/components/LocationsBlock";
 import JsonLd from "@/components/JsonLd";
 import { getPage } from "@/lib/content";
@@ -26,6 +27,7 @@ export default function GeneralAppointment() {
             { name: "location", label: "Preferred office", type: "select", options: LOCS },
             { name: "message", label: "Message", type: "textarea" },
           ]} />
+        <FormNotes />
         </div>
       </div>
       <LocationsBlock compact />

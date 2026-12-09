@@ -96,7 +96,7 @@ img, video, svg { display: block; max-width: 100%; }
 .marquee:hover .marquee-track, .marquee:focus-within .marquee-track { animation-play-state: paused; }
 @keyframes marquee { to { transform: translateX(-50%); } }
 /* EKG separator: faint full trace, plus a bright segment that sweeps across it like a monitor. */
-.ekg path { stroke: currentColor; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
+.ekg path, #ekg path { stroke: currentColor; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
 .ekg-base { opacity: .35; }
 .ekg-pulse { color: #b3262e; stroke-dasharray: 28 100; stroke-dashoffset: 28; animation: ekg 1.6s cubic-bezier(.45,0,.55,1) infinite; }
 @keyframes ekg { 0% { stroke-dashoffset: 28; } 70%, 100% { stroke-dashoffset: -100; } }
@@ -106,3 +106,35 @@ img, video, svg { display: block; max-width: 100%; }
   .marquee-track { animation-duration: 90s !important; }
   .ekg-pulse { animation-duration: 3s !important; }
 }
+
+/* Short semantic classes for the header/footer shell. These replace long Tailwind
+   strings that repeated on every link of every page and pushed the text-to-HTML
+   ratio of each page under 10%. */
+.ekg { margin-right: 1.5rem; height: 1.5rem; width: 4rem; flex-shrink: 0; }
+.mq-item { display: flex; align-items: center; white-space: nowrap; padding: 0 1.5rem; }
+.util-link { display: flex; min-height: 44px; align-items: center; padding: .5rem 0; }
+.util-link:hover { color: #fff; text-decoration: underline; text-underline-offset: 4px; }
+.nav-item { position: relative; }
+.nav-top { display: inline-block; border-bottom: 1px solid transparent; padding: .5rem 0; font-size: .69rem; font-weight: 600; text-transform: uppercase; letter-spacing: .18em; color: var(--color-text); text-decoration: none; }
+.nav-top:hover { border-color: var(--color-border-strong); color: var(--color-heading); }
+.nav-sub { visibility: hidden; position: absolute; left: 50%; top: 100%; z-index: 50; min-width: 240px; transform: translateX(-50%); border: 1px solid var(--color-border); background: var(--color-bg-elevated); padding: .5rem; opacity: 0; box-shadow: 0 1px 2px rgba(0,0,0,.05); transition: opacity .15s, visibility .15s; }
+.nav-item:hover .nav-sub, .nav-item:focus-within .nav-sub { visibility: visible; opacity: 1; }
+.nav-sub a { display: block; padding: .5rem .75rem; font-size: .72rem; text-transform: uppercase; letter-spacing: .12em; color: var(--color-text); }
+.nav-sub a:hover { background: var(--color-bg); color: var(--color-heading); }
+.ft-h { margin-bottom: 1rem; font-size: .78rem; font-weight: 700; text-transform: uppercase; letter-spacing: .14em; color: #dce0e8; }
+.ft-link { color: #f4eee0bf; text-decoration: none; }
+.ft-link:hover { color: #fff; text-decoration: underline; }
+.ft-social { display: flex; height: 2.5rem; width: 2.5rem; align-items: center; justify-content: center; border-radius: 9999px; border: 1px solid rgba(255,255,255,.3); color: #fff; transition: transform .15s, border-color .15s, background-color .15s; }
+.ft-social:hover { transform: translateY(-1px); border-color: rgba(255,255,255,.6); background: rgba(255,255,255,.15); }
+.ft-social svg { height: 17px; width: 17px; fill: currentColor; }
+.yt { position: relative; aspect-ratio: 16 / 9; overflow: hidden; border-radius: .5rem; background: #000; }
+.yt iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; }
+.sm-list { margin: 0; padding: 0; list-style: none; }
+.sm-list li { padding: .25rem 0; }
+.sm-list a { text-decoration: none; }
+.sm-list a:hover { text-decoration: underline; text-underline-offset: 4px; }
+.cb-call, .cb-book { display: flex; min-height: 52px; flex: 1 1 0%; align-items: center; justify-content: center; padding: .5rem .75rem; text-decoration: none; }
+.cb-call { flex-direction: column; gap: .125rem; color: var(--color-heading); }
+.cb-k { font-size: .62rem; text-transform: uppercase; letter-spacing: .12em; color: var(--color-text-subtle); }
+.cb-v { font-size: .9rem; font-weight: 600; }
+.cb-book { background: var(--color-heading); font-size: .78rem; font-weight: 600; text-transform: uppercase; letter-spacing: .1em; color: var(--color-bg); }

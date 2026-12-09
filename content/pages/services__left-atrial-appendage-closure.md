@@ -18,7 +18,9 @@
 
 ## What is Left Atrial Appendage Closure?
 
-Left atrial appendage closure is a catheter-based procedure that seals off a small pouch attached to the left upper chamber of the heart. That pouch is the left atrial appendage, often shortened to LAA. It serves no essential function in adults, but atrial fibrillation changes that. In this irregular rhythm the upper chambers quiver rather than contract, so blood can pool inside the pouch and form a clot. A clot that escapes can travel to the brain and cause a stroke. Closing the pouch removes the most common site where these clots form. The procedure is done through a vein in the leg, so there is no chest incision. A small self-expanding implant is guided to the mouth of the appendage and released. Heart tissue then gradually grows over it. The goal is to lower stroke risk in people who cannot safely stay on long-term blood thinning medication.
+Left atrial appendage closure is a catheter-based procedure that seals off a small pouch attached to the left upper chamber of the heart. That pouch is the left atrial appendage, often shortened to LAA. It serves no essential function in adults, but atrial fibrillation changes that. In this irregular rhythm the upper chambers quiver rather than contract, so blood can pool inside the pouch and form a clot.
+
+A clot that escapes can travel to the brain and cause a stroke. Closing the pouch removes the most common site where these clots form. The procedure is done through a vein in the leg, so there is no chest incision. A small self-expanding implant is guided to the mouth of the appendage and released. Heart tissue then gradually grows over it. The goal is to lower stroke risk in people who cannot safely stay on long-term blood thinning medication.
 
 ## Why Dr. Nanavati may recommend this
 

@@ -13,7 +13,9 @@
 
 ## The short answer
 
-For most people with atrial fibrillation who need stroke protection, a blood thinner is the first choice. And it should stay the first choice. Blood thinners, also called anticoagulants, have decades of randomized trial evidence behind them. They also protect against clots wherever those clots form. Left atrial appendage closure is a catheter procedure. It seals off a small pouch on the left atrium. Most atrial fibrillation clots start in that pouch. The best known device is called the Watchman. Closure is not a general purpose replacement for blood thinners. It exists mainly for patients who have a real reason they cannot stay on them long term. Examples are repeated serious bleeding, a bleeding condition that cannot be fixed, or a high risk of falls with head injury. If you tolerate your blood thinner well, closure usually offers no advantage. If you truly cannot take one, closure gives you a stroke prevention option you would otherwise not have.
+For most people with atrial fibrillation who need stroke protection, a blood thinner is the first choice. And it should stay the first choice. Blood thinners, also called anticoagulants, have decades of randomized trial evidence behind them. They also protect against clots wherever those clots form. Left atrial appendage closure is a catheter procedure. It seals off a small pouch on the left atrium. Most atrial fibrillation clots start in that pouch. The best known device is called the Watchman.
+
+Closure is not a general purpose replacement for blood thinners. It exists mainly for patients who have a real reason they cannot stay on them long term. Examples are repeated serious bleeding, a bleeding condition that cannot be fixed, or a high risk of falls with head injury. If you tolerate your blood thinner well, closure usually offers no advantage. If you truly cannot take one, closure gives you a stroke prevention option you would otherwise not have.
 
 ## How they differ at a glance
 
@@ -41,7 +43,9 @@ Taking the pills as prescribed also matters. These medicines protect only while 
 
 The procedure goes through a vein in the leg. No artery is punctured, and no chest cut is made. Imaging guides the device into the mouth of the appendage. There it expands and stays for good.
 
-Being honest about the caveats matters here. Closure does not treat atrial fibrillation itself. Your rhythm, your heart rate, and your symptoms stay the same. It does not remove stroke risk, since clots can form elsewhere. You will still need some clot preventing medicine for a period after the device goes in, while tissue grows over it. So it is not an immediate exit from all blood thinners. The procedure also carries its own risks. They include fluid collecting around the heart, the device moving, a clot forming on its surface, and leaks around the edges. Trial evidence supports closure as an alternative in appropriate patients. That is why it appears in the [American College of Cardiology guideline resources](https://www.acc.org/Guidelines). But it is an option for a specific group, not a general upgrade.
+Being honest about the caveats matters here. Closure does not treat atrial fibrillation itself. Your rhythm, your heart rate, and your symptoms stay the same. It does not remove stroke risk, since clots can form elsewhere. You will still need some clot preventing medicine for a period after the device goes in, while tissue grows over it. So it is not an immediate exit from all blood thinners.
+
+The procedure also carries its own risks. They include fluid collecting around the heart, the device moving, a clot forming on its surface, and leaks around the edges. Trial evidence supports closure as an alternative in appropriate patients. That is why it appears in the [American College of Cardiology guideline resources](https://www.acc.org/Guidelines). But it is an option for a specific group, not a general upgrade.
 
 ## How Dr. Nanavati decides which is right for you
 

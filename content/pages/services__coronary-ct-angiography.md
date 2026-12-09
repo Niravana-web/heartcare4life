@@ -14,7 +14,9 @@
 
 ## What is Coronary CT Angiography?
 
-Coronary CT angiography is a noninvasive imaging test, usually shortened to CCTA or called a heart CT scan. It produces detailed pictures of the coronary arteries, the vessels that supply blood to the heart muscle. A small intravenous line in the arm delivers contrast dye. A CT scanner then takes rapid X-ray images timed to your heartbeat as the dye passes through. A computer assembles those images into a three dimensional picture of each artery. This shows plaque, the buildup inside artery walls, and how much it narrows the channel. Unlike a traditional coronary angiogram, no catheter is threaded to the heart, and there is no incision. The scan itself lasts only seconds, though the full appointment usually runs one to two hours because of preparation. You are awake throughout and go home the same day. Dr. Vimal Nanavati uses the result to decide whether medication or a procedure is the better next step.
+Coronary CT angiography is a noninvasive imaging test, usually shortened to CCTA or called a heart CT scan. It produces detailed pictures of the coronary arteries, the vessels that supply blood to the heart muscle. A small intravenous line in the arm delivers contrast dye. A CT scanner then takes rapid X-ray images timed to your heartbeat as the dye passes through. A computer assembles those images into a three dimensional picture of each artery.
+
+This shows plaque, the buildup inside artery walls, and how much it narrows the channel. Unlike a traditional coronary angiogram, no catheter is threaded to the heart, and there is no incision. The scan itself lasts only seconds, though the full appointment usually runs one to two hours because of preparation. You are awake throughout and go home the same day. Dr. Vimal Nanavati uses the result to decide whether medication or a procedure is the better next step.
 
 ## Why Dr. Nanavati may recommend this
 

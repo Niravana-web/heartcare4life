@@ -13,7 +13,9 @@
 ---
 ## What is an IHD Evaluation?
 
-An IHD evaluation is the organized workup used to find out whether your heart muscle is getting enough blood. IHD stands for ischemic heart disease, which means the coronary arteries that feed the heart have narrowed, usually from plaque. Plaque is the fatty and calcified deposit that builds up inside artery walls. When a narrowed artery cannot deliver enough blood during exertion, the heart muscle becomes starved of oxygen. That is ischemia, and it often shows up as chest pressure, breathlessness, or unusual fatigue. The evaluation is a sequence rather than a single test. It starts with your history and examination, then adds blood work and an electrocardiogram. Imaging or stress testing then answers two questions. Is blood flow actually reduced, and if so, how much heart muscle is affected? The answers determine whether medication, lifestyle change, or a procedure is the right treatment. Dr. Vimal Nanavati coordinates the whole sequence for you.
+An IHD evaluation is the organized workup used to find out whether your heart muscle is getting enough blood. IHD stands for ischemic heart disease, which means the coronary arteries that feed the heart have narrowed, usually from plaque. Plaque is the fatty and calcified deposit that builds up inside artery walls. When a narrowed artery cannot deliver enough blood during exertion, the heart muscle becomes starved of oxygen. That is ischemia, and it often shows up as chest pressure, breathlessness, or unusual fatigue.
+
+The evaluation is a sequence rather than a single test. It starts with your history and examination, then adds blood work and an electrocardiogram. Imaging or stress testing then answers two questions. Is blood flow actually reduced, and if so, how much heart muscle is affected? The answers determine whether medication, lifestyle change, or a procedure is the right treatment. Dr. Vimal Nanavati coordinates the whole sequence for you.
 
 ## Why Dr. Nanavati may recommend this
 

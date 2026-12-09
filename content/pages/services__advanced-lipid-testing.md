@@ -14,7 +14,9 @@
 
 ## What is Advanced Lipid Testing?
 
-Advanced lipid testing is a blood test that looks deeper than a standard cholesterol panel. A routine panel reports total cholesterol, LDL cholesterol, HDL cholesterol, and triglycerides. Advanced testing adds more measures, such as apolipoprotein B, usually written ApoB. It counts the cholesterol-carrying particles that can lodge in an artery wall. The panel may also include lipoprotein(a), written Lp(a), which is an inherited risk marker. It can add LDL particle number and particle size. Another measure is apolipoprotein A1, or ApoA1, which reflects protective cholesterol. These extra numbers matter. Some people have a normal LDL cholesterol level and still carry a high number of harmful particles. Others reach their LDL goal on medication. They can still remain at higher risk than the standard panel suggests. The test itself is an ordinary blood draw from a vein in the arm. It takes only a few minutes. Dr. Vimal Nanavati uses the results to sharpen your risk estimate and guide treatment.
+Advanced lipid testing is a blood test that looks deeper than a standard cholesterol panel. A routine panel reports total cholesterol, LDL cholesterol, HDL cholesterol, and triglycerides. Advanced testing adds more measures, such as apolipoprotein B, usually written ApoB. It counts the cholesterol-carrying particles that can lodge in an artery wall. The panel may also include lipoprotein(a), written Lp(a), which is an inherited risk marker. It can add LDL particle number and particle size.
+
+Another measure is apolipoprotein A1, or ApoA1, which reflects protective cholesterol. These extra numbers matter. Some people have a normal LDL cholesterol level and still carry a high number of harmful particles. Others reach their LDL goal on medication. They can still remain at higher risk than the standard panel suggests. The test itself is an ordinary blood draw from a vein in the arm. It takes only a few minutes. Dr. Vimal Nanavati uses the results to sharpen your risk estimate and guide treatment.
 
 ## Why Dr. Nanavati may recommend this
 

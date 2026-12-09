@@ -18,7 +18,9 @@
 
 ## What is a transradial angiogram?
 
-A transradial angiogram is an X-ray study of your arteries, performed through the radial artery in the wrist. The skin is numbed first. A thin tube called a catheter is then placed into the artery just below the base of the thumb. The catheter is guided up the arm to the heart, or to whichever other vessels need study. Contrast dye is injected through it, and X-ray images capture the dye as it flows. Narrowing, blockage, and abnormal bulges show up clearly on those pictures. You stay awake with light sedation, and the whole study usually takes under an hour. The wrist route lets you sit up and walk soon after. The radial artery is shallow and near the surface, so pressure is easy to apply. Doctors often call this radial access. Treatment can frequently follow through the same catheter during the same visit.
+A transradial angiogram is an X-ray study of your arteries, performed through the radial artery in the wrist. The skin is numbed first. A thin tube called a catheter is then placed into the artery just below the base of the thumb. The catheter is guided up the arm to the heart, or to whichever other vessels need study. Contrast dye is injected through it, and X-ray images capture the dye as it flows.
+
+Narrowing, blockage, and abnormal bulges show up clearly on those pictures. You stay awake with light sedation, and the whole study usually takes under an hour. The wrist route lets you sit up and walk soon after. The radial artery is shallow and near the surface, so pressure is easy to apply. Doctors often call this radial access. Treatment can frequently follow through the same catheter during the same visit.
 
 Angiography is a diagnostic tool. It shows the anatomy, so the right treatment can be planned.
 
@@ -43,7 +45,9 @@ The alternative is a [transfemoral angiogram](/services/transfemoral-angiogram) 
 
 Wrist access has real advantages. Bleeding complications are less common, because the radial artery is small, close to the skin, and easy to compress. Most patients can sit up immediately and walk within a couple of hours. Many find that far more comfortable than lying flat, and recovery time in the hospital is often shorter.
 
-The wrist is not always the right choice. The radial artery is narrow and can go into spasm, which causes forearm discomfort. Some catheters and devices are too large for it. The groin usually serves other patients better. That includes people with very small arteries or prior radial procedures. It also includes anyone whose wrist artery may be needed later for dialysis access or bypass grafting. Very tortuous arm vessels can make the route difficult too. Your cardiologist decides based on your anatomy, the equipment needed, and the urgency of the situation, and may switch routes mid-procedure if necessary.
+The wrist is not always the right choice. The radial artery is narrow and can go into spasm, which causes forearm discomfort. Some catheters and devices are too large for it. The groin usually serves other patients better. That includes people with very small arteries or prior radial procedures.
+
+It also includes anyone whose wrist artery may be needed later for dialysis access or bypass grafting. Very tortuous arm vessels can make the route difficult too. Your cardiologist decides based on your anatomy, the equipment needed, and the urgency of the situation, and may switch routes mid-procedure if necessary.
 
 ## How to prepare
 

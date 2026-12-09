@@ -14,7 +14,9 @@
 
 ## What is pacemaker interrogation?
 
-Pacemaker interrogation is a painless check of an implanted pacemaker. A handheld wand or wireless programmer is held over your chest, and it communicates directly with the device under your skin. Nothing is inserted, and no needles are used. The check reads three things. First, how much battery life remains. Second, whether the leads are still working properly. Leads are the thin wires connecting the device to your heart. Third, what rhythms the pacemaker has recorded since your last visit, including any fast or slow episodes you may not have felt. Your cardiologist can also adjust settings during the same visit, such as the lowest heart rate the device will allow. The appointment usually takes fifteen to thirty minutes, and you can drive yourself home afterward. Interrogation is how a pacemaker stays matched to your needs as your health changes over the years.
+Pacemaker interrogation is a painless check of an implanted pacemaker. A handheld wand or wireless programmer is held over your chest, and it communicates directly with the device under your skin. Nothing is inserted, and no needles are used. The check reads three things. First, how much battery life remains. Second, whether the leads are still working properly. Leads are the thin wires connecting the device to your heart.
+
+Third, what rhythms the pacemaker has recorded since your last visit, including any fast or slow episodes you may not have felt. Your cardiologist can also adjust settings during the same visit, such as the lowest heart rate the device will allow. The appointment usually takes fifteen to thirty minutes, and you can drive yourself home afterward. Interrogation is how a pacemaker stays matched to your needs as your health changes over the years.
 
 Many modern devices also send data from home through a bedside or smartphone transmitter, which reduces the number of in-office visits needed.
 

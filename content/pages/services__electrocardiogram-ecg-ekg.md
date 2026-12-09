@@ -14,7 +14,9 @@
 
 ## What is an Electrocardiogram?
 
-An electrocardiogram, written ECG or EKG, is a quick painless test that records the electrical activity of your heart. Every heartbeat begins as an electrical signal in the sinoatrial node, the heart's natural pacemaker. From there it spreads through the muscle to make it contract. Ten small sticky electrodes placed on the chest, arms, and legs pick up those signals from the skin surface. A machine translates them into the familiar tracing of peaks and dips. It views the heart from twelve different angles. The pattern shows how fast the heart is beating and whether the rhythm is regular. It also shows whether the electrical signal is traveling normally, and whether any part of the heart muscle is thickened, strained, or short of blood. The recording itself takes about ten seconds, and the whole visit takes only a few minutes. No electricity is sent into your body. The machine only listens, so there is no possibility of a shock.
+An electrocardiogram, written ECG or EKG, is a quick painless test that records the electrical activity of your heart. Every heartbeat begins as an electrical signal in the sinoatrial node, the heart's natural pacemaker. From there it spreads through the muscle to make it contract. Ten small sticky electrodes placed on the chest, arms, and legs pick up those signals from the skin surface. A machine translates them into the familiar tracing of peaks and dips.
+
+It views the heart from twelve different angles. The pattern shows how fast the heart is beating and whether the rhythm is regular. It also shows whether the electrical signal is traveling normally, and whether any part of the heart muscle is thickened, strained, or short of blood. The recording itself takes about ten seconds, and the whole visit takes only a few minutes. No electricity is sent into your body. The machine only listens, so there is no possibility of a shock.
 
 ## Why Dr. Nanavati may recommend this
 

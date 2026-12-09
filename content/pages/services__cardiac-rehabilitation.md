@@ -13,7 +13,9 @@
 ---
 ## What is Cardiac Rehabilitation?
 
-Cardiac rehabilitation is a medically supervised program. It helps people recover after a heart attack, a heart procedure, or a diagnosis such as heart failure. It combines three things. The first is monitored exercise that is built around your own capacity. The second is education about medications, nutrition, and risk factors. The third is counseling for the anxiety and low mood that often follow a cardiac event. Sessions take place in a facility with staff trained in cardiac emergencies. Your heart rhythm and blood pressure are watched while you exercise. A typical program runs two or three sessions a week for about 12 weeks, often 36 sessions in total. The length is adjusted to your needs. Cardiac rehabilitation is not simply a gym membership. It is a structured treatment that is proven to reduce hospital readmissions and improve survival. Dr. Vimal Nanavati refers patients to accredited hospital-based programs. He coordinates care with the rehabilitation team throughout.
+Cardiac rehabilitation is a medically supervised program. It helps people recover after a heart attack, a heart procedure, or a diagnosis such as heart failure. It combines three things. The first is monitored exercise that is built around your own capacity. The second is education about medications, nutrition, and risk factors. The third is counseling for the anxiety and low mood that often follow a cardiac event. Sessions take place in a facility with staff trained in cardiac emergencies.
+
+Your heart rhythm and blood pressure are watched while you exercise. A typical program runs two or three sessions a week for about 12 weeks, often 36 sessions in total. The length is adjusted to your needs. Cardiac rehabilitation is not simply a gym membership. It is a structured treatment that is proven to reduce hospital readmissions and improve survival. Dr. Vimal Nanavati refers patients to accredited hospital-based programs. He coordinates care with the rehabilitation team throughout.
 
 ## Why Dr. Nanavati may recommend this
 

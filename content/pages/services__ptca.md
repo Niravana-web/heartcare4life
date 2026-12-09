@@ -14,7 +14,9 @@
 
 ## What is percutaneous transluminal coronary angioplasty?
 
-Percutaneous transluminal coronary angioplasty, or PTCA, is a catheter procedure that reopens a narrowed artery supplying the heart muscle. A thin flexible tube is passed into an artery at the wrist or groin, and X-ray pictures guide it to the heart. A very small balloon at the tip is positioned inside the narrowing, then inflated for a few seconds. The balloon presses the fatty plaque outward and widens the channel, so blood can flow again. In most cases a stent is placed in the same spot to hold the artery open. A stent is a tiny mesh tube. No chest incision is made, and you stay awake with numbing medicine and light sedation. PTCA is often called balloon angioplasty. Together with stenting it forms percutaneous coronary intervention, or PCI. It relieves angina, and during a heart attack it restores flow quickly to limit damage.
+Percutaneous transluminal coronary angioplasty, or PTCA, is a catheter procedure that reopens a narrowed artery supplying the heart muscle. A thin flexible tube is passed into an artery at the wrist or groin, and X-ray pictures guide it to the heart. A very small balloon at the tip is positioned inside the narrowing, then inflated for a few seconds. The balloon presses the fatty plaque outward and widens the channel, so blood can flow again.
+
+In most cases a stent is placed in the same spot to hold the artery open. A stent is a tiny mesh tube. No chest incision is made, and you stay awake with numbing medicine and light sedation. PTCA is often called balloon angioplasty. Together with stenting it forms percutaneous coronary intervention, or PCI. It relieves angina, and during a heart attack it restores flow quickly to limit damage.
 
 Dr. Nanavati performs these interventional procedures at affiliated hospitals rather than in the office.
 

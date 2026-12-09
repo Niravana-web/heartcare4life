@@ -14,7 +14,9 @@
 
 ## What is venous ablation?
 
-Venous ablation is a minimally invasive treatment that closes a faulty vein in the leg. Healthy leg veins carry blood upward against gravity, and one-way valves stop it from falling back. Leaking valves let blood pool and pressure build, which produces bulging varicose veins, aching, swelling, and skin changes. Ablation seals the leaking vein, so blood reroutes through healthy veins nearby. A thin catheter is placed into the vein through a needle puncture, guided by ultrasound. Heat is delivered through the catheter tip, from either laser or radiofrequency energy. That heat makes the vein wall collapse and scar shut. The body gradually absorbs the closed vein. There is no vein stripping and no surgical incision, just a puncture that often needs no stitch. Most procedures take under an hour and use only local numbing medicine. You are able to walk out the same day.
+Venous ablation is a minimally invasive treatment that closes a faulty vein in the leg. Healthy leg veins carry blood upward against gravity, and one-way valves stop it from falling back. Leaking valves let blood pool and pressure build, which produces bulging varicose veins, aching, swelling, and skin changes. Ablation seals the leaking vein, so blood reroutes through healthy veins nearby.
+
+A thin catheter is placed into the vein through a needle puncture, guided by ultrasound. Heat is delivered through the catheter tip, from either laser or radiofrequency energy. That heat makes the vein wall collapse and scar shut. The body gradually absorbs the closed vein. There is no vein stripping and no surgical incision, just a puncture that often needs no stitch. Most procedures take under an hour and use only local numbing medicine. You are able to walk out the same day.
 
 You may hear it called endovenous laser ablation, radiofrequency ablation, or endovenous thermal ablation.
 

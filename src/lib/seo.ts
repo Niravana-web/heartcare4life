@@ -33,7 +33,8 @@ export function buildMetadata(opts: {
       locale: "en_US",
       images: [{ url: abs(opts.image ?? SITE.shareImage), alt: `${DOCTOR.name} — ${SITE.name}`, ...(opts.image ? {} : { width: 1200, height: 630 }) }],
     },
-    twitter: { card: "summary_large_image", title, description, images: [abs(opts.image ?? SITE.shareImage)] },
+    // X falls back to og:title/description/image, so only the card type is needed.
+    twitter: { card: "summary_large_image" },
     robots: { index: true, follow: true, "max-image-preview": "large", "max-snippet": -1, "max-video-preview": -1 },
   };
 }
@@ -45,6 +46,32 @@ const ID = {
   website: SITE.url + "/#website",
   loc: (id: string) => `${SITE.url}/locations/${id}#clinic`,
 };
+
+function postalAddress(l: (typeof LOCATIONS)[number]) {
+  return {
+    "@type": "PostalAddress",
+    streetAddress: l.suite ? `${l.street}, ${l.suite}` : l.street,
+    addressLocality: l.city,
+    addressRegion: l.state,
+    postalCode: l.zip,
+    addressCountry: "US",
+  };
+}
+
+/**
+ * Compact site entities for every page. The full organization, physician and
+ * clinic graph is ~10 KB, and Next.js ships it twice (HTML plus the RSC payload),
+ * which pushed every page under a 10% text-to-HTML ratio. The full graph is emitted
+ * on the home page (and the doctor/location pages emit their own entity); every
+ * other page gets these short nodes, which keep the same @ids so references resolve.
+ */
+export function siteLdCompact() {
+  return [
+    { "@type": "MedicalOrganization", "@id": ID.org, name: SITE.name, legalName: SITE.legalName, url: SITE.url, logo: abs(SITE.logo), telephone: LOCATIONS[0].phone },
+    { "@type": "Physician", "@id": ID.doctor, name: DOCTOR.fullName, url: abs(DOCTOR.route), image: abs(DOCTOR.image), medicalSpecialty: "Cardiovascular", telephone: LOCATIONS[0].phone, address: postalAddress(LOCATIONS[0]), worksFor: { "@id": ID.org } },
+    websiteLd(),
+  ];
+}
 
 export function locationLd(l: (typeof LOCATIONS)[number]) {
   return {
@@ -134,6 +161,10 @@ export function physicianLd() {
     // Own clinics belong in workLocation. The schema.org property for external
     // hospitals is intentionally not used here, since no external affiliation is verified.
     workLocation: LOCATIONS.map((l) => ({ "@id": ID.loc(l.id) })),
+    // Physician is a LocalBusiness subtype in schema.org, so validators require an
+    // address. The primary (Bonita) office is the practice's address of record.
+    telephone: LOCATIONS[0].phone,
+    address: postalAddress(LOCATIONS[0]),
     hasCredential: DOCTOR.credentials.map((c) => ({
       "@type": "EducationalOccupationalCredential",
       credentialCategory: c.category,
@@ -218,11 +249,19 @@ export function faqLd(pairs: { q: string; a: string }[]) {
   };
 }
 
-export function videoLd(v: { id: string; title: string; channel: string; uploadDate?: string | null; duration?: string | null; description?: string }) {
+/** Plain one-line summary of a YouTube description: emoji and hashtags stripped, trimmed. */
+export function videoSummary(v: { title: string; channel: string; description?: string; summary?: string }, max = 160) {
+  if (v.summary) return v.summary;
+  const d = (v.description || "").replace(/[\p{Extended_Pictographic}️‍]/gu, "").replace(/#\w+/g, "").replace(/\s+/g, " ").trim();
+  return trimDesc(d || `${v.title} — ${v.channel}`, max);
+}
+
+export function videoLd(v: { id: string; title: string; channel: string; uploadDate?: string | null; duration?: string | null; description?: string; summary?: string }) {
   return {
     "@type": "VideoObject",
     name: v.title,
-    description: v.description || `${v.title} — ${v.channel}`,
+    // Trimmed: full YouTube descriptions run to 2 KB each and bloated pages with many videos.
+    description: videoSummary(v, 160),
     thumbnailUrl: [`https://i.ytimg.com/vi/${v.id}/hqdefault.jpg`],
     uploadDate: v.uploadDate ?? "2025-01-01",
     ...(v.duration ? { duration: v.duration } : {}),

@@ -1,4 +1,5 @@
 import Link from "next/link";
+import SiteMapGroups from "@/components/SiteMapGroups";
 import PageHeader from "@/components/PageHeader";
 import { allPages } from "@/lib/content";
 import { buildMetadata } from "@/lib/seo";
@@ -18,12 +19,12 @@ export default function SiteMap() {
   }
   return (
     <>
-      <PageHeader title="Sitemap" crumbs={[{ name: "Home", route: "/" }, { name: "Sitemap", route: "/site-map" }]} />
-      <div className="container-x grid gap-10 py-14 sm:grid-cols-2 lg:grid-cols-3">
-        {[...groups.entries()].map(([g, items]) => (
-          <section key={g}><h2 className="display mb-4 border-b border-ink pb-2 text-[1.5rem]">{g}</h2><ul className="m-0 list-none p-0">{items.sort((a, b) => a.name.localeCompare(b.name)).map((i) => (<li key={i.route} className="py-1"><Link href={i.route} className="no-underline hover:underline underline-offset-4">{i.name}</Link></li>))}</ul></section>
-        ))}
-      </div>
+      <PageHeader title="Sitemap" lede="Every page on heartcare4life.com, grouped by section. Services covers the tests and procedures Dr. Nanavati performs, Conditions explains the heart problems he treats, Treatments and Compare help you weigh your options, and Appointments and Patient Info cover booking, insurance, billing and what to bring to your visit." crumbs={[{ name: "Home", route: "/" }, { name: "Sitemap", route: "/site-map" }]} />
+      <SiteMapGroups groups={[...groups.entries()].map(([g, items]) => [g, [...items].sort((a, b) => a.name.localeCompare(b.name))])} />
+      <section className="container-x max-w-[75ch] pb-14 leading-relaxed text-ink-muted" aria-labelledby="sitemap-help">
+        <h2 id="sitemap-help" className="display mb-4 text-[1.75rem] text-navy">Can&apos;t find what you need?</h2>
+        <p>Call the office nearest you and our staff will help: South San Diego and North San Diego at (619) 585-0476, or Northern California (Redding) at (530) 433-5427. Office hours are Monday to Thursday, 9:00 am to 5:00 pm, and Friday, 9:00 am to 12:00 pm. Answers to the most common questions about booking, referrals, insurance and first visits are on the <Link href="/faqs" className="link-u">FAQs</Link> page, and you can <Link href="/appointments/online" className="link-u">request an appointment online</Link> at any time. A plain-text version of this list for search engines is available at <a href="/sitemap.xml" className="link-u">sitemap.xml</a>.</p>
+      </section>
     </>
   );
 }

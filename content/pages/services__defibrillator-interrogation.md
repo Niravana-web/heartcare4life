@@ -14,7 +14,9 @@
 
 ## What is Defibrillator Interrogation?
 
-Defibrillator interrogation is a painless office check of an implantable cardioverter-defibrillator, usually called an ICD. An ICD is a small device placed under the skin of the chest. It watches your heart rhythm continuously. If a dangerous rhythm develops, it delivers a pacing burst or an electrical shock. Interrogation is the process of reading what that device has recorded. A specialized programmer is held over the skin above the device, and the two communicate wirelessly. The report shows remaining battery life and how well the leads or wires are working. It also lists every abnormal rhythm the device has stored, along with any therapy it delivered. Settings can be adjusted at the same visit if your rhythm or your medications have changed. Nothing is injected and no needle is used. The check takes about 15 to 30 minutes, and you can drive yourself home afterward. Dr. Vimal Nanavati reviews the findings with you before you leave.
+Defibrillator interrogation is a painless office check of an implantable cardioverter-defibrillator, usually called an ICD. An ICD is a small device placed under the skin of the chest. It watches your heart rhythm continuously. If a dangerous rhythm develops, it delivers a pacing burst or an electrical shock. Interrogation is the process of reading what that device has recorded. A specialized programmer is held over the skin above the device, and the two communicate wirelessly.
+
+The report shows remaining battery life and how well the leads or wires are working. It also lists every abnormal rhythm the device has stored, along with any therapy it delivered. Settings can be adjusted at the same visit if your rhythm or your medications have changed. Nothing is injected and no needle is used. The check takes about 15 to 30 minutes, and you can drive yourself home afterward. Dr. Vimal Nanavati reviews the findings with you before you leave.
 
 ## Why Dr. Nanavati may recommend this
 

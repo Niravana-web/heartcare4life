@@ -12,7 +12,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
   const routes = new Set<string>([...custom, ...allPages().map((p) => p.route), ...news.map((n) => `/news/${n.slug}`), ...LOCATIONS.map((l) => `/locations/${l.id}`)]);
   const pri = (r: string) => (r === "/" ? 1 : r.split("/").length === 2 ? 0.8 : 0.6);
   return [...routes].sort().map((r) => ({
-    url: r === "/" ? SITE.url : SITE.url + r,
+    url: SITE.url + r, // home is "https://…/" so it matches the URL the site links to
     lastModified: updated.get(r) ? new Date(updated.get(r) as string) : fallback,
     changeFrequency: r === "/" ? "weekly" : "monthly",
     priority: pri(r),

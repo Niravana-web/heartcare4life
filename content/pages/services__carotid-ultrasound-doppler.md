@@ -14,7 +14,9 @@
 
 ## What is a Carotid Ultrasound?
 
-A carotid ultrasound is a painless test of the two large arteries in your neck. These are the carotid arteries. They run up either side of the neck and carry blood to the brain. A small handheld probe rests on the skin over each one. It sends high frequency sound waves into the tissue. The echoes return as a live picture of the artery wall. The same probe also measures how fast the blood is moving. Speed matters here. Blood speeds up as it squeezes through a tight spot. That lets your cardiologist find plaque and judge how much it narrows the channel. Plaque is the fatty deposit that builds up inside artery walls. The test is often called a carotid Doppler. It uses no radiation, no dye, and no needles. It is safe to repeat and safe in pregnancy. The scan takes about 30 minutes, is done in the office, and needs no recovery time.
+A carotid ultrasound is a painless test of the two large arteries in your neck. These are the carotid arteries. They run up either side of the neck and carry blood to the brain. A small handheld probe rests on the skin over each one. It sends high frequency sound waves into the tissue. The echoes return as a live picture of the artery wall. The same probe also measures how fast the blood is moving. Speed matters here.
+
+Blood speeds up as it squeezes through a tight spot. That lets your cardiologist find plaque and judge how much it narrows the channel. Plaque is the fatty deposit that builds up inside artery walls. The test is often called a carotid Doppler. It uses no radiation, no dye, and no needles. It is safe to repeat and safe in pregnancy. The scan takes about 30 minutes, is done in the office, and needs no recovery time.
 
 Carotid, arterial, and venous scans all belong to the [vascular ultrasound](/services/vascular-ultrasound) family. What sets this one apart is the target. It looks at the blood supply to your brain, so the question behind it is stroke risk. The [arterial ultrasound](/services/arterial-ultrasound) covers the arms and legs instead. The [venous ultrasound](/services/venous-ultrasound) covers the veins, which fail in a different way.
 

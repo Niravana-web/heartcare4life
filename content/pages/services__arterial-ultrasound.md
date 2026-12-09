@@ -14,7 +14,9 @@
 
 ## What is an Arterial Doppler Ultrasound?
 
-An arterial Doppler ultrasound follows blood on its way out from the heart. Arteries are the vessels that carry oxygen-rich blood to the limbs and organs. When plaque narrows one of them, the tissue downstream receives less than it needs. This painless test finds the narrow spot and shows how tight it is. A small handheld device called a transducer is pressed against the skin over the artery. It sends sound waves into the body and listens for the echoes that bounce back. A computer builds two things from those echoes. One is a picture of the vessel. The other is a graph of how fast blood is moving. Color Doppler adds color for the direction of flow, which makes a blocked segment easy to spot. Most requests involve the legs, since that is where poor flow causes symptoms you can feel. The test uses no radiation, no needles, and usually no dye.
+An arterial Doppler ultrasound follows blood on its way out from the heart. Arteries are the vessels that carry oxygen-rich blood to the limbs and organs. When plaque narrows one of them, the tissue downstream receives less than it needs. This painless test finds the narrow spot and shows how tight it is. A small handheld device called a transducer is pressed against the skin over the artery.
+
+It sends sound waves into the body and listens for the echoes that bounce back. A computer builds two things from those echoes. One is a picture of the vessel. The other is a graph of how fast blood is moving. Color Doppler adds color for the direction of flow, which makes a blocked segment easy to spot. Most requests involve the legs, since that is where poor flow causes symptoms you can feel. The test uses no radiation, no needles, and usually no dye.
 
 The study is done in the office by a trained sonographer. It takes roughly 30 to 60 minutes, depending on how much of the body is examined, and needs no recovery time. Arterial studies are one branch of the wider [vascular ultrasound](/services/vascular-ultrasound) family. The neck arteries have a study of their own, the [carotid ultrasound and Doppler](/services/carotid-ultrasound-doppler). The veins are checked with a [venous ultrasound](/services/venous-ultrasound), which hunts for different problems entirely.
 
@@ -78,7 +80,9 @@ Severe disease is handled differently. So is a wound that will not heal, or pain
 
 Nothing about this study is invasive. No needle goes in, nothing is swallowed, and no dye is given. There is no radiation, so there is no dose to add up across repeat scans.
 
-Comfort depends mostly on where the probe has to go. A leg study is easy for the large majority of people. Tenderness shows up over a bruise, an inflamed vein, or a healing surgical site, and the sonographer can lighten the pressure or work around the spot. Abdominal scanning needs a firmer push and is the part people tend to mention afterward. A full map of both legs can also run close to an hour. That is a long time to lie flat with a sore back or hip, and a pillow under the knees usually solves it.
+Comfort depends mostly on where the probe has to go. A leg study is easy for the large majority of people. Tenderness shows up over a bruise, an inflamed vein, or a healing surgical site, and the sonographer can lighten the pressure or work around the spot.
+
+Abdominal scanning needs a firmer push and is the part people tend to mention afterward. A full map of both legs can also run close to an hour. That is a long time to lie flat with a sore back or hip, and a pillow under the knees usually solves it.
 
 The limits are worth understanding, because they turn up in exactly the patients who need this test. Long standing diabetes and kidney disease can leave artery walls heavily calcified. Calcium reflects sound, so those segments are hard to grade. Open wounds, dressings, and casts sit between the probe and the artery, and the scan cannot see through them. Bowel gas does the same to the abdominal vessels, which is why fasting is asked for.
 

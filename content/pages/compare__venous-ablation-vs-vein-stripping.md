@@ -12,7 +12,9 @@
 
 ## The short answer
 
-Both procedures treat the same problem. A leg vein has one way valves, and those valves have failed. So blood pools instead of returning to the heart. Vein stripping is the older surgical answer. The surgeon makes cuts at the groin and lower leg, then pulls the faulty vein out. Venous ablation is the catheter based answer. A thin fiber or catheter goes inside the vein, guided by ultrasound. The vein is then sealed shut from within, using heat, a medical adhesive, or a chemical agent. Your body reroutes the blood through healthy deeper veins. For most people with reflux in the great or small saphenous vein, ablation has become the preferred first approach. Results are comparable, while pain, bruising, and time away from work are substantially lower. Stripping remains useful for particular anatomy. And for many patients, compression and conservative care should come first.
+Both procedures treat the same problem. A leg vein has one way valves, and those valves have failed. So blood pools instead of returning to the heart. Vein stripping is the older surgical answer. The surgeon makes cuts at the groin and lower leg, then pulls the faulty vein out. Venous ablation is the catheter based answer. A thin fiber or catheter goes inside the vein, guided by ultrasound.
+
+The vein is then sealed shut from within, using heat, a medical adhesive, or a chemical agent. Your body reroutes the blood through healthy deeper veins. For most people with reflux in the great or small saphenous vein, ablation has become the preferred first approach. Results are comparable, while pain, bruising, and time away from work are substantially lower. Stripping remains useful for particular anatomy. And for many patients, compression and conservative care should come first.
 
 ## How they differ at a glance
 

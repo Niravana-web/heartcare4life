@@ -13,7 +13,9 @@
 ---
 ## What is an arrhythmia?
 
-An arrhythmia is an abnormal heart rhythm. Your heartbeat is set by an electrical signal. That signal starts in the upper chambers of the heart and travels down to the lower chambers. It tells the muscle when to squeeze. The signal can start in the wrong place, move along the wrong path or get blocked. The beat then becomes too fast, too slow or irregular. Doctors group arrhythmias by speed and origin. Tachycardia means a resting rate above 100 beats per minute. Bradycardia means a rate below 60. Premature beats are early extra beats that feel like a skip or a thud. Atrial fibrillation is the most common sustained arrhythmia, and it comes from the upper chambers. Ventricular rhythms come from the lower chambers and are more dangerous. Many arrhythmias are harmless. Others raise the risk of stroke, fainting or cardiac arrest. That is why the [National Heart, Lung, and Blood Institute](https://www.nhlbi.nih.gov/health/arrhythmias) advises having a persistent irregular rhythm evaluated.
+An arrhythmia is an abnormal heart rhythm. Your heartbeat is set by an electrical signal. That signal starts in the upper chambers of the heart and travels down to the lower chambers. It tells the muscle when to squeeze. The signal can start in the wrong place, move along the wrong path or get blocked. The beat then becomes too fast, too slow or irregular. Doctors group arrhythmias by speed and origin. Tachycardia means a resting rate above 100 beats per minute. Bradycardia means a rate below 60.
+
+Premature beats are early extra beats that feel like a skip or a thud. Atrial fibrillation is the most common sustained arrhythmia, and it comes from the upper chambers. Ventricular rhythms come from the lower chambers and are more dangerous. Many arrhythmias are harmless. Others raise the risk of stroke, fainting or cardiac arrest. That is why the [National Heart, Lung, and Blood Institute](https://www.nhlbi.nih.gov/health/arrhythmias) advises having a persistent irregular rhythm evaluated.
 
 ## Symptoms to watch for
 
@@ -61,7 +63,9 @@ Treatment depends on the type of arrhythmia, your symptoms and your stroke risk.
 
 ## What to expect at your visit
 
-Bring your medication list, including supplements and over the counter cold remedies. Note when your episodes happen, how long they last and what you were doing. Recordings from a smart watch are useful, so bring them. Your visit includes an exam, a blood pressure check and an ECG. Staff place any ordered monitor before you leave. They also explain how to mark symptoms. When the recording is read, you get a plain language explanation of what your heart was doing and what happens next. Common questions are answered on the [FAQs page](/faqs).
+Bring your medication list, including supplements and over the counter cold remedies. Note when your episodes happen, how long they last and what you were doing. Recordings from a smart watch are useful, so bring them. Your visit includes an exam, a blood pressure check and an ECG.
+
+Staff place any ordered monitor before you leave. They also explain how to mark symptoms. When the recording is read, you get a plain language explanation of what your heart was doing and what happens next. Common questions are answered on the [FAQs page](/faqs).
 
 ## When to see a cardiologist
 

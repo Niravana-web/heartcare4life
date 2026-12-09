@@ -1,3 +1,5 @@
+"use client";
+// Client component so its markup is not duplicated in the RSC payload (text-to-HTML ratio).
 import Link from "next/link";
 import JsonLd from "./JsonLd";
 import { breadcrumbLd } from "@/lib/seo";

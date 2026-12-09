@@ -15,7 +15,9 @@
 
 ## What is Angioplasty?
 
-Angioplasty is a catheter-based procedure that reopens a heart artery narrowed by plaque. Plaque is the mix of cholesterol, calcium, and fibrous tissue that builds up inside artery walls. Doctors also call the procedure percutaneous coronary intervention, or PCI. There is no chest incision. A cardiologist numbs a spot at the wrist or the groin, then passes a thin flexible tube called a catheter into the artery. Live X-ray pictures guide it to the heart. Next the cardiologist steers a soft wire across the blockage. A tiny balloon travels over that wire and inflates for a few seconds. The balloon presses the plaque outward and stretches the artery open, so blood can flow freely again. In most cases the team then places a small metal mesh tube called a stent to hold the artery open. Angioplasty takes place in a hospital catheterization laboratory, not in the office. Many patients go home the same day.
+Angioplasty is a catheter-based procedure that reopens a heart artery narrowed by plaque. Plaque is the mix of cholesterol, calcium, and fibrous tissue that builds up inside artery walls. Doctors also call the procedure percutaneous coronary intervention, or PCI. There is no chest incision. A cardiologist numbs a spot at the wrist or the groin, then passes a thin flexible tube called a catheter into the artery. Live X-ray pictures guide it to the heart.
+
+Next the cardiologist steers a soft wire across the blockage. A tiny balloon travels over that wire and inflates for a few seconds. The balloon presses the plaque outward and stretches the artery open, so blood can flow freely again. In most cases the team then places a small metal mesh tube called a stent to hold the artery open. Angioplasty takes place in a hospital catheterization laboratory, not in the office. Many patients go home the same day.
 
 ## Why Dr. Nanavati may recommend this
 

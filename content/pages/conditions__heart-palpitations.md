@@ -13,7 +13,9 @@
 ---
 ## What are heart palpitations?
 
-Heart palpitations are the sensation of feeling your own heartbeat. People describe fluttering, pounding, racing, thumping, or a skip followed by a heavy thud. You may feel it in the chest, the throat or the neck. Palpitations are a symptom, not a diagnosis. They are also extremely common. Many come from ordinary triggers: caffeine, alcohol, nicotine, stress, poor sleep, dehydration, exercise, fever, hormonal changes and some cold or asthma medications. Others come from premature beats. These are early extra beats that make the following beat feel forceful. A smaller group comes from a true [arrhythmia](/conditions/arrhythmias). That may be [atrial fibrillation](/conditions/atrial-fibrillation) or a fast rhythm from the lower chambers. Thyroid problems, anemia and low blood counts also cause palpitations. Most palpitations are harmless. Still, the [National Heart, Lung, and Blood Institute](https://www.nhlbi.nih.gov/health/arrhythmias) advises evaluation when they are frequent, prolonged, or paired with other symptoms.
+Heart palpitations are the sensation of feeling your own heartbeat. People describe fluttering, pounding, racing, thumping, or a skip followed by a heavy thud. You may feel it in the chest, the throat or the neck. Palpitations are a symptom, not a diagnosis. They are also extremely common. Many come from ordinary triggers: caffeine, alcohol, nicotine, stress, poor sleep, dehydration, exercise, fever, hormonal changes and some cold or asthma medications. Others come from premature beats.
+
+These are early extra beats that make the following beat feel forceful. A smaller group comes from a true [arrhythmia](/conditions/arrhythmias). That may be [atrial fibrillation](/conditions/atrial-fibrillation) or a fast rhythm from the lower chambers. Thyroid problems, anemia and low blood counts also cause palpitations. Most palpitations are harmless. Still, the [National Heart, Lung, and Blood Institute](https://www.nhlbi.nih.gov/health/arrhythmias) advises evaluation when they are frequent, prolonged, or paired with other symptoms.
 
 ## Symptoms to watch for
 
@@ -65,7 +67,9 @@ Most patients are treated by removing a trigger rather than by taking a new drug
 
 ## What to expect at your visit
 
-Keep a short symptom diary before you come. Note the time, the duration, what you were doing and what you had eaten or drunk. Bring your medication list including supplements, and any smart watch tracings. The visit includes an exam, blood pressure, pulse check and an ECG. If a monitor is ordered, staff apply it before you leave. They also show you how to log symptoms. When the report comes back you get a direct answer about what your heart was doing during each episode. The [FAQs page](/faqs) explains what to bring.
+Keep a short symptom diary before you come. Note the time, the duration, what you were doing and what you had eaten or drunk. Bring your medication list including supplements, and any smart watch tracings. The visit includes an exam, blood pressure, pulse check and an ECG.
+
+If a monitor is ordered, staff apply it before you leave. They also show you how to log symptoms. When the report comes back you get a direct answer about what your heart was doing during each episode. The [FAQs page](/faqs) explains what to bring.
 
 ## When to see a cardiologist
 

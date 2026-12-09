@@ -14,7 +14,9 @@
 
 ## What is transesophageal echocardiography?
 
-Transesophageal echocardiography, or TEE, is an ultrasound study of the heart taken from inside the esophagus. The esophagus is the swallowing tube that runs directly behind the heart. A slim flexible probe carries an ultrasound sensor on its tip. Your throat is numbed and sedation is given. The probe then passes through the mouth and into the esophagus. Only a thin wall separates the probe from the heart, so the pictures are far sharper than those taken through the chest wall. Ribs, lung tissue, and body habitus no longer get in the way. TEE is the preferred test when doctors need fine detail. Examples include looking for a blood clot in the upper chamber, checking an artificial valve, or searching for infection on a valve. It is a diagnostic study, not a treatment. It is also used to guide certain heart procedures in real time.
+Transesophageal echocardiography, or TEE, is an ultrasound study of the heart taken from inside the esophagus. The esophagus is the swallowing tube that runs directly behind the heart. A slim flexible probe carries an ultrasound sensor on its tip. Your throat is numbed and sedation is given. The probe then passes through the mouth and into the esophagus. Only a thin wall separates the probe from the heart, so the pictures are far sharper than those taken through the chest wall.
+
+Ribs, lung tissue, and body habitus no longer get in the way. TEE is the preferred test when doctors need fine detail. Examples include looking for a blood clot in the upper chamber, checking an artificial valve, or searching for infection on a valve. It is a diagnostic study, not a treatment. It is also used to guide certain heart procedures in real time.
 
 The study is done with continuous monitoring of your heart rhythm, blood pressure, and oxygen level.
 

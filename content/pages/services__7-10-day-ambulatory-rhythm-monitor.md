@@ -14,7 +14,9 @@
 
 ## What is a 7-10 Day Ambulatory Rhythm Monitor?
 
-A 7 to 10 day ambulatory rhythm monitor is a small wearable device. It records every heartbeat for a week or more while you go about your normal life. It is usually a single adhesive patch worn on the left side of the chest. Some versions are a compact recorder connected to two or three sticky electrodes. The monitor follows your heart's electrical signals without interruption. Brief rhythm changes are common, and a short in-office test would miss them. This longer test still captures them. You press a button whenever you feel a symptom. Your cardiologist can then line up what you felt with what your heart was doing. The device is painless, worn under clothing, and does not limit most daily activity. At the end of the recording period, the data becomes a report showing your heart rate range, any abnormal rhythms, and how often they occurred. Dr. Vimal Nanavati then reviews that report with you.
+A 7 to 10 day ambulatory rhythm monitor is a small wearable device. It records every heartbeat for a week or more while you go about your normal life. It is usually a single adhesive patch worn on the left side of the chest. Some versions are a compact recorder connected to two or three sticky electrodes. The monitor follows your heart's electrical signals without interruption. Brief rhythm changes are common, and a short in-office test would miss them.
+
+This longer test still captures them. You press a button whenever you feel a symptom. Your cardiologist can then line up what you felt with what your heart was doing. The device is painless, worn under clothing, and does not limit most daily activity. At the end of the recording period, the data becomes a report showing your heart rate range, any abnormal rhythms, and how often they occurred. Dr. Vimal Nanavati then reviews that report with you.
 
 ## Why Dr. Nanavati may recommend this
 
@@ -62,7 +64,9 @@ There is nothing to recover from. When the recording period ends, you return the
 
 The recorded data is processed and summarized into a report. This usually takes several days to a couple of weeks, depending on the device and the volume of data. Dr. Nanavati reviews the full report along with your symptom diary. He then discusses the findings with you at a follow-up visit or by phone.
 
-Results fall into a few broad groups. The recording may be normal, which is reassuring and helps rule out a dangerous rhythm as the cause of your symptoms. It may show benign extra beats that need no treatment. The [National Heart, Lung, and Blood Institute notes](https://www.nhlbi.nih.gov/health/arrhythmias) that many arrhythmias are harmless and need only monitoring. Or it may show a rhythm such as atrial fibrillation, or a fast rhythm from the lower chambers. Findings like these may lead to medication, blood thinning, or further imaging such as an [echocardiogram](/services/echocardiogram). They may also lead to a referral for a rhythm procedure.
+Results fall into a few broad groups. The recording may be normal, which is reassuring and helps rule out a dangerous rhythm as the cause of your symptoms. It may show benign extra beats that need no treatment. The [National Heart, Lung, and Blood Institute notes](https://www.nhlbi.nih.gov/health/arrhythmias) that many arrhythmias are harmless and need only monitoring.
+
+Or it may show a rhythm such as atrial fibrillation, or a fast rhythm from the lower chambers. Findings like these may lead to medication, blood thinning, or further imaging such as an [echocardiogram](/services/echocardiogram). They may also lead to a referral for a rhythm procedure.
 
 ## Risks and safety
 

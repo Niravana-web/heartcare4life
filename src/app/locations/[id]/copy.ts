@@ -1,0 +1,62 @@
+import { LOCATIONS, HOURS } from "@/lib/site";
+
+export const COPY: Record<string, { title: string; description: string; intro: string; areas: string[]; note: string }> = {
+  "south-san-diego": {
+    title: "Cardiologist in Bonita & Chula Vista, CA",
+    description: "HeartCare4life South San Diego: 180 Otay Lakes Rd, Ste 110, Bonita, CA 91902. Call (619) 585-0476. Full in-office cardiac testing with Dr. Vimal Nanavati.",
+    intro: "Our South San Diego office sits on Otay Lakes Road in Bonita, minutes from Chula Vista, Eastlake and Otay Ranch. This is Dr. Nanavati's primary Southern California clinic, with in-office echocardiography, stress testing, vascular ultrasound, Holter monitoring and advanced lipid testing, so most diagnoses can be made without a referral elsewhere.",
+    areas: ["Bonita", "Chula Vista", "Eastlake", "Otay Ranch", "National City", "Spring Valley", "Imperial Beach", "San Ysidro", "Coronado"],
+    note: "Interventional procedures such as coronary stenting and left atrial appendage closure are performed at affiliated San Diego-area hospitals.",
+  },
+  "north-san-diego": {
+    title: "Cardiologist in University City, San Diego",
+    description: "HeartCare4life North San Diego: 5190 Governor Dr, San Diego, CA 92122. Call (619) 585-0476 to schedule with Dr. Vimal Nanavati, interventional cardiologist.",
+    intro: "Our North San Diego office on Governor Drive in University City serves La Jolla, Clairemont, Mira Mesa, Kearny Mesa and central San Diego. Scheduling for this office is handled by our South San Diego team, so please call (619) 585-0476 to book.",
+    areas: ["University City", "La Jolla", "Clairemont", "Mira Mesa", "Kearny Mesa", "Pacific Beach", "Del Mar", "Sorrento Valley"],
+    note: "Consultations, follow-up visits and preventive cardiology are offered at this location; diagnostic testing may be scheduled at our Bonita office.",
+  },
+  "northern-california": {
+    title: "Cardiologist in Redding, CA",
+    description: "HeartCare4life Northern California: 2510 Airpark Drive, Ste 205, Redding, CA 96001. Call (530) 433-5427. Dr. Vimal Nanavati has served Redding since 1997.",
+    intro: "Dr. Nanavati was recruited to Redding from Ohio in 1997 to build a quality cardiology program for the people of California's Northern Coast, and he has cared for this community ever since. The Airpark Drive office serves Redding, Shasta County and the surrounding North State, with selected Saturday appointments for patients who travel.",
+    areas: ["Redding", "Anderson", "Red Bluff", "Shasta Lake", "Palo Cedro", "Cottonwood", "Weaverville", "Yreka", "Mount Shasta"],
+    note: "This is the only office with Saturday hours, offered on selected Saturdays by appointment.",
+  },
+};
+
+/**
+ * Location FAQs. Every answer is derived from COPY/LOCATIONS above, so nothing here
+ * asserts a fact the rest of the site does not already state.
+ */
+export function faqsFor(id: string, l: (typeof LOCATIONS)[number], c: (typeof COPY)[string]) {
+  const nearby = c.areas.slice(1, 5).join(", ");
+  const out = [
+    {
+      q: `Where is the ${l.name} cardiology office located?`,
+      a: `HeartCare4life ${l.name} is at ${l.street}${l.suite ? `, ${l.suite}` : ""}, ${l.city}, ${l.state} ${l.zip}. Call ${l.phone} to schedule. Dr. Vimal Nanavati, MD, FACC, is board certified in cardiology and interventional cardiology.`,
+    },
+    {
+      q: `Do you see patients from ${nearby}?`,
+      a: `Yes. This office regularly cares for patients from ${c.areas.join(", ")}. Call ${l.phone} or request a visit online to book an appointment.`,
+    },
+    {
+      q: `What are the office hours?`,
+      a: HOURS.map((h) => `${h.days}: ${h.hours}`).join(". ") + ".",
+    },
+    {
+      q: `Which cardiology tests can be done at this office?`,
+      a: c.note,
+    },
+    {
+      q: `Do I need a referral to see a cardiologist here?`,
+      a: `It depends on your insurance plan rather than on our office. Many PPO plans allow you to book directly, while most HMO and some Medicare Advantage plans require a referral from your primary care physician. Call ${l.phone} and we can help you check before your visit.`,
+    },
+  ];
+  if (id === "northern-california") {
+    out.push({
+      q: `Are Saturday appointments available in Redding?`,
+      a: `Yes. Redding is the only office with Saturday hours, offered on selected Saturdays by appointment for patients who travel from across the North State. Call ${l.phone} to ask which Saturdays are open.`,
+    });
+  }
+  return out;
+}

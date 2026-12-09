@@ -13,7 +13,9 @@
 ---
 ## What is Holter Monitoring?
 
-A Holter monitor is a small portable recorder that captures every heartbeat for 24 to 48 hours. You wear it while you go about your ordinary day. It is essentially a continuous electrocardiogram. Several sticky electrodes go on your chest. Thin wires connect them to a recorder about the size of a deck of cards, which clips to your belt or hangs from a strap. Some newer versions are a single adhesive patch with no wires at all. The recording runs without interruption. That means it captures rhythm changes while you are working, climbing stairs, arguing, eating, or asleep. Those are moments a ten second office tracing will never see. You also keep a diary of symptoms and activities. Your cardiologist can then match what you felt to what your heart was doing at that exact minute. The test is painless, involves no radiation, and does not restrict most daily activity.
+A Holter monitor is a small portable recorder that captures every heartbeat for 24 to 48 hours. You wear it while you go about your ordinary day. It is essentially a continuous electrocardiogram. Several sticky electrodes go on your chest. Thin wires connect them to a recorder about the size of a deck of cards, which clips to your belt or hangs from a strap. Some newer versions are a single adhesive patch with no wires at all.
+
+The recording runs without interruption. That means it captures rhythm changes while you are working, climbing stairs, arguing, eating, or asleep. Those are moments a ten second office tracing will never see. You also keep a diary of symptoms and activities. Your cardiologist can then match what you felt to what your heart was doing at that exact minute. The test is painless, involves no radiation, and does not restrict most daily activity.
 
 ## Why Dr. Nanavati may recommend this
 

@@ -12,7 +12,9 @@
 
 ## The short answer
 
-The choice comes down to one question: how often do your symptoms happen? A Holter monitor records every heartbeat without a break, usually for 24 or 48 hours. It is the right tool when palpitations, dizziness, or skipped beats happen most days. A short recording window will then almost certainly catch an episode. An event monitor is worn much longer, commonly two to four weeks. But it saves only selected stretches rather than everything. Some versions record when you press a button. Others detect abnormal rhythms on their own. That design suits symptoms that arrive once a week or once a month. Wear a two day Holter for a monthly symptom and you usually get a normal result that proves nothing. Wear a month long monitor for daily symptoms and you do more work than the answer requires. Match the recording window to how often your symptoms come. The test is then far more likely to be useful.
+The choice comes down to one question: how often do your symptoms happen? A Holter monitor records every heartbeat without a break, usually for 24 or 48 hours. It is the right tool when palpitations, dizziness, or skipped beats happen most days. A short recording window will then almost certainly catch an episode. An event monitor is worn much longer, commonly two to four weeks. But it saves only selected stretches rather than everything.
+
+Some versions record when you press a button. Others detect abnormal rhythms on their own. That design suits symptoms that arrive once a week or once a month. Wear a two day Holter for a monthly symptom and you usually get a normal result that proves nothing. Wear a month long monitor for daily symptoms and you do more work than the answer requires. Match the recording window to how often your symptoms come. The test is then far more likely to be useful.
 
 ## How they differ at a glance
 

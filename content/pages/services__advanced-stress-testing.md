@@ -16,7 +16,9 @@
 
 ## What is Advanced Stress Testing?
 
-Advanced stress testing is a noninvasive imaging test. It shows how well blood reaches your heart muscle, first at rest and then under stress. The test uses positron emission tomography combined with computed tomography. That combination is usually shortened to PET/CT. You receive a small amount of a radioactive tracer through a vein. The scanner then maps where that tracer travels in the heart muscle. Most patients who need this test cannot exercise hard enough. So the stress phase uses a medication rather than a treadmill. That medication widens the coronary arteries and increases blood flow. Some areas may receive less blood during stress than at rest. Those areas suggest a narrowed artery. Cardiac PET produces sharper images than older nuclear scans. It also works better in people who are overweight, and it often uses a lower radiation dose. The whole visit usually takes about one to two hours. You go home the same day.
+Advanced stress testing is a noninvasive imaging test. It shows how well blood reaches your heart muscle, first at rest and then under stress. The test uses positron emission tomography combined with computed tomography. That combination is usually shortened to PET/CT. You receive a small amount of a radioactive tracer through a vein. The scanner then maps where that tracer travels in the heart muscle. Most patients who need this test cannot exercise hard enough.
+
+So the stress phase uses a medication rather than a treadmill. That medication widens the coronary arteries and increases blood flow. Some areas may receive less blood during stress than at rest. Those areas suggest a narrowed artery. Cardiac PET produces sharper images than older nuclear scans. It also works better in people who are overweight, and it often uses a lower radiation dose. The whole visit usually takes about one to two hours. You go home the same day.
 
 ## Why Dr. Nanavati may recommend this
 

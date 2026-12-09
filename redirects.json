@@ -310,6 +310,11 @@
   "permanent": true
  },
  {
+  "source": "/appointments-interventional-cardiologist-bonita-redding-ca",
+  "destination": "/appointments",
+  "permanent": true
+ },
+ {
   "source": "/before-after-interventional-cardiologist-bonita-redding-san-diego-ca",
   "destination": "/before-and-after",
   "permanent": true

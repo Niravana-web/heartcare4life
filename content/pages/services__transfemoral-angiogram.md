@@ -16,7 +16,9 @@
 
 ## What is a transfemoral angiogram?
 
-A transfemoral angiogram is an X-ray study of your arteries, performed through the femoral artery in the groin. The skin is numbed first. A thin tube called a catheter is then placed into this large artery near the crease of the leg. The catheter is guided through the body to the heart, the legs, or whichever vessels need to be examined. Contrast dye is injected through it, and an X-ray camera records the flow. Narrowing, blockage, aneurysm, and abnormal connections all become visible on these images. You stay awake with light sedation. The study itself usually takes under an hour. The femoral artery is large, so it accommodates bigger catheters and more complex equipment than the wrist can. That makes this route the preferred choice for many advanced procedures. Treatment can often follow through the same access during the same visit.
+A transfemoral angiogram is an X-ray study of your arteries, performed through the femoral artery in the groin. The skin is numbed first. A thin tube called a catheter is then placed into this large artery near the crease of the leg. The catheter is guided through the body to the heart, the legs, or whichever vessels need to be examined. Contrast dye is injected through it, and an X-ray camera records the flow.
+
+Narrowing, blockage, aneurysm, and abnormal connections all become visible on these images. You stay awake with light sedation. The study itself usually takes under an hour. The femoral artery is large, so it accommodates bigger catheters and more complex equipment than the wrist can. That makes this route the preferred choice for many advanced procedures. Treatment can often follow through the same access during the same visit.
 
 Doctors also call this femoral access. It is diagnostic imaging, and it guides what treatment follows.
 

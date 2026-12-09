@@ -12,7 +12,9 @@
 
 ## The short answer
 
-These are two routes to the same destination. In both, a thin catheter is guided to the openings of the coronary arteries. Dye is then injected and the arteries are filmed. The difference is where the catheter goes in. Transradial access starts at the radial artery in the wrist. Transfemoral access starts at the femoral artery in the groin. For most routine coronary angiograms today, the wrist is the preferred first choice. It bleeds less, and it lets you sit up and walk sooner. Patients generally find it more comfortable. The groin still has clear roles. It gives a larger, straighter vessel. That matters for bulky equipment, complex blockages, structural heart procedures, and peripheral artery work. The groin is also the fallback when a wrist artery is too small, already used, or hard to navigate. Your arteries, and what the procedure needs to do, decide the route.
+These are two routes to the same destination. In both, a thin catheter is guided to the openings of the coronary arteries. Dye is then injected and the arteries are filmed. The difference is where the catheter goes in. Transradial access starts at the radial artery in the wrist. Transfemoral access starts at the femoral artery in the groin. For most routine coronary angiograms today, the wrist is the preferred first choice.
+
+It bleeds less, and it lets you sit up and walk sooner. Patients generally find it more comfortable. The groin still has clear roles. It gives a larger, straighter vessel. That matters for bulky equipment, complex blockages, structural heart procedures, and peripheral artery work. The groin is also the fallback when a wrist artery is too small, already used, or hard to navigate. Your arteries, and what the procedure needs to do, decide the route.
 
 ## How they differ at a glance
 

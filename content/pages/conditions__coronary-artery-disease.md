@@ -17,7 +17,9 @@
 
 ## What is coronary artery disease?
 
-Coronary artery disease, or CAD, is the buildup of cholesterol rich plaque inside the coronary arteries. These are the vessels that deliver oxygen rich blood to the heart muscle. Plaque forms slowly over decades. As it thickens, the channel narrows. The muscle downstream then receives less blood than it needs during exertion. That shortfall causes angina. Angina is the pressure or tightness people feel when they climb stairs or hurry. A plaque can also rupture. A clot then forms on top of it and blocks the artery completely. The result is a heart attack and permanent muscle damage. CAD is the most common form of heart disease. Heart disease remains the leading cause of death in the United States, according to the [Centers for Disease Control and Prevention](https://www.cdc.gov/heart-disease/). The encouraging part is that CAD responds well to treatment. Cholesterol control, blood pressure control and stopping smoking all slow or halt its progression.
+Coronary artery disease, or CAD, is the buildup of cholesterol rich plaque inside the coronary arteries. These are the vessels that deliver oxygen rich blood to the heart muscle. Plaque forms slowly over decades. As it thickens, the channel narrows. The muscle downstream then receives less blood than it needs during exertion. That shortfall causes angina. Angina is the pressure or tightness people feel when they climb stairs or hurry. A plaque can also rupture.
+
+A clot then forms on top of it and blocks the artery completely. The result is a heart attack and permanent muscle damage. CAD is the most common form of heart disease. Heart disease remains the leading cause of death in the United States, according to the [Centers for Disease Control and Prevention](https://www.cdc.gov/heart-disease/). The encouraging part is that CAD responds well to treatment. Cholesterol control, blood pressure control and stopping smoking all slow or halt its progression.
 
 ## Symptoms to watch for
 
@@ -68,7 +70,9 @@ Every patient with CAD receives medical therapy. Procedures are added when sympt
 
 ## What to expect at your visit
 
-Bring your medications and recent lab results. Also bring any prior stress test, catheterization or hospital records. Expect a conversation about what you can and cannot do physically. Exercise tolerance is a key clue. The visit includes an exam, blood pressure and an ECG. Stress testing, echocardiography and lipid testing are performed in the office. Staff will tell you how to prepare, including any food, caffeine or medication instructions. You leave with your LDL target, a medication plan and a clear next step. The office explains any recommended hospital procedure and arranges the scheduling for you. Common questions are covered on the [FAQs page](/faqs).
+Bring your medications and recent lab results. Also bring any prior stress test, catheterization or hospital records. Expect a conversation about what you can and cannot do physically. Exercise tolerance is a key clue. The visit includes an exam, blood pressure and an ECG. Stress testing, echocardiography and lipid testing are performed in the office.
+
+Staff will tell you how to prepare, including any food, caffeine or medication instructions. You leave with your LDL target, a medication plan and a clear next step. The office explains any recommended hospital procedure and arranges the scheduling for you. Common questions are covered on the [FAQs page](/faqs).
 
 ## When to see a cardiologist
 

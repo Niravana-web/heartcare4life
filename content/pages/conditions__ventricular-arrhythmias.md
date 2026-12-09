@@ -13,7 +13,9 @@
 ---
 ## What are ventricular arrhythmias?
 
-Ventricular arrhythmias are abnormal heart rhythms that start in the ventricles. The ventricles are the two lower pumping chambers. Normally the electrical signal begins in the upper chambers and travels down. Sometimes it fires from the ventricles instead. The beat then arrives early, or the rhythm runs away at high speed. There are three main types. Premature ventricular contractions, or PVCs, are single early beats that feel like a skip or a thump. They are common even in healthy hearts. Ventricular tachycardia is a run of fast beats from the ventricles that can drop blood pressure. Ventricular fibrillation is chaotic electrical activity in which the heart cannot pump at all. It causes cardiac arrest within seconds. Risk depends heavily on the underlying heart. Occasional PVCs in a structurally normal heart are usually benign. The same beats in a weakened heart matter far more, as the [National Heart, Lung, and Blood Institute](https://www.nhlbi.nih.gov/health/arrhythmias) explains.
+Ventricular arrhythmias are abnormal heart rhythms that start in the ventricles. The ventricles are the two lower pumping chambers. Normally the electrical signal begins in the upper chambers and travels down. Sometimes it fires from the ventricles instead. The beat then arrives early, or the rhythm runs away at high speed. There are three main types. Premature ventricular contractions, or PVCs, are single early beats that feel like a skip or a thump. They are common even in healthy hearts.
+
+Ventricular tachycardia is a run of fast beats from the ventricles that can drop blood pressure. Ventricular fibrillation is chaotic electrical activity in which the heart cannot pump at all. It causes cardiac arrest within seconds. Risk depends heavily on the underlying heart. Occasional PVCs in a structurally normal heart are usually benign. The same beats in a weakened heart matter far more, as the [National Heart, Lung, and Blood Institute](https://www.nhlbi.nih.gov/health/arrhythmias) explains.
 
 ## Symptoms to watch for
 
@@ -66,7 +68,9 @@ Treatment depends on the burden of extra beats. It also depends on your symptoms
 
 ## What to expect at your visit
 
-Bring your medication list, recent blood work and any prior ECGs or monitor reports. Those older records allow direct comparison. Describe when the beats occur. Say whether rest or exercise makes them worse, and whether you have ever fainted. The visit includes an exam, blood pressure and an ECG. Monitors are fitted in the office and echocardiography is performed on site. You leave knowing your PVC burden if it has been measured. You also learn whether your heart muscle is normal and what your risk actually is. Vague reassurance is not the goal. The [FAQs page](/faqs) covers preparation.
+Bring your medication list, recent blood work and any prior ECGs or monitor reports. Those older records allow direct comparison. Describe when the beats occur. Say whether rest or exercise makes them worse, and whether you have ever fainted. The visit includes an exam, blood pressure and an ECG.
+
+Monitors are fitted in the office and echocardiography is performed on site. You leave knowing your PVC burden if it has been measured. You also learn whether your heart muscle is normal and what your risk actually is. Vague reassurance is not the goal. The [FAQs page](/faqs) covers preparation.
 
 ## When to see a cardiologist
 

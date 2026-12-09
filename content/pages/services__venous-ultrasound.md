@@ -14,7 +14,9 @@
 
 ## What is venous ultrasound?
 
-Venous ultrasound is a painless scan of the veins, most often in a leg or an arm. Veins are the return route. They carry blood back toward the heart, against gravity, helped along by one-way valves. Two things go wrong in that system. A clot can block the vein. Or the valves can leak and let blood fall backward. This scan is built to answer both questions. A handheld probe called a transducer is moved over the skin with gel. Sound waves go in, and the echoes come back as a picture of the vein wall and the blood inside it. Doppler adds the direction and the speed of flow. Because it pairs a picture with a flow reading, the study is often called a venous duplex scan. One feature sets it apart from an artery scan. The sonographer presses each vein closed on purpose, to see whether it collapses.
+Venous ultrasound is a painless scan of the veins, most often in a leg or an arm. Veins are the return route. They carry blood back toward the heart, against gravity, helped along by one-way valves. Two things go wrong in that system. A clot can block the vein. Or the valves can leak and let blood fall backward. This scan is built to answer both questions. A handheld probe called a transducer is moved over the skin with gel.
+
+Sound waves go in, and the echoes come back as a picture of the vein wall and the blood inside it. Doppler adds the direction and the speed of flow. Because it pairs a picture with a flow reading, the study is often called a venous duplex scan. One feature sets it apart from an artery scan. The sonographer presses each vein closed on purpose, to see whether it collapses.
 
 There are no needles, no dye, and no radiation. Most studies take thirty to sixty minutes, and you can return to normal activity immediately afterward. Vein trouble causes swelling, aching, and skin changes, rather than the walking pain of artery disease. Arteries in the limbs are checked with an [arterial ultrasound](/services/arterial-ultrasound), and the neck arteries with a [carotid ultrasound and Doppler](/services/carotid-ultrasound-doppler). All three sit under the heading of [vascular ultrasound](/services/vascular-ultrasound).
 
@@ -53,7 +55,9 @@ Two things make this exam different from an artery scan. The first is gravity. T
 
 Gravity comes first. For a leg study, the head of the table is usually raised. Sitting your upper body up lets blood fill the leg veins the way it does when you stand. A vein that is properly full is far easier to judge. Parts of a reflux study go further and are done standing, because leaking valves only show themselves when blood is asked to travel uphill.
 
-Then comes the squeezing, and this is the heart of a clot study. The sonographer sets the probe crosswise over the vein and presses straight down. A normal vein has nothing solid inside it, so the walls meet and the vein vanishes from the screen. A vein holding a clot stays open under that same pressure. The probe then moves down a short distance and presses again. The step repeats from the groin, along the thigh, behind the knee, and into the calf. In a swollen leg this can feel tender. It should not be sharply painful, so speak up if it is.
+Then comes the squeezing, and this is the heart of a clot study. The sonographer sets the probe crosswise over the vein and presses straight down. A normal vein has nothing solid inside it, so the walls meet and the vein vanishes from the screen.
+
+A vein holding a clot stays open under that same pressure. The probe then moves down a short distance and presses again. The step repeats from the groin, along the thigh, behind the knee, and into the calf. In a swollen leg this can feel tender. It should not be sharply painful, so speak up if it is.
 
 The Doppler part comes last, and it asks the valve question. You will hear flow through the speakers, rising and falling as you breathe. The sonographer may squeeze your calf. You may be asked to bear down as though straining, or to take a deep breath. Blood should surge toward the heart and then settle. Blood that slides back down the leg instead points to a valve that is not sealing.
 

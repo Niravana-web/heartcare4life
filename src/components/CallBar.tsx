@@ -1,3 +1,7 @@
+"use client";
+// Client component on purpose: it is static markup, and as a client component the
+// RSC payload carries only a module reference instead of the whole tree, which keeps
+// every page's HTML lean (text-to-HTML ratio).
 import Link from "next/link";
 import { LOCATIONS } from "@/lib/site";
 
@@ -13,21 +17,21 @@ export default function CallBar() {
       <div className="flex items-stretch gap-px">
         <a
           href={south.phoneHref}
-          className="flex min-h-[52px] flex-1 flex-col items-center justify-center gap-0.5 px-3 py-2 text-navy no-underline"
+          className="cb-call"
         >
-          <span className="text-[.62rem] uppercase tracking-[.12em] text-ink-subtle">{south.shortName}</span>
-          <span className="text-[.9rem] font-semibold">{south.phone}</span>
+          <span className="cb-k">{south.shortName}</span>
+          <span className="cb-v">{south.phone}</span>
         </a>
         <a
           href={redding.phoneHref}
-          className="flex min-h-[52px] flex-1 flex-col items-center justify-center gap-0.5 border-x border-rule px-3 py-2 text-navy no-underline"
+          className="cb-call border-x border-rule"
         >
-          <span className="text-[.62rem] uppercase tracking-[.12em] text-ink-subtle">{redding.shortName}</span>
-          <span className="text-[.9rem] font-semibold">{redding.phone}</span>
+          <span className="cb-k">{redding.shortName}</span>
+          <span className="cb-v">{redding.phone}</span>
         </a>
         <Link
           href="/appointments/online"
-          className="flex min-h-[52px] flex-1 items-center justify-center bg-navy px-3 py-2 text-[.78rem] font-semibold uppercase tracking-[.1em] text-cream no-underline"
+          className="cb-book"
         >
           Book
         </Link>

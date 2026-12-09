@@ -12,7 +12,9 @@
 
 ## The short answer
 
-These two tests answer different questions, so one does not replace the other. An EKG records the heart's electrical signals through stickers on your chest, arms, and legs. It is also written ECG, or electrocardiogram. The test takes about five minutes. It shows rhythm problems, signs of a past heart attack, and patterns of electrical strain. An echocardiogram is an ultrasound picture of the heart in motion. It shows chamber size, valve function, and the thickness of the muscle walls. It also shows fluid around the heart, and how strongly the heart squeezes. Does your cardiologist want to know how your heart behaves electrically? The EKG answers that. Is the question how your heart is built and how well it pumps? The echocardiogram answers that. Most heart workups start with an EKG, because it is quick and low cost. An echocardiogram is added when structure or pump function is in question.
+These two tests answer different questions, so one does not replace the other. An EKG records the heart's electrical signals through stickers on your chest, arms, and legs. It is also written ECG, or electrocardiogram. The test takes about five minutes. It shows rhythm problems, signs of a past heart attack, and patterns of electrical strain. An echocardiogram is an ultrasound picture of the heart in motion.
+
+It shows chamber size, valve function, and the thickness of the muscle walls. It also shows fluid around the heart, and how strongly the heart squeezes. Does your cardiologist want to know how your heart behaves electrically? The EKG answers that. Is the question how your heart is built and how well it pumps? The echocardiogram answers that. Most heart workups start with an EKG, because it is quick and low cost. An echocardiogram is added when structure or pump function is in question.
 
 ## How they differ at a glance
 

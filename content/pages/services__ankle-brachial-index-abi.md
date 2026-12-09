@@ -13,7 +13,9 @@
 ---
 ## What is the Ankle-Brachial Index?
 
-The ankle-brachial index, or ABI, is a simple painless test. It compares the blood pressure measured at your ankle with the blood pressure measured at your arm. In a healthy circulation the two pressures are close to equal. When arteries in the legs are narrowed by plaque, pressure at the ankle drops. The ratio between the two numbers then falls below normal. That is why the ABI is the standard first test for peripheral artery disease, often shortened to PAD. In that condition, the arteries carrying blood to the legs become narrowed. The test uses ordinary blood pressure cuffs and a small handheld Doppler ultrasound probe. The probe listens to the pulse. Nothing is injected, no radiation is used, and no needles are involved. The test is done in the office in roughly 15 to 30 minutes. Dr. Vimal Nanavati can review the numbers with you the same day.
+The ankle-brachial index, or ABI, is a simple painless test. It compares the blood pressure measured at your ankle with the blood pressure measured at your arm. In a healthy circulation the two pressures are close to equal. When arteries in the legs are narrowed by plaque, pressure at the ankle drops. The ratio between the two numbers then falls below normal. That is why the ABI is the standard first test for peripheral artery disease, often shortened to PAD.
+
+In that condition, the arteries carrying blood to the legs become narrowed. The test uses ordinary blood pressure cuffs and a small handheld Doppler ultrasound probe. The probe listens to the pulse. Nothing is injected, no radiation is used, and no needles are involved. The test is done in the office in roughly 15 to 30 minutes. Dr. Vimal Nanavati can review the numbers with you the same day.
 
 ## Why Dr. Nanavati may recommend this
 
