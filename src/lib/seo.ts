@@ -68,7 +68,9 @@ function postalAddress(l: (typeof LOCATIONS)[number]) {
 export function siteLdCompact() {
   return [
     { "@type": "MedicalOrganization", "@id": ID.org, name: SITE.name, legalName: SITE.legalName, url: SITE.url, logo: abs(SITE.logo), telephone: LOCATIONS[0].phone },
-    { "@type": "Physician", "@id": ID.doctor, name: DOCTOR.fullName, url: abs(DOCTOR.route), image: abs(DOCTOR.image), medicalSpecialty: "Cardiovascular", telephone: LOCATIONS[0].phone, address: postalAddress(LOCATIONS[0]), worksFor: { "@id": ID.org } },
+    // Same dual type as physicianLd(): validators read a bare "Physician" as a
+    // LocalBusiness and reject Person properties on it.
+    { "@type": ["Physician", "Person"], "@id": ID.doctor, name: DOCTOR.fullName, url: abs(DOCTOR.route), image: abs(DOCTOR.image), medicalSpecialty: "Cardiovascular", telephone: LOCATIONS[0].phone, address: postalAddress(LOCATIONS[0]) },
     websiteLd(),
   ];
 }
