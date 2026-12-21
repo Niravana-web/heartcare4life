@@ -1,8 +1,8 @@
 ---
 {
  "route": "/services/arterial-ultrasound",
- "title": "Arterial Doppler Ultrasound",
- "h1": "Arterial Ultrasound",
+ "title": "Arterial Doppler Ultrasound of the Legs and Arms",
+ "h1": "Arterial Doppler Ultrasound",
  "description": "Arterial Doppler ultrasound uses sound waves to show blood flow through your arteries and find narrowing, clots, or aneurysms. Painless, no radiation or dye.",
  "sourceUrl": "https://www.heartcare4life.com/arterial-ultrasound-interventional-cardiologist-bonita-redding-san-diego-ca/",
  "legacyUrls": [
@@ -87,6 +87,20 @@ Abdominal scanning needs a firmer push and is the part people tend to mention af
 The limits are worth understanding, because they turn up in exactly the patients who need this test. Long standing diabetes and kidney disease can leave artery walls heavily calcified. Calcium reflects sound, so those segments are hard to grade. Open wounds, dressings, and casts sit between the probe and the artery, and the scan cannot see through them. Bowel gas does the same to the abdominal vessels, which is why fasting is asked for.
 
 When part of the picture is missing, CT or MR angiography usually fills it in. Remember too that this is a snapshot of one moment at rest. Symptoms that come and go may still need further evaluation.
+
+## Common questions
+
+### How long does an arterial Doppler test take?
+
+Most arterial Doppler ultrasound tests take 30 to 60 minutes, depending on how many arteries are checked in the legs or arms. There is no recovery time, and you can drive yourself home.
+
+### What does an arterial Doppler show?
+
+This imaging test uses high frequency sound waves to check blood flow through the arteries. It shows where an artery has narrowed or closed, how fast the blood cells are moving through it, and whether there are aneurysms or blood clots. The whooshing sound you may hear during the ultrasound test is the Doppler signal of blood moving.
+
+### When will I get my test results?
+
+Dr. Nanavati reviews the images and measurements and goes over the test results with you, usually at your follow-up visit. If a significant blockage is found, he will explain treatment options, from medicines and walking programs to procedures that reopen the artery.
 
 ## Related services and conditions
 

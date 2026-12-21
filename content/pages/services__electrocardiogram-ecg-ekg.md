@@ -1,9 +1,9 @@
 ---
 {
  "route": "/services/electrocardiogram-ecg-ekg",
- "title": "Electrocardiogram (ECG / EKG) Test",
- "h1": "Electrocardiogram (ECG / EKG)",
- "description": "An electrocardiogram records your heart's electrical activity in about ten seconds using stickers on the skin. Painless, no shocks, results read right away.",
+ "title": "EKG (ECG) Test in San Diego",
+ "h1": "Electrocardiogram (EKG / ECG)",
+ "description": "Get an EKG in San Diego: an electrocardiogram records your heart's electrical activity in about ten seconds. Painless, results read right away.",
  "sourceUrl": "https://www.heartcare4life.com/electrocardiogram-ecg-ekg-interventional-cardiologist-bonita-redding-san-diego-ca/",
  "legacyUrls": [
   "https://www.heartcare4life.com/electrocardiogram-ecg-ekg-interventional-cardiologist-bonita-redding-ca/"
@@ -81,6 +81,20 @@ The only real discomforts are minor. The electrode adhesive can cause brief redn
 The meaningful caution is interpretive. A single normal tracing does not rule out heart disease. A mildly abnormal tracing is often a harmless variant, particularly in young athletes. The tracing must be read alongside your symptoms, examination, and history. That is why it belongs in a cardiology visit rather than as an isolated result.
 
 If you have chest pain now, or pain with sweating, nausea, or breathlessness, call 911 rather than waiting for an office appointment.
+
+## Common questions
+
+### Where can I get an EKG in San Diego?
+
+HeartCare4life performs the EKG test at its Bonita office in South San Diego, usually during your visit, and Dr. Nanavati reads it the same day. Call (619) 585-0476 to book.
+
+### How long does an EKG test take?
+
+Placing the stickers takes a few minutes and the recording itself takes about ten seconds. The whole visit for the test is usually under 15 minutes.
+
+### What can an EKG find?
+
+An EKG is one of the most common diagnostic tests in cardiology. It can show an irregular rhythm such as atrial fibrillation, signs of a current or past heart attack, a thickened heart muscle, and conduction problems. A normal EKG does not rule out blocked arteries, so a stress test may be added.
 
 ## Related services and conditions
 

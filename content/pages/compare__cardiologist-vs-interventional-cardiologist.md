@@ -69,6 +69,16 @@ Complex cases sometimes need a wider team. A heart surgeon, a rhythm doctor, or 
 - Who reads my test results, and how soon will I hear?
 - What can be done at your office, and what needs a hospital?
 
+## Common questions
+
+### What is an interventional cardiologist?
+
+An interventional cardiologist is a cardiologist with one to two extra years of training in catheter based procedures. Working through a small puncture at the wrist or groin, they diagnose and treat heart and blood vessel disease without traditional open heart surgery. Common coronary interventions include angiograms, balloon angioplasty and stents. Many also treat peripheral artery disease and structural heart diseases, for example with transcatheter aortic valve replacement (TAVR).
+
+### Do I need an interventional cardiologist or a general cardiologist?
+
+Most heart care, such as managing blood pressure, cholesterol, rhythm problems and heart failure, is done by a general cardiologist. You need an interventional cardiologist when testing shows a blockage that may need opening, or when a minimally invasive procedure is planned. Dr. Nanavati is board-certified in both, so the same doctor follows you from testing to treatment.
+
 ## Talk it through with a cardiologist
 
 Dr. Vimal Nanavati, MD, FACC is board certified in both cardiology and interventional cardiology, with 32 years in practice. He founded HeartCare4life, also known as Advanced Heart Care, Inc., in 1997.

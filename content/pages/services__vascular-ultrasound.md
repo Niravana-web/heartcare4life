@@ -78,6 +78,16 @@ The shared limitation is simple. Sound has to reach the vessel in order to repor
 
 Sometimes a scan cannot answer the question. The next step is then a test that does not rely on sound at all. That is most often CT or MR angiography. Moving on to it is a normal part of a workup, not a sign that anything went wrong.
 
+## Common questions
+
+### What does a vascular ultrasound check?
+
+A vascular ultrasound examines the veins and arteries. The ultrasound uses high frequency sound waves to create real time pictures and to evaluate blood flow. It can identify blockages in the carotid artery or leg arteries, detect blood clots in the veins, and find aneurysms.
+
+### What happens during the exam?
+
+A trained technologist performs the scan. A water based gel is spread on the skin and a small probe is moved over the area. Most ultrasound exams take 30 to 60 minutes, are painless, and use no radiation.
+
 ## Related services and conditions
 
 - [Carotid ultrasound and Doppler](/services/carotid-ultrasound-doppler) for the neck arteries and stroke risk.

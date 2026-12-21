@@ -1,8 +1,9 @@
 ---
 {
  "route": "/services/ptca",
- "title": "PTCA: Coronary Balloon Angioplasty",
- "h1": "PTCA",
+ "title": "PTCA Medical Abbreviation: Balloon Angioplasty",
+ "metaTitle": "PTCA Medical Abbreviation: Balloon Angioplasty",
+ "h1": "PTCA (Percutaneous Transluminal Coronary Angioplasty)",
  "description": "PTCA uses a tiny balloon to reopen a narrowed heart artery. Learn who needs it, how to prepare, what the procedure feels like, and what recovery involves.",
  "sourceUrl": "https://www.heartcare4life.com/ptca-interventional-cardiologist-bonita-redding-san-diego-ca/",
  "legacyUrls": [
@@ -75,6 +76,20 @@ PTCA is a well established procedure with a strong safety record, but it is stil
 - Rarely, heart attack, stroke, or the need for emergency bypass surgery.
 
 Risk depends on your age, your kidney function, and how many arteries are involved. It also depends on whether the procedure is urgent. The [American Heart Association](https://www.heart.org/en/health-topics/heart-attack) describes why rapid treatment matters most during a heart attack.
+
+## Common questions
+
+### What does the medical abbreviation PTCA stand for?
+
+PTCA stands for percutaneous transluminal coronary angioplasty. Percutaneous means through the skin, transluminal means inside the vessel, coronary refers to the heart arteries, and angioplasty means reshaping a blood vessel. In plain terms, PTCA is balloon angioplasty of a heart artery done through a small needle puncture.
+
+### Is PTCA the same as getting a stent?
+
+Not quite. In PTCA a balloon catheter is threaded to the narrowing and the balloon is inflated to push plaque aside. Today a stent is usually placed during the same procedure to keep the artery open. Balloon angioplasty with or without a stent is called percutaneous coronary intervention (PCI).
+
+### How long is recovery after PTCA?
+
+Most people go home the same day or the next morning. With a wrist approach you can usually use the hand for light tasks the next day; with a groin approach, avoid heavy lifting for about a week. Most people return to desk work within a few days.
 
 ## Related services and conditions
 

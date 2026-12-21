@@ -1,8 +1,8 @@
 ---
 {
  "route": "/compare/holter-vs-event-monitor",
- "title": "Holter vs Event Monitor",
- "h1": "Holter vs Event Monitor",
+ "title": "Holter Monitor vs Event Monitor",
+ "h1": "Holter Monitor vs Event Monitor",
  "description": "Holter monitor or event monitor? Dr Vimal Nanavati explains how symptom frequency decides which heart rhythm recorder you need, in San Diego and Redding, CA.",
  "sourceUrl": "",
  "legacyUrls": [],
@@ -68,6 +68,16 @@ Practical fit counts too. Sensitive skin, job demands, and comfort with technolo
 - Can I shower, exercise, and sleep normally while wearing it?
 - Who reviews the recording, and when should I expect results?
 - If nothing is captured, what is the next step?
+
+## Common questions
+
+### What is the difference between a Holter monitor and an event monitor?
+
+A Holter monitor records every heartbeat for 24 to 48 hours, with wires that connect stickers on your chest to a small recorder. A cardiac event monitor is worn for up to 30 days and saves the heart rhythm when you press a button or when it detects an irregular heart rhythm. Choose a Holter monitor when symptoms happen daily and an event monitor when they come and go.
+
+### Can I do my daily activities while wearing the monitor?
+
+Yes. Both monitor devices are designed to record your heart during daily activities, including work, walking and sleep. Keep a short diary of symptoms and times. Most Holter recorders cannot get wet, so you skip showers while you wear the monitor.
 
 ## Talk it through with a cardiologist
 

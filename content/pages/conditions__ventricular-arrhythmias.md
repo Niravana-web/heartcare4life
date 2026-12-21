@@ -72,6 +72,16 @@ Bring your medication list, recent blood work and any prior ECGs or monitor repo
 
 Monitors are fitted in the office and echocardiography is performed on site. You leave knowing your PVC burden if it has been measured. You also learn whether your heart muscle is normal and what your risk actually is. Vague reassurance is not the goal. The [FAQs page](/faqs) covers preparation.
 
+## Common questions
+
+### Are ventricular extrasystoles dangerous?
+
+Ventricular extrasystoles, also called premature ventricular complexes (PVCs), are extra beats from the lower chambers. In a structurally normal heart they are usually harmless, even if they feel like a skipped or pounding beat. They need a closer look when they are very frequent, come in runs, cause symptoms, or occur with heart muscle disease, because a heart that cannot pump blood well is more prone to dangerous rhythms.
+
+### What is the difference between a ventricular arrhythmia and atrial fibrillation?
+
+A ventricular arrhythmia starts in the ventricles, the heart's main pumping chambers, and ranges from harmless PVCs to life-threatening ventricular tachycardia. [Atrial fibrillation](/conditions/atrial-fibrillation) starts in the upper chambers and mainly raises the risk of stroke.
+
 ## When to see a cardiologist
 
 See a cardiologist for frequent skipped beats or fainting of unknown cause. Come in for palpitations with any [chest pain](/conditions/chest-pain) or breathlessness. Also come in for PVCs found on an ECG when you have known heart disease. A family history of sudden death before age 50 warrants prompt evaluation. [Request an appointment online](/appointments/online) or call the Bonita office at (619) 585-0476.

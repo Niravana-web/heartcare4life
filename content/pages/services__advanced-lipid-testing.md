@@ -22,7 +22,7 @@ Another measure is apolipoprotein A1, or ApoA1, which reflects protective choles
 
 Cholesterol is carried through the blood inside particles. The damage to an artery is not only about how much cholesterol is present. It also depends on how many particles are knocking against the artery wall. That is the gap advanced testing is designed to close.
 
-Dr. Nanavati may suggest advanced lipid testing if you have:
+Dr. Nanavati may suggest this panel if you have:
 
 - A family history of early heart attack or stroke, especially in a parent or sibling before age 55 for men and 65 for women.
 - A normal or borderline LDL cholesterol but other risk factors such as diabetes, high blood pressure, or a history of smoking.
@@ -45,7 +45,7 @@ The [American Heart Association explains how cholesterol contributes to plaque](
 
 ## What happens during the procedure
 
-There is no procedure to undergo. Advanced lipid testing is a standard venous blood draw.
+There is no procedure to undergo. The test is a standard venous blood draw.
 
 You sit in a chair and rest your arm on a support. A soft band goes around your upper arm, and the skin is cleaned. A thin needle then goes into a vein at the inside of the elbow. One or more tubes are filled. The needle comes out. Someone holds pressure for a minute, and a small bandage goes on.
 

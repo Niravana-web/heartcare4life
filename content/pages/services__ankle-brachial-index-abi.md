@@ -1,8 +1,8 @@
 ---
 {
  "route": "/services/ankle-brachial-index-abi",
- "title": "Ankle-Brachial Index (ABI) Test",
- "h1": "Ankle Brachial Index (ABI)",
+ "title": "Ankle-Brachial Index (ABI) Test and Normal Values",
+ "h1": "Ankle-Brachial Index (ABI) Test",
  "description": "The ankle-brachial index compares blood pressure at your ankle and arm to screen for peripheral artery disease. Painless, 15 to 30 minutes, results same day.",
  "sourceUrl": "https://www.heartcare4life.com/ankle-brachial-index-abi-interventional-cardiologist-bonita-redding-san-diego-ca/",
  "legacyUrls": [
@@ -72,6 +72,24 @@ The only real discomfort is the pressure of the cuff. Some people find it briefl
 If exercise testing is added, walking may bring on the leg cramping you already experience. The treadmill is stopped as soon as you ask, and the discomfort resolves with rest.
 
 The main limitation is accuracy rather than safety. Stiff calcified arteries can produce a falsely normal or falsely high value. So a normal ABI does not always rule out disease when symptoms are convincing. In that situation additional imaging is used rather than relying on the number alone.
+
+## Common questions
+
+### What is a normal ankle-brachial index?
+
+A normal ankle-brachial index is 1.0 to 1.4. A reading of 0.91 to 0.99 is borderline, and 0.90 or below points to peripheral artery disease (PAD). A value above 1.4 usually means the leg arteries are stiff and calcified, so they cannot be squeezed by the cuff; a toe-brachial index or an [arterial ultrasound](/services/arterial-ultrasound) is then used instead.
+
+### Is an ABI test just blood pressure on the leg?
+
+In effect, yes. The ABI test takes a blood pressure reading at each ankle and in each arm, using a cuff and a small handheld Doppler probe. The higher ankle pressure is divided by the higher arm pressure. Taking BP on the leg this way is what turns ordinary blood pressure readings into a screening test for blocked leg arteries.
+
+### What is an exercise ABI?
+
+An exercise ABI repeats the ankle pressures right after you walk on a treadmill for a few minutes. Healthy arteries keep the ankle pressure steady, while narrowed arteries let it drop. The exercise ABI can uncover PAD in people whose resting test is normal but who get calf pain when they walk.
+
+### Who should have an ABI test?
+
+Anyone with leg pain or cramping on walking, foot wounds that heal slowly, or cold, pale feet. It is also used to screen people at higher risk of peripheral artery disease: smokers, people with diabetes, high blood pressure or high cholesterol, and adults over 65.
 
 ## Related services and conditions
 

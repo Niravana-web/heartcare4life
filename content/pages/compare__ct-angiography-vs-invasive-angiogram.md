@@ -67,6 +67,16 @@ One rule guides all of it. Do not enter an artery unless what you learn will cha
 - How will my kidney function be protected from the contrast dye?
 - What happens if the test result is borderline rather than clearly normal or abnormal?
 
+## Common questions
+
+### Is a CT angiogram the same as a CT with contrast?
+
+No. A CT angiogram is a CT with contrast timed and set up to show the blood vessels in fine cross sections. A routine CT with contrast looks at organs. A coronary CT angiogram also slows the heart rate and takes pictures in step with the heartbeat to show the heart arteries.
+
+### Is an angiogram the same as a cardiac cath?
+
+A coronary angiogram is the main part of a heart catheterization. During cardiac cath a catheter is passed to the heart, and contrast is injected so X-ray pictures show the blood vessels. The same procedure can measure pressures, check a heart valve, and, if a blockage is found, open it with a stent.
+
 ## Talk it through with a cardiologist
 
 Dr. Vimal Nanavati, MD, FACC is board certified in cardiology and interventional cardiology, with 32 years in practice. He founded HeartCare4life in 1997 and sees patients in South San Diego (Bonita), North San Diego, and Redding.

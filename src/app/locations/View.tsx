@@ -18,8 +18,8 @@ const BLURB: Record<string, string> = {
 export default function LocationsView({ description }: { description: string }) {
   return (
     <>
-      <JsonLd data={graph(...LOCATIONS.map(locationLd), webPageLd({ route: "/locations", title: "Practice Locations", description: description, type: "CollectionPage", about: { "@id": ID.org } }))} />
-      <PageHeader eyebrow="About" title="Practice Locations" lede="HeartCare4life serves both Southern and Northern California from three offices, plus telehealth consultations for patients anywhere in the world." crumbs={[{ name: "Home", route: "/" }, { name: "Practice Locations", route: "/locations" }]} />
+      <JsonLd data={graph(...LOCATIONS.map(locationLd), webPageLd({ route: "/locations", title: "Heart Care in San Diego and Redding", description: description, type: "CollectionPage", about: { "@id": ID.org } }))} />
+      <PageHeader eyebrow="Practice locations" title="Heart Care in San Diego and Redding" lede="HeartCare4life provides heart care in San Diego and Redding from three offices, plus telehealth consultations for patients anywhere in the world." crumbs={[{ name: "Home", route: "/" }, { name: "Practice Locations", route: "/locations" }]} />
       <div className="container-x py-14">
         <section className="max-w-[75ch] pb-6 leading-relaxed text-ink-muted" aria-labelledby="choose-office">
           <h2 id="choose-office" className="display mb-4 text-[1.75rem] text-navy">Choosing an office</h2>

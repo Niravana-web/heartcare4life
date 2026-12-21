@@ -1,8 +1,9 @@
 ---
 {
  "route": "/services/nuclear-stress-test",
- "title": "Nuclear Stress Test (Perfusion Imaging)",
- "h1": "Nuclear Stress Test",
+ "title": "Nuclear Stress Test | Nuclear Cardiology",
+ "metaTitle": "Nuclear Stress Test | Nuclear Cardiology",
+ "h1": "Nuclear Stress Test (Nuclear Cardiology Stress Testing)",
  "description": "A nuclear stress test compares blood flow to your heart at rest and under stress. Learn how to prepare, what the scan feels like, and how results are read.",
  "sourceUrl": "https://www.heartcare4life.com/nuclear-stress-test-interventional-cardiologist-bonita-redding-san-diego-ca/",
  "legacyUrls": [
@@ -77,6 +78,24 @@ Nuclear stress testing is safe for the great majority of patients, and serious e
 - Very rarely, a heart attack or a serious rhythm disturbance.
 
 Staff trained in cardiac emergencies stay with you the whole time. Tell them right away about chest pain, dizziness, or severe breathlessness. The [National Heart, Lung, and Blood Institute](https://www.nhlbi.nih.gov/health/heart-tests) reviews how stress testing is used and monitored.
+
+## Common questions
+
+### How long does a nuclear stress test take?
+
+Plan on three to four hours. Two sets of pictures are taken, one at rest and one after stress, with a waiting period in between while the tracer settles in the heart muscle. The exercise or medication part itself lasts only about 10 minutes.
+
+### Can I have caffeine before a nuclear stress test?
+
+No. Avoid caffeine for 24 hours before the test, including coffee, tea, soda, chocolate and decaf. Caffeine blocks the medicines used in a chemical stress test. Wear comfortable clothes and walking shoes, and ask which heart medicines to hold that morning.
+
+### What does a nuclear stress test show?
+
+It shows how well blood flows through the heart arteries into the heart muscle. An area that gets enough blood at rest but too little under stress suggests a narrowed artery from coronary artery disease (CAD). An area that is low in both sets of pictures can mean scar from an old heart attack. The test also measures how strongly the heart pumps, and the ECG during the test shows the heart rhythm.
+
+### Is nuclear cardiology stress testing safe?
+
+Yes, for most people. Nuclear cardiology stress testing uses a small, measured dose of a radioactive tracer that leaves the body within a day or two. Serious problems are rare, and the test is supervised by staff trained to handle any rhythm change or chest pain.
 
 ## Related services and conditions
 

@@ -1,8 +1,8 @@
 ---
 {
  "route": "/conditions/ventricular-tachycardia",
- "title": "Ventricular Tachycardia Care | San Diego",
- "h1": "Ventricular Tachycardia",
+ "title": "Ventricular Tachycardia (VT): Symptoms and Care",
+ "h1": "Ventricular Tachycardia (VT)",
  "description": "Ventricular tachycardia evaluation and treatment, from rhythm monitoring to defibrillator care, with Dr. Vimal Nanavati, MD, FACC in San Diego and Redding.",
  "sourceUrl": "https://www.heartcare4life.com/ventricular-tachycardia-interventional-cardiologist-bonita-redding-san-diego-ca/",
  "legacyUrls": [
@@ -73,6 +73,24 @@ Treatment has two aims. It stops episodes and prevents sudden cardiac arrest. Ne
 Bring your medication list, any hospital discharge paperwork and prior ECGs. Bring your device card too if you have a pacemaker or defibrillator. Describe every episode. Say how it started, how long it lasted, whether you fainted and what stopped it. The visit includes an exam, blood pressure and an ECG.
 
 Device interrogation and echocardiography are performed in the office. You will leave with a specific plan. It covers medication, monitoring, activity limits and exactly when to call 911. Family members are welcome, and CPR training is encouraged. The [FAQs page](/faqs) answers common questions.
+
+## Common questions
+
+### What are the symptoms of ventricular tachycardia?
+
+Ventricular tachycardia symptoms include a sudden fast heartbeat or pounding in the chest, dizziness or lightheadedness, shortness of breath, chest pain, and fainting. Short runs may cause only a brief flutter or no symptoms at all. Sustained VT can be life threatening because it can turn into cardiac arrest. Call 911 if a racing heartbeat comes with fainting, chest pain or trouble breathing.
+
+### What causes ventricular tachycardia?
+
+Ventricular tachycardia (VT) starts with abnormal electrical signals in the ventricles, the lower chambers of the heart. The heart beats so fast, often 150 to 250 times a minute, that the chambers do not have time to finish filling with blood, so less blood reaches the body. Common causes are scar from a past heart attack, cardiomyopathy, low potassium or magnesium, some medicines, and inherited rhythm conditions.
+
+### Is ventricular tachycardia dangerous?
+
+It can be. Non-sustained VT, lasting under 30 seconds, is often less dangerous but still needs evaluation. Sustained VT is a medical emergency. How serious VT is depends largely on the health of the heart muscle, which an [echocardiogram](/services/echocardiogram) shows.
+
+### How is ventricular tachycardia treated?
+
+Treatment depends on the cause. Options include beta blockers and other antiarrhythmic medicines, catheter ablation to destroy the small area that triggers the rhythm, and an implantable cardioverter defibrillator (ICD) that shocks the heart back to normal if VT returns. Dr. Nanavati follows ICD patients with regular [defibrillator interrogation](/services/defibrillator-interrogation).
 
 ## When to see a cardiologist
 

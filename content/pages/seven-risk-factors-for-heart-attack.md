@@ -1,8 +1,8 @@
 ---
 {
  "route": "/seven-risk-factors-for-heart-attack",
- "title": "Seven Risk Factors for Heart Attack Chula Vista, CA | Treatment for Heart Attack Bonita, CA",
- "h1": "Seven Risk Factors for Heart Attack",
+ "title": "Heart Attack Risk Factors: The Seven Major Ones",
+ "h1": "Seven Heart Attack Risk Factors",
  "description": "The seven major risk factors for heart attack explained by Dr. Vimal Nanavati: family history, high blood pressure, diabetes, diet, inactivity, smoking and drug use.",
  "sourceUrl": "https://www.heartcare4life.com/seven-risk-factors-for-heart-attack-interventional-cardiologist-bonita-redding-san-diego-ca/",
  "legacyUrls": [
@@ -33,6 +33,24 @@ Against these staggering odds, is there any way we can prevent this disastrous o
 **Smoking:** Smoking damages blood vessels and reduces oxygen levels in the blood, increasing the likelihood of heart attack. Quitting smoking can rapidly improve heart health and significantly lower cardiovascular risk.
 
 **Narcotic Drugs:** The use of narcotic or illicit drugs can place extreme stress on the heart and disrupt normal rhythms. Avoiding drug use and seeking medical support when needed can greatly reduce the risk of sudden cardiac events.
+
+## Common questions
+
+### What are the main heart attack risk factors?
+
+The major heart attack risk factors are family history of heart disease, high blood pressure, diabetes, an unhealthy diet with high cholesterol, physical inactivity, smoking, and drug use. Age and male sex also raise the risk. Each one damages the coronary arteries over time, and having several together multiplies the risk of heart disease.
+
+### Which heart attack risk factors can I change?
+
+You cannot change your age or your genes, but most other risk factors include something you can act on: stop smoking, keep blood pressure and blood sugar in range, lower LDL cholesterol, stay active most days, and keep a healthy weight. Treating these lowers your chance to develop heart disease even if it runs in your family.
+
+### What happens during a heart attack?
+
+A heart attack, or myocardial infarction, happens when a blood clot blocks one of the coronary arteries that feed the heart muscle. It usually starts at plaque left by coronary artery disease. Without blood flow, that part of the muscle begins to die within minutes, so fast treatment saves heart muscle.
+
+### How can I find out my own risk?
+
+A cardiologist can estimate your 10-year risk of coronary heart disease from your blood pressure, cholesterol, diabetes and smoking status. Extra tests such as [advanced lipid testing](/services/advanced-lipid-testing) or a coronary calcium scan help when the picture is unclear.
 
 ## Are you Having a Heart Attack?
 

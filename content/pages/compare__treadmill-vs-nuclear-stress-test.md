@@ -1,7 +1,7 @@
 ---
 {
  "route": "/compare/treadmill-vs-nuclear-stress-test",
- "title": "Treadmill vs Nuclear Stress Test",
+ "title": "Treadmill vs Nuclear Stress Test and Alternatives",
  "h1": "Treadmill vs Nuclear Stress Test",
  "description": "Treadmill or nuclear stress test? Dr Vimal Nanavati explains accuracy, radiation and who needs imaging, at HeartCare4life in San Diego and Redding, CA.",
  "sourceUrl": "",
@@ -68,6 +68,16 @@ Your symptom pattern also guides urgency. [Chest pain](/conditions/chest-pain) a
 - Would a stress echocardiogram give the same answer without radiation?
 - What would an abnormal result actually change about my treatment?
 - Should I hold any medicines or avoid caffeine before the test?
+
+## Common questions
+
+### Can I have a stress test with medication instead of a treadmill?
+
+Yes. If you cannot walk fast enough on a treadmill, a pharmacological stress test (often called a chemical stress test) uses medicine given through an IV line to stress the heart. Regadenoson or adenosine widen the heart arteries, and dobutamine speeds the heart rate. The medicine is paired with imaging, either nuclear medicine pictures or an echocardiogram.
+
+### What are the alternatives to a nuclear stress test?
+
+Alternatives to a nuclear stress test include a stress echocardiogram, which uses ultrasound and no radiation; coronary CT angiography, which shows the arteries directly; cardiac PET/CT, a sharper form of perfusion imaging; and cardiac MRI. The right cardiac stress test depends on your symptoms, such as chest pain or shortness of breath, your heart rhythm, and whether you can exercise.
 
 ## Talk it through with a cardiologist
 

@@ -1,8 +1,8 @@
 import { notFound } from "next/navigation";
 import Link from "next/link";
-import { allPages, getPage, childrenOf, excerpt } from "@/lib/content";
+import { allPages, getPage, childrenOf, excerpt, faqPairs, plainText } from "@/lib/content";
 import { CUSTOM_ROUTES, SECTION_META, crumbsFor, DIAGNOSTIC_SLUGS, comparesFor, NOT_A_PROCEDURE, COMPARE_ENTITIES } from "@/lib/routes";
-import { buildMetadata, graph, webPageLd, videoLd, abs, citationsFrom, physicianLd } from "@/lib/seo";
+import { buildMetadata, graph, webPageLd, videoLd, abs, citationsFrom, physicianLd, faqLd } from "@/lib/seo";
 import PageHeader from "@/components/PageHeader";
 import Prose from "@/components/Prose";
 import JsonLd from "@/components/JsonLd";
@@ -94,6 +94,10 @@ export default async function Page({ params }: { params: Promise<{ slug: string[
     })
     .filter(Boolean);
 
+  /** A "## Common questions" section (### question / answer) becomes FAQPage markup. */
+  const faqSection = page.body.split(/^## Common questions[ \t]*\r?$/m)[1]?.split(/^## /m)[0];
+  const faqs = faqSection ? faqPairs(faqSection).map((p) => ({ q: p.q, a: plainText(p.a) })) : [];
+
   const ld = graph(
     webPageLd({
       route, title: page.h1, description: page.description,
@@ -115,6 +119,7 @@ export default async function Page({ params }: { params: Promise<{ slug: string[
         ...(treatments.length ? { possibleTreatment: treatments } : {}),
       } : {}),
     }] : []),
+    ...(faqs.length ? [faqLd(faqs)] : []),
     ...vids.map(videoLd),
     // The doctor page carries his full Physician entity; other pages use the compact one from the layout.
     ...(route === "/dr-vimal-nanavati" ? [physicianLd()] : []),

@@ -1,7 +1,7 @@
 ---
 {
  "route": "/conditions/heart-murmur",
- "title": "Heart Murmur Evaluation | San Diego, CA",
+ "title": "Heart Murmur: Symptoms, Causes and Treatment",
  "h1": "Heart Murmur",
  "description": "Heart murmur evaluation with in-office echocardiography from Dr. Vimal Nanavati, MD, FACC at HeartCare4life in Bonita, San Diego and Redding, California.",
  "sourceUrl": "https://www.heartcare4life.com/heart-murmur-interventional-cardiologist-bonita-redding-san-diego-ca/",
@@ -67,6 +67,24 @@ Many murmurs need nothing more than reassurance and a repeat listen. When a valv
 Bring the note or report that mentioned the murmur. Also bring your medication list and any previous echocardiogram results for comparison. Your appointment includes a full cardiac exam, blood pressure and an [electrocardiogram](/services/electrocardiogram-ecg-ekg). If an echocardiogram is ordered, you lie on your left side.
 
 A technologist moves a probe over your chest with gel. It is painless and involves no needles. Dr. Nanavati reviews the images with you. He tells you plainly whether the murmur is innocent. If it is not, he tells you which valve is involved and when the next study is due. The [FAQs page](/faqs) covers what to bring.
+
+## Common questions
+
+### What causes a heart murmur?
+
+A heart murmur is the sound of turbulent blood flow heard with a stethoscope. An innocent heart murmur comes from a normal heart with fast or vigorous flow, as in children, pregnancy, fever or anemia. An abnormal murmur comes from a heart problem: a narrowed or leaking valve among the heart valves, a hole between heart chambers, or another heart defect.
+
+### What are heart murmur symptoms?
+
+An innocent murmur causes no symptoms. Heart murmur symptoms from an underlying heart disease can include shortness of breath, chest pain, dizziness or fainting, swelling of the ankles, tiredness, and in children poor feeding or growth.
+
+### When should you worry about a heart murmur?
+
+See a cardiologist for a heart murmur that is new in an adult, is loud, comes with symptoms, or was found together with an abnormal ECG or chest x-ray. These murmurs need an [echocardiogram](/services/echocardiogram) to look at the valves.
+
+### What is the treatment for a heart murmur?
+
+An innocent murmur needs no treatment. Heart murmur treatment for an abnormal murmur targets the cause: medicines such as diuretics or blood pressure drugs, blood thinners if atrial fibrillation is present, regular echocardiograms to watch a valve, or valve repair or replacement, sometimes by catheter (TAVR) instead of open surgery. Cardiac catheterization is occasionally needed before a valve procedure.
 
 ## When to see a cardiologist
 

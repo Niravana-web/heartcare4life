@@ -1,8 +1,8 @@
 ---
 {
  "route": "/conditions/coronary-artery-disease",
- "title": "Coronary Artery Disease Care | San Diego",
- "h1": "Coronary Artery Disease",
+ "title": "Coronary Artery Disease Symptoms and Treatment",
+ "h1": "Coronary Artery Disease: Symptoms and Treatment",
  "description": "Coronary artery disease testing and treatment, from stress testing to stenting, with Dr. Vimal Nanavati, MD, FACC in Bonita, San Diego and Redding, CA.",
  "sourceUrl": "https://www.heartcare4life.com/coronary-artery-disease-interventional-cardiologist-bonita-redding-san-diego-ca/",
  "legacyUrls": [
@@ -73,6 +73,24 @@ Every patient with CAD receives medical therapy. Procedures are added when sympt
 Bring your medications and recent lab results. Also bring any prior stress test, catheterization or hospital records. Expect a conversation about what you can and cannot do physically. Exercise tolerance is a key clue. The visit includes an exam, blood pressure and an ECG. Stress testing, echocardiography and lipid testing are performed in the office.
 
 Staff will tell you how to prepare, including any food, caffeine or medication instructions. You leave with your LDL target, a medication plan and a clear next step. The office explains any recommended hospital procedure and arranges the scheduling for you. Common questions are covered on the [FAQs page](/faqs).
+
+## Common questions
+
+### What are the symptoms of coronary artery disease?
+
+The most common symptom is chest pain or discomfort (angina): pressure, tightness or heaviness that comes on with effort or stress and eases with rest. Other coronary artery disease symptoms include shortness of breath, unusual tiredness, and pain that spreads to the arm, jaw, neck or back. Women, older adults and people with diabetes more often have breathlessness, nausea or fatigue rather than classic chest pain. Some people have no symptoms until a heart attack.
+
+### What causes coronary artery disease?
+
+Coronary artery disease (CAD) is caused by plaque buildup inside the coronary arteries, the vessels that carry blood flow to your heart muscle. As plaque builds, the artery narrows. If a plaque cracks, a blood clot can form on it, blocking blood flow completely and causing a heart attack. CAD is the most common type of heart disease in the United States, according to the [National Heart, Lung, and Blood Institute](https://www.nhlbi.nih.gov/health/coronary-heart-disease).
+
+### What are the risk factors for CAD?
+
+Risk factors for CAD include high blood pressure, high LDL cholesterol, diabetes, smoking, a family history of early coronary heart disease, excess weight, inactivity and older age. See the [seven risk factors for heart attack](/seven-risk-factors-for-heart-attack) for how each one adds to your risk.
+
+### What is the treatment for coronary artery disease?
+
+Treatment for coronary artery disease starts with lifestyle changes and medicines: statins to lower cholesterol, aspirin or other blood thinners, and drugs to control blood pressure and angina. When a blockage keeps limiting blood flow, the artery can be reopened with [angioplasty](/services/angioplasty) and [stenting](/services/coronary-stenting), or bypassed with surgery. Over years, untreated CAD can weaken the heart so it can't pump as well, which is why steady follow-up matters.
 
 ## When to see a cardiologist
 
