@@ -18,7 +18,7 @@ export const COPY: Record<string, { title: string; description: string; intro: s
   "poway": {
     title: "Cardiologist in Poway, CA",
     description: "HeartCare4life Poway: 15525 Pomerado Rd, Ste E6, Poway, CA 92064. Call (619) 585-0476 to schedule with Dr. Vimal Nanavati, interventional cardiologist.",
-    intro: "Our Poway office is on Pomerado Road, convenient for patients in Poway, Rancho Bernardo and the inland communities of North San Diego County. Every visit is with Dr. Vimal Nanavati, who is board certified in cardiology and interventional cardiology. Please call (619) 585-0476 to book.",
+    intro: "Our Poway office is on Pomerado Road, convenient for patients in Poway, Rancho Bernardo and the inland communities of North San Diego County. Dr. Vimal Nanavati is board certified in cardiology and interventional cardiology. Please call (619) 585-0476 to book.",
     areas: ["Poway", "Rancho Bernardo", "Rancho Peñasquitos", "Carmel Mountain Ranch", "Sabre Springs", "Scripps Ranch", "4S Ranch", "Ramona"],
     note: "Please call (619) 585-0476 before your visit to ask which tests are available at this office. Our Bonita office offers in-office echocardiography, stress testing, vascular ultrasound and Holter monitoring.",
     nearbyAnswer: "Yes. The Poway office is a convenient choice for patients from Rancho Bernardo, Rancho Peñasquitos, Carmel Mountain Ranch, Sabre Springs, Scripps Ranch, 4S Ranch and Ramona. Call (619) 585-0476 or request a visit online to book an appointment.",
@@ -60,6 +60,21 @@ export function faqsFor(id: string, l: (typeof LOCATIONS)[number], c: (typeof CO
       a: `It depends on your insurance plan rather than on our office. Many PPO plans allow you to book directly, while most HMO and some Medicare Advantage plans require a referral from your primary care physician. Call ${l.phone} and we can help you check before your visit.`,
     },
   ];
+  const place = { "south-san-diego": "Bonita or Chula Vista", "north-san-diego": "San Diego", poway: "Poway", "northern-california": "Redding" }[id] ?? l.city;
+  out.push(
+    {
+      q: `How do I choose a cardiologist in ${place}?`,
+      a: `Check four things: board certification in cardiology, experience with your type of heart problem, which heart tests can be done in the office, and whether your insurance is accepted. At HeartCare4life, Dr. Vimal Nanavati, MD, FACC, is board certified in both cardiology and interventional cardiology and has 32 years of experience. Call ${l.phone} to ask about insurance.`,
+    },
+    {
+      q: `What heart conditions does HeartCare4life treat in ${place}?`,
+      a: "Dr. Nanavati sees patients for chest pain, coronary artery disease, atrial fibrillation and other arrhythmias, palpitations, heart murmurs, high cholesterol risk, aortic aneurysm and leg circulation problems. Procedures such as coronary stenting are done at affiliated hospitals. For severe or sudden chest pain, call 911.",
+    },
+    {
+      q: "What should I bring to my first appointment?",
+      a: "Bring your insurance card, a list of your medicines and doses, past heart test results, recent lab work and hospital records. Write down your symptoms, when they happen and any family history of heart disease.",
+    },
+  );
   if (id === "northern-california") {
     out.push({
       q: `Are Saturday appointments available in Redding?`,

@@ -87,6 +87,10 @@ Noninvasive cardiology uses tests done from outside the body, such as an EKG, ec
 
 A cardiologist diagnoses heart disease and treats it with medicines and, for interventional cardiologists, catheter procedures. A cardiothoracic surgeon operates on the heart, lungs and chest, for example in bypass surgery.
 
+### What is the difference between a heart failure specialist and a cardiologist?
+
+A general cardiologist treats most heart conditions, including many cases of heart failure. A heart failure specialist has extra training in advanced heart failure, such as heart pumps and transplant evaluation. Your cardiologist can refer you if you need that care.
+
 ## Talk it through with a cardiologist
 
 Dr. Vimal Nanavati, MD, FACC is board certified in both cardiology and interventional cardiology, with 32 years in practice. He founded HeartCare4life, also known as Advanced Heart Care, Inc., in 1997.

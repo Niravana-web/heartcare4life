@@ -92,6 +92,10 @@ Commonly every three to six months, with some checks sent from a home transmitte
 
 The visit is very similar. Both pacemakers and ICDs are read wirelessly with a programmer. An ICD check also reviews any shocks and the settings that decide when one is given. If you have a pacemaker, see [pacemaker interrogation](/services/pacemaker-interrogation).
 
+### What is a cardiac device interrogation?
+
+It is a painless check of an implanted heart device, such as a pacemaker, ICD or loop recorder. A programmer reads the battery, leads, settings and any rhythms the device has stored. See also [pacemaker interrogation](/services/pacemaker-interrogation).
+
 ## Related services and conditions
 
 - [Ventricular arrhythmias](/conditions/ventricular-arrhythmias), the rhythms an ICD is designed to treat.

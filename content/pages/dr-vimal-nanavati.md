@@ -105,6 +105,28 @@ Cardiology, cardiovascular disease, interventional cardiology, internal medicine
 
 ![Five Star](/images/five-star.png)
 
+## Common questions
+
+### Who is Dr. Vimal Nanavati?
+
+Dr. Vimal Nanavati, MD, FACC, is an interventional cardiologist in California with 32 years of experience. He is board certified in cardiology and interventional cardiology, and he founded HeartCare4life (Advanced Heart Care, Inc.) in 1997.
+
+### Where does Dr. Nanavati see patients?
+
+He sees patients at four California [offices](/locations): Bonita, North San Diego (Governor Drive), Poway and Redding. Call (619) 585-0476 for the San Diego area or (530) 433-5427 for Redding.
+
+### What should I expect at a consultation with Dr. Nanavati?
+
+He reviews your symptoms, medical history, medicines and earlier tests, examines you, and explains what he thinks is going on. He may suggest a test such as an [EKG](/services/electrocardiogram-ecg-ekg) or [echocardiogram](/services/echocardiogram). You then decide on a plan together.
+
+### Does Dr. Nanavati offer second opinions by video?
+
+Yes. He offers [telehealth](/appointments/telehealth) second opinions in interventional cardiology, and [international consultations](/appointments/international).
+
+### Has Dr. Nanavati won any awards?
+
+He has been named a San Diego County Top Doctor several times, including in 2017, 2018, 2019, 2020 and 2021.
+
 ## Testimonials Happy Patients
 
 - My original interaction with Dr. Nanavati came in 2001, when I had begun experiencing chest pains. I was the Vice President of Instruction & Student Affairs/Deputy Superintendent at Shasta College in Redding, California. Because the work was extr...
