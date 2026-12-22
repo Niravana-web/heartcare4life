@@ -12,7 +12,7 @@ export default function VideoGrid({ description }: { description: string }) {
   const list = [...videos].sort((a, b) => a.title.localeCompare(b.title));
   return (
     <>
-      <JsonLd data={graph(webPageLd({ route: "/videos", title: "Videos", description, type: "CollectionPage" }), { "@type": "ItemList", itemListElement: list.map((v) => ({ "@type": "ListItem", position: i + 1, item: videoLd(v) })) })} />
+      <JsonLd data={graph(webPageLd({ route: "/videos", title: "Videos", description, type: "CollectionPage" }), { "@type": "ItemList", itemListElement: list.map((v, i) => ({ "@type": "ListItem", position: i + 1, item: videoLd(v) })) })} />
       <div className="grid gap-x-8 gap-y-12 sm:grid-cols-2 lg:grid-cols-3">
         {list.map((v) => (
           <Reveal key={v.id} as="article">
