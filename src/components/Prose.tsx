@@ -1,3 +1,5 @@
+import YouTube from "./YouTube";
+import videos from "../../content/videos.json";
 import ReactMarkdown from "react-markdown";
 import remarkGfm from "remark-gfm";
 import Link from "next/link";
@@ -36,6 +38,8 @@ export default function Prose({ body, className = "" }: { body: string; classNam
               const isMap = url.includes("google.com/maps");
               const isYt = url.includes("youtube");
               if (!url) return null;
+              const ytId = isYt ? url.match(/embed\/([\w-]{11})/)?.[1] : undefined;
+              if (ytId) return <YouTube id={ytId} title={videos.find((v) => v.id === ytId)?.title ?? "HeartCare4life video"} />;
               if (!isMap && !isYt) return <div className="embed"><iframe src={url} title="Embedded video" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowFullScreen referrerPolicy="strict-origin-when-cross-origin" /></div>;
               return (
                 <div className={`embed ${isMap ? "map" : ""}`}>

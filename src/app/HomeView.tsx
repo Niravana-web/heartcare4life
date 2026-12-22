@@ -55,7 +55,7 @@ export default function HomeView({ conditions }: { conditions: { route: string; 
             Welcome to HeartCare4life. Dr. Vimal Nanavati is a board-certified <Link href="/dr-vimal-nanavati">interventional cardiologist</Link> with 32 years of experience, caring for patients in <Link href="/locations#south-san-diego">Bonita (South San Diego)</Link>, <Link href="/locations#north-san-diego">North San Diego</Link>, <Link href="/locations#poway">Poway</Link> and <Link href="/locations#northern-california">Redding (Northern California)</Link>. We provide comprehensive in-office testing to get to the correct diagnosis, and minimally invasive treatment when it is needed.
           </p>
           <p className="mt-5 flex flex-wrap items-center gap-3 text-[.875rem] tracking-[.04em] text-ink-subtle">
-            <span>Bonita · San Diego · Redding</span><span className="h-1 w-1 rounded-full bg-ink-subtle" />
+            <span>Bonita · San Diego · Poway · Redding</span><span className="h-1 w-1 rounded-full bg-ink-subtle" />
             <a href="tel:+16195850476" className="link-u">(619) 585-0476</a><span className="h-1 w-1 rounded-full bg-ink-subtle" />
             <a href="tel:+15304335427" className="link-u">(530) 433-5427</a>
           </p>
@@ -68,7 +68,7 @@ export default function HomeView({ conditions }: { conditions: { route: string; 
         <SectionHead eyebrow="Our services" title="Advanced care for a healthier heart." lede="We provide comprehensive in-office testing to get to the correct diagnosis. Here are a few of the reasons patients choose HeartCare4life." />
         <ul className="m-0 grid list-none gap-x-10 gap-y-0 p-0 sm:grid-cols-2 lg:grid-cols-3">
           {FEATURED_SERVICES.map(([label, href], i) => (
-            <Reveal key={href} as="li" delay={i * 0.05} className="border-t border-rule">
+            <Reveal key={href} as="li" className="border-t border-rule">
               <Link href={href} className="group flex items-baseline justify-between py-4 font-serif text-[1.35rem] text-navy no-underline"><span className="group-hover:underline underline-offset-4">{label}</span><span aria-hidden="true" className="text-ink-subtle transition group-hover:translate-x-1">→</span></Link>
             </Reveal>
           ))}
@@ -83,7 +83,7 @@ export default function HomeView({ conditions }: { conditions: { route: string; 
             {/* eslint-disable-next-line @next/next/no-img-element */}
             <img src="/images/dr-vimal-nanavati-hme.webp" alt="Dr. Vimal Nanavati, board certified in cardiology and interventional cardiology" className="w-full rounded-lg" loading="lazy" width={760} height={950} />
           </Reveal>
-          <Reveal delay={0.1}>
+          <Reveal>
             <p className="eyebrow mb-4">Your cardiologist</p>
             <h2 className="display text-[clamp(2rem,3.6vw,3rem)]">Dr. Vimal Nanavati, MD, FACC</h2>
             <p className="mt-2 text-[.8rem] font-bold uppercase tracking-[.16em] text-navy">{DOCTOR.boardCertified}</p>
@@ -99,7 +99,7 @@ export default function HomeView({ conditions }: { conditions: { route: string; 
         <SectionHead eyebrow="Interventional & preventive cardiology" title="Three things patients ask about most." />
         <div className="grid gap-10 md:grid-cols-3">
           {SPOTLIGHT.map((s, i) => (
-            <Reveal key={s.href} as="article" delay={i * 0.08} className="flex flex-col border-t border-rule-strong pt-6">
+            <Reveal key={s.href} as="article" className="flex flex-col border-t border-rule-strong pt-6">
               {/* eslint-disable-next-line @next/next/no-img-element */}
               <img src={s.img} alt={s.title} className="mb-5 aspect-[4/3] w-full rounded-lg object-cover" loading="lazy" />
               <h3 className="m-0 font-serif text-[1.5rem] font-normal leading-tight text-navy"><Link href={s.href} className="no-underline hover:underline underline-offset-4">{s.title}</Link></h3>
@@ -116,7 +116,7 @@ export default function HomeView({ conditions }: { conditions: { route: string; 
           <SectionHead eyebrow="Conditions" title="What we see most." lede="Clear, plain-language explanations of the heart conditions Dr. Nanavati diagnoses and treats every day." />
           <div className="grid gap-x-10 md:grid-cols-2">
             {conditions.map((c, i) => (
-              <Reveal key={c.route} delay={i * 0.04} className="grid gap-2 border-t border-rule py-5 sm:grid-cols-[220px_minmax(0,1fr)] sm:gap-8">
+              <Reveal key={c.route} className="grid gap-2 border-t border-rule py-5 sm:grid-cols-[220px_minmax(0,1fr)] sm:gap-8">
                 <h3 className="m-0 font-serif text-[1.25rem] font-normal text-navy"><Link href={c.route} className="no-underline hover:underline underline-offset-4">{c.h1}</Link></h3>
                 <p className="m-0 text-[.95rem] leading-relaxed text-ink-muted">{c.excerpt}</p>
               </Reveal>
@@ -132,7 +132,7 @@ export default function HomeView({ conditions }: { conditions: { route: string; 
           <SectionHead eyebrow="Testimonials" title="Happy patients." lede="Five-star reviews from Google, Healthgrades, Zocdoc and patients who wrote to us directly." />
           <div className="grid gap-8 md:grid-cols-3">
             {featured.map((t, i) => (
-              <Reveal key={i} as="article" delay={i * 0.08} className="flex flex-col border-t border-rule-strong pt-6">
+              <Reveal key={i} as="article" className="flex flex-col border-t border-rule-strong pt-6">
                 <p className="mb-3 text-navy" aria-label={`${t.stars} out of 5 stars`}>{"★".repeat(t.stars)}</p>
                 <blockquote className="m-0 flex-1 font-serif text-[1.15rem] italic leading-snug text-ink">“{t.text.length > 320 ? t.text.slice(0, 320).replace(/\s\S*$/, "") + "…" : t.text}”</blockquote>
                 <p className="mb-0 mt-4 text-[.8rem] uppercase tracking-[.14em] text-ink-subtle">~ {t.name || "Patient"} · {t.source}</p>
@@ -148,7 +148,7 @@ export default function HomeView({ conditions }: { conditions: { route: string; 
         <SectionHead eyebrow="Prevention" title="Seven risk factors for heart attack." />
         <dl className="m-0 grid gap-x-10 md:grid-cols-2">
           {RISKS.map(([t, b], i) => (
-            <Reveal key={t} delay={i * 0.04} className="border-t border-rule py-5">
+            <Reveal key={t} className="border-t border-rule py-5">
               <dt className="font-serif text-[1.25rem] text-navy">{t}</dt>
               <dd className="m-0 mt-1.5 text-[.95rem] leading-relaxed text-ink-muted">{b}</dd>
             </Reveal>
@@ -163,7 +163,7 @@ export default function HomeView({ conditions }: { conditions: { route: string; 
           <SectionHead eyebrow="Featured videos" title="Helpful videos." lede="Discover our featured interviews, talks, and educational content about cardiovascular health and innovative treatments." />
           <div className="grid gap-8 sm:grid-cols-2 lg:grid-cols-3">
             {vids.map((v, i) => (
-              <Reveal key={v.id} as="article" delay={i * 0.06}>
+              <Reveal key={v.id} as="article">
                 <YouTube id={v.id} title={v.title} />
                 <h3 className="mt-3 font-serif text-[1.15rem] font-normal leading-snug text-navy">{v.title}</h3>
               </Reveal>

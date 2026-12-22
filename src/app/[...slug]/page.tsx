@@ -182,7 +182,7 @@ export default async function Page({ params }: { params: Promise<{ slug: string[
         {isHub && (
           <div className="mt-12 grid gap-8 border-t border-rule pt-10 sm:grid-cols-2 lg:grid-cols-3">
             {kids.map((k, i) => (
-              <Reveal key={k.route} delay={(i % 3) * 0.06} as="article" className="flex flex-col border-t border-rule-strong pt-5">
+              <Reveal key={k.route} as="article" className="flex flex-col border-t border-rule-strong pt-5">
                 <h2 className="m-0 font-serif text-[1.4rem] font-normal leading-tight text-navy"><Link href={k.route} className="no-underline hover:underline underline-offset-4">{k.h1}</Link></h2>
                 <p className="mb-4 mt-2 flex-1 text-[.95rem] leading-relaxed text-ink-muted">{excerpt(k)}</p>
                 <Link href={k.route} className="link-u text-[.875rem]">Read →</Link>

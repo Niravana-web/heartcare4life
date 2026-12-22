@@ -79,6 +79,20 @@ Loop recorder placement is a low-risk minor procedure, and serious complications
 
 Call the office for spreading redness, drainage, fever, or worsening pain. Most current recorders are safe in an MRI scanner under specific conditions, so tell any imaging center that you have one. [MedlinePlus](https://medlineplus.gov/arrhythmia.html) offers a plain-language overview of the rhythm problems these monitors are designed to catch. The device does not shock you and does not pace your heart. Airport security, microwaves, and household electronics do not harm it.
 
+## Common questions
+
+### What is an implantable loop recorder used for?
+
+It watches your heart rhythm for a long time to find the cause of rare symptoms, such as unexplained fainting or a stroke with no clear cause.
+
+### Is getting a loop recorder painful?
+
+The skin on your chest is numbed first. Placement usually takes about 15 to 20 minutes. Mild soreness and bruising for about a week are normal.
+
+### How long does a loop recorder stay in?
+
+It can stay in for several years, depending on the model and its battery. It can be removed once it has given an answer or the battery runs down.
+
 ## Related services and conditions
 
 - [Pacemaker interrogation](/services/pacemaker-interrogation) for patients who already have a pacing device.

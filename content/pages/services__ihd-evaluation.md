@@ -82,6 +82,20 @@ Coronary angiography is the most invasive step. It carries small risks of bleedi
 
 The guiding principle is simple. Each test should be ordered only when its result will change what happens next.
 
+## Common questions
+
+### What is ischemic heart disease?
+
+Ischemic heart disease means the heart muscle is not getting enough blood, most often because plaque has narrowed the coronary arteries. It is closely related to [coronary artery disease](/conditions/coronary-artery-disease).
+
+### What tests are used to check for ischemic heart disease?
+
+Common tests are an ECG, blood work, an [echocardiogram](/services/echocardiogram) and a stress test. If these suggest a severe blockage, a coronary angiogram in a hospital shows the arteries directly.
+
+### Can ischemic heart disease be treated without surgery?
+
+Often, yes. Many people do well with medicines, exercise, a healthier diet and quitting smoking. Some also need a stent or bypass surgery.
+
 ## Related services and conditions
 
 - [Coronary artery disease](/conditions/coronary-artery-disease), the underlying diagnosis.

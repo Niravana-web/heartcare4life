@@ -74,6 +74,24 @@ Bring every medication bottle or an accurate list. Also bring any tracings from 
 
 Echocardiography and monitor placement are typically arranged the same day. You will leave with a clear answer on three points. You will know whether you need a blood thinner and how your rate will be controlled. You will also know the plan if AFib returns. The [FAQs page](/faqs) answers common questions about preparing for a first visit.
 
+## Common questions
+
+### What are the symptoms of AFib?
+
+Common AFib symptoms are an irregular or racing heartbeat, tiredness, shortness of breath, dizziness and chest discomfort. Some people feel nothing, and atrial fibrillation is found on a routine ECG.
+
+### How is atrial fibrillation treated?
+
+Atrial fibrillation treatment has three aims: lower the risk of stroke, control the heart rate, and restore a normal rhythm when that helps. Options include blood thinners, rate or rhythm medicines, cardioversion and catheter ablation. Treating high blood pressure, sleep apnea and excess weight also helps.
+
+### Why does AFib raise the risk of stroke?
+
+The upper chambers quiver instead of squeezing fully, so blood can pool and form a clot. If a clot travels to the brain, it causes a stroke. That is why many people with AFib take a blood thinner or consider [LAA closure](/services/left-atrial-appendage-closure).
+
+### Can irregular heartbeat cause breathing problems?
+
+Yes. AFib and other rhythm problems can make the heart pump less well, which may leave you short of breath. Call 911 if trouble breathing is severe or comes with chest pain or fainting.
+
 ## When to see a cardiologist
 
 Make an appointment if your pulse is irregular. Do the same if a watch or blood pressure cuff has flagged an irregular rhythm. Unexplained [palpitations](/conditions/heart-palpitations), breathlessness or fatigue are also reasons. AFib often accompanies [coronary artery disease](/conditions/coronary-artery-disease) and high blood pressure, so a full cardiac assessment is worthwhile. [Request an appointment online](/appointments/online) or call the Bonita office at (619) 585-0476.

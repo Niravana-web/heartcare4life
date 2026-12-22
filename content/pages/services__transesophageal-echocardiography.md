@@ -75,6 +75,20 @@ TEE is a safe test in experienced hands, and serious complications are uncommon.
 
 Call the office promptly for chest or abdominal pain, difficulty swallowing, vomiting blood, or fever after the test. [MedlinePlus](https://medlineplus.gov/heartdiseases.html) offers background reading on the heart conditions this study evaluates.
 
+## Common questions
+
+### Is an esophageal sonogram the same as a TEE?
+
+Yes. Esophageal sonogram, esophageal echo and TEE all refer to transesophageal echocardiography, an ultrasound of the heart taken from a thin probe in the esophagus.
+
+### Does a TEE hurt?
+
+Your throat is numbed and you are given sedation, so most people feel little and remember little of the test. A mild sore throat afterward is common and usually passes quickly.
+
+### Why have a TEE instead of a standard echocardiogram?
+
+The esophagus sits directly behind the heart, so the pictures are clearer. That helps when looking for a clot in the left atrial appendage, a valve infection, or detail that a [transthoracic echocardiogram](/services/transthoracic-echocardiography) cannot show.
+
 ## Related services and conditions
 
 - [Transthoracic echocardiography](/services/transthoracic-echocardiography), the standard ultrasound through the chest wall.

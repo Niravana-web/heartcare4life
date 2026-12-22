@@ -72,6 +72,24 @@ A few small points are worth knowing. During brief testing you may feel a few se
 
 Between visits, keep your device card with you and avoid resting a mobile phone directly over the generator. Tell every clinician you see that you have a pacemaker. [MedlinePlus](https://medlineplus.gov/pacemakersandimplantabledefibrillators.html) has practical guidance on living with an implanted cardiac device.
 
+## Common questions
+
+### What does it mean to interrogate a pacemaker?
+
+It means reading the information stored in the device. A programmer communicates wirelessly with the pacemaker and shows its battery life, lead function, settings and recorded heart rhythms.
+
+### How do you interrogate a pacemaker?
+
+A small wand is held over the device, or it connects wirelessly. The clinician reviews the data, briefly tests the leads, and adjusts the settings if needed. There are no needles, and it usually takes 15 to 30 minutes.
+
+### How often should a pacemaker be checked?
+
+Typically every three to twelve months, depending on the device and its age. Many devices also send information from home between office visits.
+
+### Is a pacemaker check the same as a defibrillator check?
+
+The visit is similar, but an ICD check also reviews any shocks the device has given. See [defibrillator interrogation](/services/defibrillator-interrogation).
+
 ## Related services and conditions
 
 - [Defibrillator interrogation](/services/defibrillator-interrogation) for implanted defibrillators.

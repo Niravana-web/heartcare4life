@@ -72,6 +72,20 @@ Bring a medication list. Also bring any records from an emergency room or urgent
 
 Staff explain how to prepare, including whether to hold caffeine or a particular medication. You leave with an explanation of the likely cause and the tests being ordered. You also get clear instructions on when to call 911 in the meantime. More preparation details are on the [FAQs page](/faqs).
 
+## Common questions
+
+### What kind of doctor should I see for chest pain?
+
+If chest pain is severe, lasts more than a few minutes, or comes with sweating, nausea or shortness of breath, call 911. For chest discomfort that is mild, comes and goes, or happens with exertion, see a cardiologist promptly.
+
+### How do I know if chest pain is from my heart?
+
+You cannot be sure by feel alone. Heart pain is often pressure or squeezing that comes with activity and eases with rest. Pain that is sharp or changes with breathing or position is less typical, but it still deserves a check.
+
+### What tests are done for chest pain?
+
+An ECG and blood tests come first. Depending on the results, you may need an echocardiogram, a stress test or [coronary CT angiography](/services/coronary-ct-angiography).
+
 ## When to see a cardiologist
 
 Schedule an evaluation for chest discomfort with activity. Do the same for pain that has been dismissed but keeps returning. An emergency room visit that did not find an answer is another reason. Anyone with a family history of early heart disease, diabetes, high cholesterol or [aortic aneurysm](/conditions/aortic-aneurysm) should be assessed. [Request an appointment online](/appointments/online) or call the Bonita office at (619) 585-0476.

@@ -14,6 +14,8 @@
  ]
 }
 ---
+**The short version:** the seven major cardiac risk factors are family history, high blood pressure, diabetes, a diet high in saturated fat and cholesterol, inactivity, smoking and drug use. Most of them can be treated or changed, and doing so lowers your risk of heart attack.
+
 A heart attack is a potentially disastrous situation in a person's life, irrevocably changing his or her life forever. Indeed, a heart attack can take your life. This year 4 to 5 million people will be evaluated in US Emergency Rooms for chest pain. Of these, 2 million will be diagnosed with acute coronary syndrome (chest pain arising from active coronary disease). 1.5 million will experience an acute heart attack.
 
 Of the 1.5 million patients suffering an acute heart attack, one-half million will die, with 50% of these deaths occurring within the first hour. Including those who die before reaching the hospital, the first prolonged attack of pain has a 34% fatality rate and in 17% of patients, it is the first, last, and only symptom.
@@ -43,6 +45,10 @@ The major heart attack risk factors are family history of heart disease, high bl
 ### Which heart attack risk factors can I change?
 
 You cannot change your age or your genes, but most other risk factors include something you can act on: stop smoking, keep blood pressure and blood sugar in range, lower LDL cholesterol, stay active most days, and keep a healthy weight. Treating these lowers your chance to develop heart disease even if it runs in your family.
+
+### How can I lower my risk of a heart attack?
+
+Stop smoking, treat high blood pressure and high cholesterol, control diabetes, be active most days, eat more vegetables, fruit and whole grains, and keep a healthy weight. Take prescribed medicines as directed. The American Heart Association's [Life's Essential 8](https://www.heart.org/en/healthy-living/healthy-lifestyle/lifes-essential-8) covers these ways to prevent a heart attack.
 
 ### What happens during a heart attack?
 

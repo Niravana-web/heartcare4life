@@ -128,7 +128,17 @@ img, video, svg { display: block; max-width: 100%; }
 .ft-social:hover { transform: translateY(-1px); border-color: rgba(255,255,255,.6); background: rgba(255,255,255,.15); }
 .ft-social svg { height: 17px; width: 17px; fill: currentColor; }
 .yt { position: relative; aspect-ratio: 16 / 9; overflow: hidden; border-radius: .5rem; background: #000; }
-.yt iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; }
+.yt iframe, .yt a, .yt img { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; }
+.yt img { max-width: none; margin: 0; border-radius: 0; object-fit: cover; }
+.yt svg { position: absolute; left: 50%; top: 50%; width: 68px; height: 48px; transform: translate(-50%, -50%); }
+.yt rect { fill: #152030; fill-opacity: .85; transition: fill .15s; }
+.yt path { fill: #fff; }
+.yt a:hover rect, .yt a:focus-visible rect { fill: #b3262e; fill-opacity: 1; }
+.yt a:focus-visible { outline: 3px solid #b3262e; outline-offset: -3px; }
+.hero-in { animation: hero-in .9s ease-out both; }
+@keyframes hero-in { from { opacity: 0; transform: translateY(14px); } }
+.menu-in { animation: menu-in .2s ease-out; }
+@keyframes menu-in { from { opacity: 0; transform: translateY(-8px); } }
 .sm-list { margin: 0; padding: 0; list-style: none; }
 .sm-list li { padding: .25rem 0; }
 .sm-list a { text-decoration: none; }

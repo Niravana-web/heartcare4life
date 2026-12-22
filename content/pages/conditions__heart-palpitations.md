@@ -71,6 +71,24 @@ Keep a short symptom diary before you come. Note the time, the duration, what yo
 
 If a monitor is ordered, staff apply it before you leave. They also show you how to log symptoms. When the report comes back you get a direct answer about what your heart was doing during each episode. The [FAQs page](/faqs) explains what to bring.
 
+## Common questions
+
+### What do heart palpitations feel like?
+
+People describe a fluttering, pounding, racing or skipped-beat feeling in the chest, neck or throat. Palpitations may last seconds or longer.
+
+### What causes heart palpitations?
+
+Common causes are caffeine, alcohol, nicotine, stress, poor sleep, dehydration, fever, hormone changes and some medicines. Anemia, thyroid problems and heart rhythm disorders can also cause them.
+
+### When should I worry about heart palpitations?
+
+Call 911 if they come with fainting, chest pain or severe shortness of breath. Book a visit if they are frequent, last more than a few minutes, or you have a heart condition or a family history of sudden death.
+
+### Will an ECG show what is causing my palpitations?
+
+Only if they happen during the recording. For palpitations that come and go, a [Holter monitor](/services/holter-monitoring) or a [7 to 10 day monitor](/services/7-10-day-ambulatory-rhythm-monitor) is more likely to catch the rhythm.
+
 ## When to see a cardiologist
 
 Get evaluated for palpitations that are frequent or worsening. Do the same for palpitations with [chest pain](/conditions/chest-pain), breathlessness or fainting. Evaluation is also warranted if you have known heart disease or a [heart murmur](/conditions/heart-murmur). A family history of sudden cardiac death at a young age is another reason. [Request an appointment online](/appointments/online) or call the Bonita office at (619) 585-0476.

@@ -92,6 +92,14 @@ It can be. Non-sustained VT, lasting under 30 seconds, is often less dangerous b
 
 Treatment depends on the cause. Options include beta blockers and other antiarrhythmic medicines, catheter ablation to destroy the small area that triggers the rhythm, and an implantable cardioverter defibrillator (ICD) that shocks the heart back to normal if VT returns. Dr. Nanavati follows ICD patients with regular [defibrillator interrogation](/services/defibrillator-interrogation).
 
+### What does ventricular tachycardia look like on an ECG?
+
+On a rhythm strip, VT usually appears as a run of fast, wide heartbeats, at more than 100 beats per minute. A clinician needs to read the full ECG, because other fast rhythms can look similar.
+
+### What is the difference between VT and ventricular fibrillation?
+
+In ventricular tachycardia the lower chambers beat too fast but still in an organized way. In ventricular fibrillation they only quiver and no blood is pumped. Ventricular fibrillation is cardiac arrest: call 911, start CPR and use a defibrillator.
+
 ## When to see a cardiologist
 
 Seek prompt evaluation after any fainting episode or a documented run of VT. Do the same after a defibrillator shock. Also call for palpitations with [chest pain](/conditions/chest-pain) or breathlessness. Get assessed if you have had a prior heart attack or have a weakened heart muscle. The same applies to a family history of sudden death before age 50. The [ventricular arrhythmias](/conditions/ventricular-arrhythmias) page covers related rhythms. [Request an appointment online](/appointments/online) or call the Bonita office at (619) 585-0476.

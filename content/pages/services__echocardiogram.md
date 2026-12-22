@@ -81,6 +81,24 @@ Ultrasound contrast, when used, is generally well tolerated. Allergic reactions 
 
 The main limitation is image quality rather than risk. Lung disease, obesity, chest wall shape, and previous chest surgery can make the heart harder to see. Sometimes the pictures are inadequate. Another approach such as a transesophageal echocardiogram or cardiac MRI may then be recommended.
 
+## Common questions
+
+### What is an echocardiogram test used for?
+
+An echocardiogram test shows how well your heart pumps, how the valves open and close, and whether the chambers are enlarged or the muscle is thick. Doctors order it for a [heart murmur](/conditions/heart-murmur), shortness of breath, swelling, chest pain or a known heart condition.
+
+### Is an echocardiogram the same as a heart ultrasound?
+
+Yes. Echocardiogram, echo, heart ultrasound and heart sonogram all describe the same echocardiography test. It uses sound waves, not radiation.
+
+### What should I expect during an echocardiogram?
+
+You lie on an exam table while a small probe with gel is moved across your chest. The echocardiogram procedure takes about 30 to 60 minutes in our office and does not hurt, though you may feel light pressure. You can drive and work right after.
+
+### What does an echocardiogram not show?
+
+It does not show blockages inside the coronary arteries directly. If a blockage is suspected, a [stress test](/services/nuclear-stress-test) or [coronary CT angiography](/services/coronary-ct-angiography) may be the next step. See [echocardiogram vs EKG](/compare/echocardiogram-vs-ekg) for how the two basic tests differ.
+
 ## Related services and conditions
 
 - [Electrocardiogram (ECG / EKG)](/services/electrocardiogram-ecg-ekg), the electrical companion test.

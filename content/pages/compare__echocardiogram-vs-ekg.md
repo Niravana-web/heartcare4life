@@ -67,6 +67,24 @@ Both tests are safe, painless, and free of radiation. So the order usually comes
 - Do my results need to be repeated, and if so, how often?
 - Does anything in these results change my medicines?
 
+## Common questions
+
+### Is an echocardiogram the same as an EKG?
+
+No. An EKG records the heart's electrical signals. An echocardiogram is an ultrasound that shows the heart moving. They answer different questions, and many patients have both.
+
+### Is there a difference between an EKG and an ECG?
+
+No. They are two abbreviations for the same electrocardiogram test.
+
+### Which is better, an echo or an EKG?
+
+Neither is better overall. An EKG is best for rhythm problems and signs of a heart attack. An echo is best for valves, pumping strength and heart muscle.
+
+### Can an EKG be normal when an echocardiogram is not?
+
+Yes. A valve problem or an early weak heart muscle can be present with a normal EKG. That is why symptoms or a murmur may lead to an [echocardiogram](/services/echocardiogram) even after a normal tracing.
+
 ## Talk it through with a cardiologist
 
 Dr. Vimal Nanavati, MD, FACC is board certified in cardiology and interventional cardiology, with 32 years in practice. He founded HeartCare4life in 1997.

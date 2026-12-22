@@ -78,6 +78,20 @@ The test involves ionizing radiation. The dose from cardiac PET is generally low
 
 Call 911 if you develop severe chest pain or fainting after you get home. Do not wait for the report.
 
+## Common questions
+
+### What is a cardiac PET stress test?
+
+A cardiac PET scan stress test measures blood flow to the heart muscle at rest and under stress. A small amount of radioactive tracer is given by vein, and a scanner takes the pictures. A medicine, rather than a treadmill, usually provides the stress.
+
+### How is a PET stress test different from a nuclear stress test?
+
+Both evaluate blood flow to the heart. PET uses a different tracer and camera. Its pictures are often sharper, which can help in larger patients or when an earlier test was unclear. A [nuclear stress test](/services/nuclear-stress-test) is more widely available.
+
+### How long does a PET stress test take?
+
+Plan on one to two hours. You can usually drive yourself home and return to work the same day unless you were sedated.
+
 ## Related services and conditions
 
 - [Nuclear stress test](/services/nuclear-stress-test), a related imaging alternative.

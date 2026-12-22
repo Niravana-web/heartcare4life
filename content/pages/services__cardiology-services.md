@@ -78,6 +78,24 @@ Noninvasive tests such as electrocardiography, echocardiography, and vascular ul
 
 The honest principle is simple: a test should only be done when its result will change what happens next. Being clear about that keeps risk and cost proportionate to benefit. Ask directly what a proposed test will show, and what will be done with the answer.
 
+## Common questions
+
+### What does a cardiologist do?
+
+A cardiologist is a doctor who specializes in the heart and blood vessels. The work includes evaluating symptoms, ordering and reading heart tests, treating conditions such as high blood pressure, rhythm problems and blocked arteries, and helping prevent heart attack and stroke.
+
+### Do I need a referral to see a cardiologist?
+
+That depends on your insurance. Many PPO plans and Medicare do not require one, while many HMO plans do. Call our office and we can help you check.
+
+### What should I bring to my first cardiology visit?
+
+Bring your medicine list, insurance card, past heart test results and recent lab work. Write down your symptoms, when they happen, and any family history of heart disease.
+
+### Is there a HeartCare4life cardiologist near me?
+
+We see patients in [Bonita, North San Diego, Poway and Redding](/locations), California. Call (619) 585-0476 for the San Diego area or (530) 433-5427 for Redding.
+
 ## Related services and conditions
 
 - [About Dr. Vimal Nanavati](/dr-vimal-nanavati), board certified in cardiology and interventional cardiology.

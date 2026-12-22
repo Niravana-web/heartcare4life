@@ -25,7 +25,7 @@ export default function Testimonials() {
             <h2 className="display mb-8 border-b border-ink pb-3 text-[clamp(1.75rem,3vw,2.5rem)]">{s} reviews</h2>
             <div className="grid gap-8 md:grid-cols-2">
               {testimonials.filter((t) => t.source === s).map((t, i) => (
-                <Reveal key={i} as="article" delay={(i % 2) * 0.05} className="border-t border-rule pt-5">
+                <Reveal key={i} as="article" className="border-t border-rule pt-5">
                   <p className="mb-2 text-navy" aria-label={`${t.stars} out of 5 stars`}>{"★".repeat(t.stars)}{"☆".repeat(5 - t.stars)}</p>
                   <blockquote className="m-0 text-[1rem] leading-relaxed text-ink">{t.text}</blockquote>
                   <p className="mb-0 mt-3 text-[.78rem] uppercase tracking-[.14em] text-ink-subtle">~ {t.name || "Patient"} · {t.source}</p>

@@ -70,6 +70,20 @@ Your values count. Some patients accept a daily pill readily. Others, after a se
 - What are the specific risks in my case, and what does follow up imaging involve?
 - Does closure change anything about my heart rhythm or my other medicines?
 
+## Common questions
+
+### What are the different blood thinners for AFib?
+
+The main ones are warfarin and the newer direct oral anticoagulants: apixaban, rivaroxaban, dabigatran and edoxaban. Warfarin needs regular blood tests. The newer medicines usually do not.
+
+### Is LAA closure safer than blood thinners?
+
+Each has different risks. Blood thinners carry a bleeding risk for as long as you take them. LAA closure has a one-time procedure risk. The right choice depends on your stroke risk, your bleeding risk and your own preferences.
+
+### Can I just take aspirin for AFib instead?
+
+Aspirin is much less effective than an anticoagulant for preventing AFib strokes, and it still raises bleeding risk. Do not change or stop your medicine without talking to your cardiologist.
+
 ## Talk it through with a cardiologist
 
 Dr. Vimal Nanavati, MD, FACC is board certified in cardiology and interventional cardiology, with 32 years in practice. He founded HeartCare4life in 1997 and sees patients in South San Diego (Bonita), North San Diego, Poway, and Redding.

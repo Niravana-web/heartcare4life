@@ -80,6 +80,24 @@ The medications used carry their own minor effects. Beta blockers can slow the h
 
 Call the office for spreading redness, swelling, or pain at the intravenous site. Call 911 for chest pain or trouble breathing.
 
+## Common questions
+
+### What is a CT angiogram of the heart?
+
+It is a computed tomography (CT) scan of the coronary arteries. Contrast dye is given through a vein in the arm, and the scanner shows the arteries that supply blood to the heart, including plaque and narrowing.
+
+### Is a CT scan for the heart the same as a calcium score?
+
+No. A calcium score is a quick CT without dye that measures calcified plaque. Coronary CT angiography uses dye and shows the inside of the arteries as well.
+
+### What are the risks of a CT coronary angiogram?
+
+The main ones are radiation exposure, an allergic reaction to the contrast dye, and strain on the kidneys in people with kidney disease. Tell the team about allergies, kidney problems, diabetes medicines and possible pregnancy.
+
+### Will I still need a regular coronary angiogram?
+
+Often not, if the scan is normal. If it shows an important narrowing, a catheter angiogram may follow. See [CT angiography vs invasive angiogram](/compare/ct-angiography-vs-invasive-angiogram).
+
 ## Related services and conditions
 
 - [Advanced stress testing](/services/advanced-stress-testing) when blood flow needs measuring.

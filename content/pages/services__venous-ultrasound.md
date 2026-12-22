@@ -85,6 +85,20 @@ Most of the discomfort comes from that same pressing. A leg that is already swol
 
 The blind spots are worth stating plainly. Veins deep in the pelvis are hard to compress from the outside. The small veins in the calf can be hard to follow, especially through heavy swelling. Casts, dressings, and open wounds block the probe outright. When a segment cannot be cleared, the usual answer is a repeat scan in a few days to see whether anything has changed. A CT or MR venogram is the other option. The [National Heart, Lung, and Blood Institute](https://www.nhlbi.nih.gov/health/venous-thromboembolism) describes how venous clots are diagnosed and treated.
 
+## Common questions
+
+### What is a vascular Doppler ultrasound of the veins?
+
+It is a painless scan that shows blood moving through your veins. It checks for clots and for valves that let blood flow backward. For arteries, see [arterial Doppler ultrasound](/services/arterial-ultrasound).
+
+### Can a venous ultrasound find a blood clot?
+
+Yes. It is the usual first test for deep vein thrombosis (DVT). Sudden swelling, pain or warmth in one leg should be checked the same day. Call 911 if you also have chest pain or trouble breathing.
+
+### Do I need to prepare for a venous ultrasound?
+
+Usually not. Wear loose clothing and allow up to an hour, or longer if both legs are being examined.
+
 ## Related services and conditions
 
 - [Vascular ultrasound](/services/vascular-ultrasound) covering both arteries and veins.

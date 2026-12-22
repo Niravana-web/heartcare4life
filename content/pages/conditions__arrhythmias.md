@@ -67,6 +67,24 @@ Bring your medication list, including supplements and over the counter cold reme
 
 Staff place any ordered monitor before you leave. They also explain how to mark symptoms. When the recording is read, you get a plain language explanation of what your heart was doing and what happens next. Common questions are answered on the [FAQs page](/faqs).
 
+## Common questions
+
+### What is a cardiac arrhythmia?
+
+A cardiac arrhythmia, also called a dysrhythmia, is a heartbeat that is too fast, too slow or irregular. Some are harmless. Others need treatment.
+
+### What are the main types of heart arrhythmia?
+
+The main types are extra beats, fast rhythms from the upper chambers such as [atrial fibrillation](/conditions/atrial-fibrillation), fast rhythms from the lower chambers such as [ventricular tachycardia](/conditions/ventricular-tachycardia), and slow rhythms, called bradycardia.
+
+### How is a heart arrhythmia diagnosed?
+
+Diagnosis starts with an [ECG](/services/electrocardiogram-ecg-ekg). If the rhythm comes and goes, a [Holter monitor](/services/holter-monitoring) or a longer monitor records it at home. An echocardiogram checks the heart's structure.
+
+### What is the treatment for an irregular heartbeat?
+
+Arrhythmia treatment depends on the type and cause. Options include no treatment, lifestyle changes, medicines, cardioversion, catheter ablation, a pacemaker or an implanted defibrillator.
+
 ## When to see a cardiologist
 
 See a cardiologist for repeated [palpitations](/conditions/heart-palpitations) or a persistently irregular pulse. Unexplained fainting is another reason. So are palpitations with [chest pain](/conditions/chest-pain) or breathlessness. A family history of sudden cardiac death deserves prompt evaluation. [Request an appointment online](/appointments/online) or call the Bonita office at (619) 585-0476.

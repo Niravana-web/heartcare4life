@@ -15,8 +15,8 @@ export default function LocationsBlock({ compact = false }: { compact?: boolean 
           <h2 id="locations-heading" className="display text-[clamp(2rem,3.6vw,3rem)]">Schedule your appointment today.</h2>
         </div>
         <div className="grid gap-8 md:grid-cols-2 xl:grid-cols-4">
-          {LOCATIONS.map((l, i) => (
-            <Reveal key={l.id} delay={i * 0.08} className="border-t border-rule-strong pt-6">
+          {LOCATIONS.map((l) => (
+            <Reveal key={l.id} className="border-t border-rule-strong pt-6">
               <h3 className="m-0 font-serif text-[1.35rem] font-medium text-navy"><Link href={`/locations/${l.id}`} className="no-underline hover:underline underline-offset-4">{l.name}</Link></h3>
               <address className="mt-3 text-[.95rem] not-italic leading-relaxed text-ink-muted">
                 <a href={l.maps} target="_blank" rel="noopener" className="no-underline hover:text-navy">{l.street}{l.suite ? `, ${l.suite}` : ""}<br />{l.city}, {l.state} {l.zip}</a><br />

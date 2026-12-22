@@ -71,6 +71,16 @@ Not sure who should check your legs in the first place? See our [cardiologist vs
 - Will I need more treatment for the surface veins after the main vein is treated?
 - What follow up imaging is done afterward, and what would it be checking for?
 
+## Common questions
+
+### Is venous ablation better than vein stripping?
+
+Both can work well. Ablation is usually preferred today because it needs only local numbing, leaves no large incisions and has a quicker recovery.
+
+### Do varicose veins come back after treatment?
+
+A treated vein usually stays closed, but new varicose veins can develop over time. Walking, a healthy weight and compression stockings can help.
+
 ## Talk it through with a cardiologist
 
 Dr. Vimal Nanavati, MD, FACC is board certified in cardiology and interventional cardiology, with 32 years in practice. He founded HeartCare4life in 1997.

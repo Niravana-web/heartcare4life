@@ -96,6 +96,14 @@ Placing the stickers takes a few minutes and the recording itself takes about te
 
 An EKG is one of the most common diagnostic tests in cardiology. It can show an irregular rhythm such as atrial fibrillation, signs of a current or past heart attack, a thickened heart muscle, and conduction problems. A normal EKG does not rule out blocked arteries, so a stress test may be added.
 
+### Is an EKG the same as an ECG?
+
+Yes. EKG and ECG are two abbreviations for the same electrocardiogram test. EKG comes from the German spelling, Elektrokardiogramm. An echocardiogram is a different test. See [echocardiogram vs EKG](/compare/echocardiogram-vs-ekg).
+
+### How do I schedule an EKG near me?
+
+Call (619) 585-0476 for the San Diego area or (530) 433-5427 for Redding, or [request an appointment online](/appointments/online). Ask which [office](/locations) is closest to you and offers the test. If you have chest pain now, call 911 instead.
+
 ## Related services and conditions
 
 - [Holter monitoring](/services/holter-monitoring) for 24 to 48 hours of continuous recording.

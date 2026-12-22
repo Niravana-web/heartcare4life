@@ -90,6 +90,14 @@ See a cardiologist for a heart murmur that is new in an adult, is loud, comes wi
 
 An innocent murmur needs no treatment. Heart murmur treatment for an abnormal murmur targets the cause: medicines such as diuretics or blood pressure drugs, blood thinners if atrial fibrillation is present, regular echocardiograms to watch a valve, or valve repair or replacement, sometimes by catheter (TAVR) instead of open surgery. Cardiac catheterization is occasionally needed before a valve procedure.
 
+### What kind of doctor treats a heart murmur?
+
+A primary care doctor often hears the murmur first. A cardiologist for heart murmur evaluation then finds the cause, usually with an echocardiogram. A heart murmur cardiologist visit is most useful when the murmur is new, loud or comes with symptoms.
+
+### Can an EKG detect a heart murmur?
+
+Not directly. An EKG records the heart's electrical activity, not its sound. It can show signs of strain or enlargement, but an echocardiogram is the test that shows the valves.
+
 ## When to see a cardiologist
 
 Get evaluated if a clinician mentions a murmur you have never had checked. Get evaluated if a known murmur sounds louder. The same goes for a murmur that comes with breathlessness, swelling or fainting. Children with murmurs should be assessed, as should adults with a bicuspid aortic valve or a family history of valve disease. So should anyone with an [aortic aneurysm](/conditions/aortic-aneurysm). [Request an appointment online](/appointments/online) or call the Bonita office at (619) 585-0476.

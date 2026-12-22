@@ -77,7 +77,7 @@ The more meaningful caution is about interpretation. Lipid numbers move with ill
 
 Standard lipid panels report how much cholesterol your blood carries. Advanced testing looks at the particles that carry it. It can measure apolipoprotein B (ApoB), LDL particle number and lipoprotein(a). Two people with the same LDL cholesterol can have very different particle counts, and a higher count means a higher risk of heart disease.
 
-### What is an ApoB test?
+### What is an apolipoprotein B (ApoB) test?
 
 ApoB is a protein found on each particle that can build plaque, including low-density lipoproteins (LDL) and very-low-density lipoproteins (VLDL). Each particle carries one ApoB, so the result is a direct count of those particles.
 

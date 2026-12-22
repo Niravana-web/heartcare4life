@@ -2,7 +2,6 @@
 import Link from "next/link";
 import Image from "next/image";
 import { useState } from "react";
-import { AnimatePresence, motion } from "framer-motion";
 import { NAV, UTILITY_NAV, LOCATIONS, SITE, MARQUEE } from "@/lib/site";
 
 export default function Header() {
@@ -84,12 +83,10 @@ export default function Header() {
               </div>
             ))}
           </nav>
-          <AnimatePresence>
             {open && (
-              <motion.nav
+              <nav
                 aria-label="Mobile"
-                initial={{ opacity: 0, y: -8 }} animate={{ opacity: 1, y: 0 }} exit={{ opacity: 0, y: -8 }}
-                className="absolute left-0 right-0 top-full flex flex-col gap-1 border-b border-rule bg-cream p-6 lg:hidden"
+                className="menu-in absolute left-0 right-0 top-full flex flex-col gap-1 border-b border-rule bg-cream p-6 lg:hidden"
               >
                 {NAV.flatMap((n) => [n, ...(n.children ?? []).filter((c) => c.href !== n.href)]).map((n, i) => (
                   <Link key={n.href + i} href={n.href} onClick={() => setOpen(false)} className={`flex min-h-[44px] items-center text-[.8rem] font-semibold uppercase tracking-[.16em] ${"children" in n ? "text-navy" : "pl-4 text-ink-muted"}`}>{n.label}</Link>
@@ -97,9 +94,8 @@ export default function Header() {
                 {UTILITY_NAV.map((u) => (
                   <Link key={u.href} href={u.href} onClick={() => setOpen(false)} className="flex min-h-[44px] items-center text-[.8rem] font-semibold uppercase tracking-[.16em] text-navy">{u.label}</Link>
                 ))}
-              </motion.nav>
+              </nav>
             )}
-          </AnimatePresence>
         </div>
       </div>
     </header>

@@ -89,6 +89,20 @@ Diagnostic angiography is a low-risk procedure for most patients, but it is inva
 
 The [American Heart Association](https://www.heart.org/en/health-topics/heart-attack) explains why prompt evaluation matters when symptoms suggest a heart attack.
 
+## Common questions
+
+### What is a transradial angiogram?
+
+It is a coronary angiogram done through the radial artery in the wrist instead of the groin. Dye and X-ray pictures show whether the heart arteries are narrowed.
+
+### Is a wrist angiogram safer than a groin angiogram?
+
+For many patients, wrist access causes less bleeding at the access site and lets them sit up sooner. Some people still need groin access because of their artery size or the type of procedure. See [transradial vs transfemoral angiogram](/compare/transradial-vs-transfemoral-angiogram).
+
+### How long does the test take?
+
+The study itself usually takes less than an hour. A pressure band stays on your wrist and is loosened over one to three hours.
+
 ## Related services and conditions
 
 - [Transfemoral angiogram](/services/transfemoral-angiogram), the groin access alternative.

@@ -69,6 +69,20 @@ Your own priorities count. Some patients accept daily pills to avoid a procedure
 - How long would I need dual antiplatelet therapy, and is my bleeding risk acceptable?
 - If I choose medicine first, what specific symptoms should make me call you?
 
+## Common questions
+
+### Can blocked arteries be treated without a stent?
+
+Often, yes. For stable symptoms, medicines plus lifestyle changes are a proven first treatment. A stent is considered if symptoms continue or the blockage is in a high-risk place.
+
+### Does a stent prevent a future heart attack?
+
+During a heart attack, a stent saves heart muscle. In stable disease, large studies have not shown that adding a stent to good medical treatment prevents death overall, but it can relieve angina better. Medicines are still needed either way.
+
+### Do I still need medicine after a stent?
+
+Yes. Antiplatelet medicine protects the stent, and cholesterol and blood pressure medicines protect the rest of your arteries.
+
 ## Talk it through with a cardiologist
 
 Dr. Vimal Nanavati, MD, FACC is board certified in cardiology and interventional cardiology, with 32 years in practice. He founded HeartCare4life in 1997. He sees patients in South San Diego (Bonita), North San Diego, Poway, and Redding.

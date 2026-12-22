@@ -79,6 +79,14 @@ An interventional cardiologist is a cardiologist with one to two extra years of 
 
 Most heart care, such as managing blood pressure, cholesterol, rhythm problems and heart failure, is done by a general cardiologist. You need an interventional cardiologist when testing shows a blockage that may need opening, or when a minimally invasive procedure is planned. Dr. Nanavati is board-certified in both, so the same doctor follows you from testing to treatment.
 
+### What is the difference between invasive and noninvasive cardiology?
+
+Noninvasive cardiology uses tests done from outside the body, such as an EKG, echocardiogram or stress test. Invasive cardiology uses catheters placed in the blood vessels to diagnose problems. Interventional cardiology goes a step further and treats them, for example with a stent.
+
+### What is the difference between a cardiologist and a cardiothoracic surgeon?
+
+A cardiologist diagnoses heart disease and treats it with medicines and, for interventional cardiologists, catheter procedures. A cardiothoracic surgeon operates on the heart, lungs and chest, for example in bypass surgery.
+
 ## Talk it through with a cardiologist
 
 Dr. Vimal Nanavati, MD, FACC is board certified in both cardiology and interventional cardiology, with 32 years in practice. He founded HeartCare4life, also known as Advanced Heart Care, Inc., in 1997.

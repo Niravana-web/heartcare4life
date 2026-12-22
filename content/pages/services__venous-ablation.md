@@ -81,6 +81,24 @@ Venous ablation is a well established outpatient procedure with a good safety re
 
 Call the office for calf pain and swelling, worsening redness, fever, or sudden breathlessness. [MedlinePlus](https://medlineplus.gov/varicoseveins.html) offers a general overview of varicose veins and their treatment options.
 
+## Common questions
+
+### What is venous ablation?
+
+It is a procedure that closes a faulty leg vein from the inside, usually with heat. Blood then moves to healthier veins, which can ease aching, swelling and varicose veins.
+
+### Is vein ablation painful?
+
+Most people feel only the numbing injections and some pressure. Bruising, tightness or a pulling feeling along the vein can last two to three weeks.
+
+### How soon can I walk after vein ablation?
+
+Right away. Short walks several times a day are encouraged. Avoid heavy lifting and strenuous exercise for one to two weeks.
+
+### Is vein ablation covered by insurance?
+
+Many plans cover it when it is medically necessary, for example when symptoms continue despite compression stockings. Treatment for appearance alone is usually not covered. Check with your plan first.
+
 ## Related services and conditions
 
 - [Venous ultrasound](/services/venous-ultrasound), the mapping study done before treatment.

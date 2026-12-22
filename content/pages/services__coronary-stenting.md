@@ -81,6 +81,24 @@ Two longer term issues are specific to stents. Restenosis is gradual renarrowing
 
 Call 911 for new severe chest pain. Call the office for fever, spreading bruising, swelling, or bleeding at the access site.
 
+## Common questions
+
+### What is a cardiac stent?
+
+A cardiac stent is a tiny mesh tube placed inside a heart artery to hold it open after a balloon has widened the narrowing. It stays in the artery permanently.
+
+### What are stents made of?
+
+Most coronary stents are made of a fine metal alloy, such as cobalt chromium or platinum chromium. Most are also coated with a medicine that helps keep scar tissue from narrowing the artery again.
+
+### What happens during a stent placement procedure?
+
+A thin catheter is guided from the wrist or groin to the heart in a hospital catheterization laboratory. The stent is expanded with a balloon and pressed into the artery wall. You are awake but sedated.
+
+### Do I need blood thinners after a stent?
+
+Yes. Antiplatelet medicines help prevent a clot from forming in the new stent. Never stop them without speaking to your cardiologist first, even for dental work or surgery.
+
 ## Related services and conditions
 
 - [Angioplasty](/services/angioplasty), the balloon step performed with stenting.

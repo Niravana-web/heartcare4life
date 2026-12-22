@@ -20,7 +20,7 @@ export default function MediaView({ description }: { description: string }) {
       <JsonLd data={graph(webPageLd({ route: "/media", title: "Media", description: description, type: "CollectionPage" }))} />
       <PageHeader eyebrow="Videos, news and stories" title="Media" bg="/hero.jpeg" crumbs={[{ name: "Home", route: "/" }, { name: "Media", route: "/media" }]} />
       <div className="container-x grid gap-8 py-14 sm:grid-cols-2 lg:grid-cols-3">
-        {ITEMS.map(([t, h, d], i) => (<Reveal key={h} delay={i * 0.06} className="border-t border-rule-strong pt-5"><h2 className="m-0 font-serif text-[1.5rem] font-normal text-navy"><Link href={h} className="no-underline hover:underline underline-offset-4">{t}</Link></h2><p className="mt-2 text-ink-muted">{d}</p><Link href={h} className="link-u text-[.875rem]">Open →</Link></Reveal>))}
+        {ITEMS.map(([t, h, d]) => (<Reveal key={h} className="border-t border-rule-strong pt-5"><h2 className="m-0 font-serif text-[1.5rem] font-normal text-navy"><Link href={h} className="no-underline hover:underline underline-offset-4">{t}</Link></h2><p className="mt-2 text-ink-muted">{d}</p><Link href={h} className="link-u text-[.875rem]">Open →</Link></Reveal>))}
       </div>
       <section className="container-x max-w-[75ch] pb-6 leading-relaxed text-ink-muted" aria-labelledby="media-about">
         <h2 id="media-about" className="display mb-4 text-[1.75rem] text-navy">What you will find here</h2>

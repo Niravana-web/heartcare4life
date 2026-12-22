@@ -77,6 +77,18 @@ No. A CT angiogram is a CT with contrast timed and set up to show the blood vess
 
 A coronary angiogram is the main part of a heart catheterization. During cardiac cath a catheter is passed to the heart, and contrast is injected so X-ray pictures show the blood vessels. The same procedure can measure pressures, check a heart valve, and, if a blockage is found, open it with a stent.
 
+### What is angiography?
+
+Angiography is imaging of the blood vessels using contrast dye. The picture itself is called an angiogram. It can be done with a CT (computed tomography) scanner or with a catheter and X-ray.
+
+### What are the risks of an angiogram?
+
+Both tests involve radiation exposure and contrast dye, so risks include an allergic reaction and kidney strain. A catheter angiogram adds a small risk of bleeding, artery damage, heart attack or stroke.
+
+### How long does an angiogram take?
+
+A CT angiogram scan lasts seconds, with one to two hours for the full visit. A catheter angiogram usually takes under an hour, plus several hours of recovery.
+
 ## Talk it through with a cardiologist
 
 Dr. Vimal Nanavati, MD, FACC is board certified in cardiology and interventional cardiology, with 32 years in practice. He founded HeartCare4life in 1997 and sees patients in South San Diego (Bonita), North San Diego, Poway, and Redding.

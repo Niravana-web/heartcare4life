@@ -79,6 +79,24 @@ Exercise testing is safe for the great majority of patients, and it is performed
 
 Tell the staff about anything you feel. Stopping early is always allowed. The [National Heart, Lung, and Blood Institute](https://www.nhlbi.nih.gov/health/heart-tests) explains how stress testing is supervised and what the results can show.
 
+## Common questions
+
+### How do I pass a treadmill stress test?
+
+It is not a pass or fail exam. The aim is to raise your heart rate safely while the ECG and blood pressure are watched. Wear walking shoes, avoid a heavy meal for three to four hours, skip caffeine and nicotine that day, and ask which medicines to hold. Say right away if you feel chest pain, dizzy or very short of breath.
+
+### How long will I be on the treadmill?
+
+Usually about 10 to 15 minutes. The speed and incline rise every three minutes. The whole visit takes about an hour.
+
+### What if I cannot walk on a treadmill?
+
+You may be able to have a stress test with medication instead. See [treadmill vs nuclear stress test](/compare/treadmill-vs-nuclear-stress-test) for the alternatives.
+
+### What happens if my stress test is abnormal?
+
+An abnormal result does not always mean a blocked artery. The next step is often an imaging test, such as a [nuclear stress test](/services/nuclear-stress-test), or a visit to discuss treatment.
+
 ## Related services and conditions
 
 - [Echocardiogram](/services/echocardiogram) to assess structure and pumping function.

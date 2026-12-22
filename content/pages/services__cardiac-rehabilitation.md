@@ -74,6 +74,20 @@ Stop and tell staff immediately if you have chest pressure, unusual shortness of
 
 Not everyone can start right away. Unstable angina, uncontrolled heart failure, or a severe valve problem may need treatment first. Dr. Nanavati will tell you when it is safe to begin.
 
+## Common questions
+
+### What is cardiac rehab?
+
+Cardiac rehabilitation is a supervised program of exercise, education and support for people recovering from a heart attack, a stent, heart surgery or heart failure. Dr. Nanavati refers patients to accredited hospital-based programs.
+
+### How long does cardiac rehab last?
+
+A typical program is two or three one-hour sessions a week for about 12 weeks, often 36 sessions in total.
+
+### Does insurance cover cardiac rehab?
+
+Medicare and many private plans cover it for qualifying heart conditions. Coverage and copays vary, so check with your plan before you start.
+
 ## Related services and conditions
 
 - [Coronary artery disease](/conditions/coronary-artery-disease), the most common reason for referral.

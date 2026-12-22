@@ -80,6 +80,24 @@ The main limitation is timing. Your symptoms may not occur during the recording 
 
 The monitor does not alert anyone in real time. Call 911 if you have severe chest pain, fainting, or serious trouble breathing while wearing it.
 
+## Common questions
+
+### How does a Holter monitor work?
+
+Small sticky patches on your chest pick up your heart's electrical signal, and a portable recorder stores every heartbeat for 24 to 48 hours. You note any symptoms in a diary, and the doctor compares the times with the recording.
+
+### Can I shower with a Holter monitor?
+
+Most Holter monitors must stay dry, so plan to bathe before the fitting. Some patch monitors are water resistant. Follow the instructions for the device you are given.
+
+### What is the difference between a Holter monitor and a wearable heart monitor patch?
+
+A Holter monitor usually records for one or two days. A patch can stay on for a week or longer, which suits symptoms that come less often. See the [7 to 10 day rhythm monitor](/services/7-10-day-ambulatory-rhythm-monitor) and [Holter monitor vs event monitor](/compare/holter-vs-event-monitor).
+
+### Is a smartwatch as good as a Holter monitor?
+
+A smartwatch can be a useful prompt, but it does not record every beat the way medical cardiac monitoring does. Bring any alerts or tracings to your visit.
+
 ## Related services and conditions
 
 - [7 to 10 day ambulatory rhythm monitor](/services/7-10-day-ambulatory-rhythm-monitor) for less frequent symptoms.

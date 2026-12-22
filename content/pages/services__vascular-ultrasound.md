@@ -88,6 +88,10 @@ A vascular ultrasound examines the veins and arteries. The ultrasound uses high 
 
 A trained technologist performs the scan. A water based gel is spread on the skin and a small probe is moved over the area. Most ultrasound exams take 30 to 60 minutes, are painless, and use no radiation.
 
+### Is a vascular Doppler the same as a vascular ultrasound?
+
+Usually, yes. A vascular Doppler ultrasound combines pictures of the blood vessel with a measurement of blood flow. The test may look at [arteries](/services/arterial-ultrasound), [veins](/services/venous-ultrasound) or the [carotid arteries](/services/carotid-ultrasound-doppler).
+
 ## Related services and conditions
 
 - [Carotid ultrasound and Doppler](/services/carotid-ultrasound-doppler) for the neck arteries and stroke risk.

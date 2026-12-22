@@ -29,7 +29,7 @@ export function GET(req: Request) {
           <div style={{ display: "flex", flexDirection: "column" }}>
             <div style={{ fontSize: 34, color: NAVY, fontWeight: 600 }}>{DOCTOR.fullName}</div>
             <div style={{ fontSize: 24, color: MUTED, marginTop: 8 }}>Board Certified in Cardiology and Interventional Cardiology</div>
-            <div style={{ fontSize: 24, color: MUTED, marginTop: 6 }}>Bonita · San Diego · Redding, California</div>
+            <div style={{ fontSize: 24, color: MUTED, marginTop: 6 }}>Bonita · San Diego · Poway · Redding, California</div>
           </div>
           <div style={{ display: "flex", flexDirection: "column", alignItems: "flex-end" }}>
             <img src={new URL(SITE.logo, req.url).href} width={120} height={114} alt="" />

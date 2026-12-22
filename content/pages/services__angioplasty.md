@@ -78,6 +78,24 @@ Over time, an artery can narrow again inside or around the stent, a process call
 
 Call 911 for new severe chest pain. Call the office for bleeding, swelling, fever, or a spreading bruise at the access site.
 
+## Common questions
+
+### What does angioplasty mean?
+
+Angioplasty means reshaping a blood vessel. The medical term joins "angio", for vessel, with "plasty", for reshaping. In cardiac angioplasty, a small balloon on a catheter opens a narrowed heart artery.
+
+### Is angioplasty a surgery?
+
+It is a procedure rather than open surgery. There is no chest incision. The catheter goes in through the wrist or groin, and you are awake with sedation in a hospital catheterization laboratory.
+
+### How long is recovery from angioplasty?
+
+Many people with stable symptoms go home the same day or the next. Avoid heavy lifting and hard exercise for about a week. Recovery after a heart attack takes longer.
+
+### Is angioplasty the same as a stent?
+
+No, but they are often done together. The balloon opens the artery, and a [stent](/services/coronary-stenting) holds it open.
+
 ## Related services and conditions
 
 - [Coronary stenting](/services/coronary-stenting), usually performed together with angioplasty.

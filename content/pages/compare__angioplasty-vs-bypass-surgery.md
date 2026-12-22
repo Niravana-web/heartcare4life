@@ -71,6 +71,20 @@ Complex cases deserve a heart team review. That means a cardiologist and a cardi
 - What would happen if we treated this with medicine and lifestyle change first?
 - Has a cardiac surgeon reviewed my images, and can we hold a heart team discussion?
 
+## Common questions
+
+### What is the difference between angioplasty and a stent?
+
+Angioplasty uses a balloon to open a narrowed artery. A stent is the mesh tube left behind to keep it open. Most angioplasty procedures today include a stent.
+
+### Is bypass surgery better than stents?
+
+It depends on the arteries involved. Bypass surgery often gives better long-term results for severe disease in several arteries, especially with diabetes. Stents mean a faster recovery and suit many people with simpler blockages.
+
+### How long is recovery from bypass surgery compared with a stent?
+
+Most people return to normal activity about a week after a planned stent. Bypass surgery means several days in the hospital and usually 6 to 12 weeks of recovery.
+
 ## Talk it through with a cardiologist
 
 Dr. Vimal Nanavati, MD, FACC is board certified in cardiology and interventional cardiology, with 32 years in practice. He founded HeartCare4life in 1997. He sees patients in South San Diego (Bonita), North San Diego, Poway, and Redding.

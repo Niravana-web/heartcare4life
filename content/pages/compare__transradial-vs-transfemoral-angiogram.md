@@ -65,6 +65,16 @@ Finally, plans change mid procedure. If the anatomy will not cooperate, switchin
 - If a stent is needed, does the planned access site still work?
 - What would make you switch from one site to the other during the procedure?
 
+## Common questions
+
+### Is it better to have an angiogram through the wrist or the groin?
+
+For many patients the wrist is preferred because there is less bleeding at the site and they can sit up sooner. The groin is still the right choice when the wrist artery is small or larger equipment is needed.
+
+### Does the access site change the accuracy of the test?
+
+No. Both routes show the same heart arteries. The difference is in comfort, recovery and access-site complications.
+
 ## Talk it through with a cardiologist
 
 Dr. Vimal Nanavati, MD, FACC is board certified in cardiology and interventional cardiology, with 32 years in practice. He founded HeartCare4life in 1997 and sees patients in South San Diego (Bonita), North San Diego, Poway, and Redding.

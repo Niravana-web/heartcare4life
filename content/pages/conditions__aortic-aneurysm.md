@@ -68,6 +68,20 @@ Bring a full list of your medications and doses. Also bring any prior imaging re
 
 For an abdominal study you may be asked not to eat beforehand, and the office will tell you when you schedule. You will leave knowing the measurement and what it means. You will also know when the next scan is due and which numbers you are working to change. Questions are welcome. The [FAQs page](/faqs) covers what most patients ask before a first appointment.
 
+## Common questions
+
+### How is an aortic aneurysm detected?
+
+Many are found by chance on a scan done for another reason. An abdominal aortic aneurysm ultrasound is a quick, painless screening test. CT or MRI is used for aneurysms in the chest or before a repair.
+
+### Who should have abdominal aortic aneurysm screening?
+
+The U.S. Preventive Services Task Force recommends a one-time ultrasound for men aged 65 to 75 who have ever smoked. Others may benefit because of family history. Ask your doctor.
+
+### What size aortic aneurysm is dangerous?
+
+The risk of rupture rises with size and with fast growth. An abdominal aorta 3 centimeters or wider is called an aneurysm. Repair is often considered at about 5.5 centimeters in men and somewhat smaller in women. Sudden severe back, belly or chest pain needs a 911 call.
+
 ## When to see a cardiologist
 
 Ask for an evaluation if an aneurysm was mentioned on any scan. Ask if a parent or sibling had an aortic aneurysm. Ask if you are a current or former smoker over 65. Anyone with known [coronary artery disease](/conditions/coronary-artery-disease) or unexplained [chest pain](/conditions/chest-pain) should also be assessed. You can [request an appointment online](/appointments/online) or call the Bonita office at (619) 585-0476.

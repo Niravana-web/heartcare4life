@@ -78,6 +78,24 @@ Less commonly, an electrode falls off or the device stops recording. Either prob
 
 The monitor does not alert anyone in real time. Call 911 if you have severe chest pain, fainting, or trouble breathing while wearing it. Do not wait for the report.
 
+## Common questions
+
+### What is a 7 day heart monitor patch?
+
+It is a small adhesive ambulatory cardiac monitor worn on the chest. It records your heart rhythm continuously for 7 to 10 days while you work, sleep and exercise as usual.
+
+### Why wear a heart monitor for a week instead of one day?
+
+Many rhythm problems come and go. A longer recording has a better chance of catching an episode that a 24-hour [Holter monitor](/services/holter-monitoring) would miss.
+
+### Can I shower or exercise with a patch heart monitor?
+
+Many patch monitors allow light exercise and brief showers, but not swimming or soaking. Follow the instructions for your device, because heavy sweat or water can loosen it.
+
+### When will I get the results?
+
+The recording has to be downloaded and reviewed first. That usually takes several days to a couple of weeks. Call the office sooner if your symptoms get worse, and call 911 for fainting, severe chest pain or trouble breathing.
+
 ## Related services and conditions
 
 - [Holter monitoring](/services/holter-monitoring) for shorter 24 to 48 hour recordings.

@@ -38,7 +38,7 @@ export function GET(req: Request) {
 
           <div style={{ display: "flex", flexDirection: "column" }}>
             <div style={{ height: 3, width: 96, background: NAVY, marginBottom: 20 }} />
-            <div style={{ fontSize: 26, color: MUTED }}>Bonita · San Diego · Redding, California</div>
+            <div style={{ fontSize: 26, color: MUTED }}>Bonita · San Diego · Poway · Redding, California</div>
           </div>
         </div>
 

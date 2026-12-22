@@ -61,6 +61,24 @@ Valve disease is monitored with serial echocardiograms. It is referred for repai
 
 Bring your medication list, recent labs and any prior heart test reports. Your appointment includes a history and an exam. Dr. Nanavati places the stethoscope on several spots to hear each valve. The visit also includes blood pressure and an ECG. If an echocardiogram is ordered, expect to lie on your side. A technologist takes images for about half an hour. Dr. Nanavati will show you what the pictures mean using your own anatomy. You can review other [patient education videos](/patient-info/patient-education-videos) or read the [FAQs page](/faqs) beforehand.
 
+## Common questions
+
+### How does blood move through the heart?
+
+Blood from the body enters the right atrium, passes to the right ventricle and is pumped to the lungs. It returns with oxygen to the left atrium, passes to the left ventricle and is pumped through the aorta to the body.
+
+### What are the four parts of the heart?
+
+The four chambers are the right atrium, right ventricle, left atrium and left ventricle. The atria receive blood and the ventricles pump it out.
+
+### What are the four heart valves?
+
+They are the tricuspid, pulmonary, mitral and aortic valves. They keep blood moving in one direction. A valve that is narrow or leaky can cause a [heart murmur](/conditions/heart-murmur).
+
+### How does the heart supply itself with blood?
+
+The coronary arteries branch off the aorta and wrap around the heart muscle. When plaque narrows them, the result is [coronary artery disease](/conditions/coronary-artery-disease).
+
 ## When to see a cardiologist
 
 See a cardiologist if you have a murmur, an abnormal ECG, exertional breathlessness or palpitations. A family history of early heart disease is another reason. Screening also makes sense if you have high blood pressure, high cholesterol or diabetes. [Request an appointment online](/appointments/online) or call the Bonita office at (619) 585-0476.

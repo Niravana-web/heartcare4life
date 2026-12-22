@@ -72,6 +72,20 @@ The only discomforts are minor. Pressure from the transducer can be tender, espe
 
 One honest limitation is worth knowing. Image quality depends on your body's acoustic windows. Lung disease, obesity, chest deformity, or scarring can make pictures harder to obtain. A contrast agent may then be used to brighten the chamber borders, or a different test may be recommended. [MedlinePlus](https://medlineplus.gov/heartdiseases.html) offers a general overview of heart conditions this study helps evaluate.
 
+## Common questions
+
+### What is the difference between a transthoracic echocardiogram and a regular echocardiogram?
+
+They are the same test. A standard echocardiogram is done through the chest wall, which is what transthoracic means. The other main type, [transesophageal echocardiography](/services/transesophageal-echocardiography), is done from inside the esophagus.
+
+### How long does a transthoracic echocardiogram take?
+
+Most scans take 30 to 45 minutes. Allow about an hour at the office, including check-in and changing into a gown.
+
+### What does the ejection fraction mean?
+
+Ejection fraction is the share of blood the left ventricle pumps out with each beat. A normal value is generally about 55 to 70 percent. Your doctor reads it together with your symptoms and the rest of the scan.
+
 ## Related services and conditions
 
 - [Nuclear stress test](/services/nuclear-stress-test) when blood flow needs assessment.

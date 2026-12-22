@@ -86,6 +86,20 @@ Diagnostic angiography is low risk for most patients, though it is an invasive t
 
 The [American Heart Association](https://www.heart.org/en/health-topics/peripheral-artery-disease) provides background on artery disease outside the heart, which this study often evaluates.
 
+## Common questions
+
+### Why would an angiogram be done through the groin?
+
+The femoral artery in the groin is larger than the wrist artery. It may be the better choice when the wrist artery is too small, when larger equipment is needed, or when a patient has had certain earlier procedures.
+
+### How long do I have to lie flat after a groin angiogram?
+
+Typically two to six hours, depending on how the artery is closed. Lying flat with the leg straight helps prevent bleeding.
+
+### When should I call after a femoral angiogram?
+
+Call for growing swelling, fever, or a cold, numb or painful leg. If the site is bleeding, press on it firmly and call 911 if it does not stop.
+
 ## Related services and conditions
 
 - [Transradial angiogram](/services/transradial-angiogram), the wrist access alternative.

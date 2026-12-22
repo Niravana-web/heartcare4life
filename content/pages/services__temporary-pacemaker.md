@@ -80,6 +80,20 @@ Temporary pacing is generally safe and often lifesaving, but it is an invasive p
 
 These risks are why temporary pacing is kept as brief as clinically possible. [MedlinePlus](https://medlineplus.gov/pacemakersandimplantabledefibrillators.html) provides general information on cardiac pacing devices.
 
+## Common questions
+
+### What is a temporary pacemaker used for?
+
+It keeps the heart beating at a safe rate for a short time when the heart is dangerously slow. Examples are after a heart attack, after heart surgery, or while waiting for a permanent pacemaker.
+
+### How long can a temporary pacemaker stay in?
+
+Usually hours to days. It is only used in a hospital, where the heart rhythm is watched continuously.
+
+### Will I need a permanent pacemaker afterward?
+
+Not always. If the cause is temporary, such as a medicine effect, the wire is simply removed. If the slow rhythm continues, a permanent pacemaker may be advised.
+
 ## Related services and conditions
 
 - [Pacemaker interrogation](/services/pacemaker-interrogation) for ongoing device checks.

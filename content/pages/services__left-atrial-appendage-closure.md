@@ -85,6 +85,20 @@ General anesthesia carries its own small risks. Contrast dye can affect kidney f
 
 Tell any dentist or surgeon about the implant before procedures. Preventive antibiotics may be advised for a period. Call the office for fever, groin swelling, or new bleeding. Call 911 for chest pain, sudden weakness, difficulty speaking, or loss of vision.
 
+## Common questions
+
+### What is left atrial appendage closure?
+
+It is a catheter procedure that seals off the left atrial appendage, a small pouch in the heart where clots can form in people with [atrial fibrillation](/conditions/atrial-fibrillation). WATCHMAN is one well-known device used for it.
+
+### Who is a candidate for LAA closure?
+
+It is considered for people with atrial fibrillation not caused by a heart valve problem who have a raised stroke risk and a good reason to avoid long-term blood thinners, such as serious bleeding.
+
+### Can I stop blood thinners after LAA closure?
+
+Not right away. Blood-thinning medicine is usually continued for a period, commonly around 45 days, while tissue grows over the device. Follow-up imaging then guides the next step. See [LAA closure vs blood thinners](/compare/watchman-vs-blood-thinners).
+
 ## Related services and conditions
 
 - [Atrial fibrillation](/conditions/atrial-fibrillation), the reason this procedure is considered.

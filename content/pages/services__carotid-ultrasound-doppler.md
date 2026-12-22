@@ -87,6 +87,24 @@ What matters more is knowing what this scan can miss. Plaque that has hardened w
 
 A clean carotid study is reassuring, but it answers one question only. Stroke has other causes. [Atrial fibrillation](/conditions/atrial-fibrillation) throws clots to the brain from the heart rather than from the neck, and it calls for a different workup.
 
+## Common questions
+
+### What does a carotid ultrasound show?
+
+A carotid ultrasound shows plaque and narrowing in the two main neck arteries that carry blood to the brain. The Doppler part measures how fast the blood is moving, which tells the doctor how tight a narrowing is.
+
+### What do carotid sonogram results mean?
+
+Results are usually reported in bands: less than 50 percent narrowing, 50 to 69 percent, and 70 percent or more. Mild narrowing is generally treated with medicines and risk factor control. Moderate narrowing is often rechecked every 6 to 12 months. Severe narrowing needs a prompt discussion of treatment.
+
+### Is a carotid Doppler the same as a carotid ultrasound?
+
+In everyday use, yes. A carotid Doppler exam is an ultrasound that also measures blood flow, and most carotid artery tests include both.
+
+### How should I prepare for a carotid Doppler test?
+
+No fasting is needed. Wear a shirt with an open or loose collar. The scan takes about 30 minutes, and you can go straight back to your day.
+
 ## Related services and conditions
 
 - [Vascular ultrasound](/services/vascular-ultrasound), the overview of this family of scans.
