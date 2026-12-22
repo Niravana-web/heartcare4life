@@ -12,7 +12,7 @@
 
 ## What is a vascular ultrasound?
 
-Vascular ultrasound is the umbrella name for a family of painless scans. Vascular simply means relating to blood vessels. The name covers arteries, veins, and the grafts and stents placed inside them. Every study in the family works the same way. A handheld probe called a transducer is pressed against the skin over the vessel. It sends high-frequency sound waves into the body and records the echoes that return.
+Vascular ultrasound is the umbrella name for a family of painless scans. Vascular simply means relating to blood vessels. The name covers arteries, the veins of the legs and arms, and the grafts and stents placed inside them. Every study in the family works the same way. A handheld probe called a transducer is pressed against the skin over the vessel. It sends high-frequency sound waves into the body and records the echoes that return.
 
 A computer turns those echoes into a picture of the vessel wall. Doppler adds the direction and the speed of the blood inside. Combining the two is why these are called duplex scans. Three things change from one study to the next. The vessel examined, how you are positioned, and what the sonographer looks for. That is why your order names a specific study. This page explains what the whole family has in common. The pages linked below cover each scan in detail.
 

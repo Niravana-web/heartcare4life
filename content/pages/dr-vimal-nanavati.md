@@ -18,13 +18,13 @@
 
 Dr. Vimal Nanavati is board certified in cardiology and interventional cardiology and practices as an interventional invasive cardiologist based in Redding, California. He was recruited to Northern California from Ohio in 1997 to build a high-quality cardiology program for the people of the Northern Coast of California. He has been caring for cardiac patients for more than thirty years.
 
-Dr. Nanavati is committed to evidence-based, patient-centered cardiovascular care. He focuses on advanced diagnostic and interventional techniques that improve long-term heart health rather than only treating the moment of crisis.
+He is committed to evidence-based, patient-centered cardiovascular care. He focuses on advanced diagnostic and interventional techniques that improve long-term heart health rather than only treating the moment of crisis.
 
 His practice covers the full range of cardiovascular care. Preventive and diagnostic services come first, so that heart disease is found early and managed before it becomes dangerous. That work relies on careful evaluation, accurate diagnosis, and a treatment plan built for the individual patient. Common starting points include an [echocardiogram](/services/echocardiogram), an [electrocardiogram](/services/electrocardiogram-ecg-ekg), and [advanced stress testing](/services/advanced-stress-testing).
 
-With extensive experience in interventional cardiology, Dr. Nanavati performs minimally invasive procedures designed to restore blood flow, relieve symptoms, and reduce the risk of future cardiac events. This includes [angioplasty](/services/angioplasty) and [coronary stenting](/services/coronary-stenting). He integrates advanced technology with proven technique to deliver safe, effective care while prioritizing patient comfort and recovery.
+With extensive experience in interventional cardiology, he performs minimally invasive procedures designed to restore blood flow, relieve symptoms, and reduce the risk of future cardiac events. This includes [angioplasty](/services/angioplasty) and [coronary stenting](/services/coronary-stenting). He integrates advanced technology with proven technique to deliver safe, effective care while prioritizing patient comfort and recovery.
 
-Long-term heart health is the goal throughout. Dr. Nanavati works closely with patients on lifestyle modification, risk factor management, and ongoing monitoring. Through education, follow-up, and evidence-based treatment, he helps patients take an active role in their own cardiovascular health.
+Long-term heart health is the goal throughout. He works closely with patients on lifestyle modification, risk factor management, and ongoing monitoring. Through education, follow-up, and evidence-based treatment, he helps patients take an active role in their own cardiovascular health.
 
 You can [book an appointment online](/appointments/online) or see [our office locations](/locations) in Bonita, San Diego, Poway and Redding.
 
@@ -111,21 +111,25 @@ Cardiology, cardiovascular disease, interventional cardiology, internal medicine
 
 Dr. Vimal Nanavati, MD, FACC, is an interventional cardiologist in California with 32 years of experience. He is board certified in cardiology and interventional cardiology, and he founded HeartCare4life (Advanced Heart Care, Inc.) in 1997.
 
-### Where does Dr. Nanavati see patients?
+### Where does he see patients?
 
 He sees patients at four California [offices](/locations): Bonita, North San Diego (Governor Drive), Poway and Redding. Call (619) 585-0476 for the San Diego area or (530) 433-5427 for Redding.
 
-### What should I expect at a consultation with Dr. Nanavati?
+### What should I expect at my first consultation?
 
 He reviews your symptoms, medical history, medicines and earlier tests, examines you, and explains what he thinks is going on. He may suggest a test such as an [EKG](/services/electrocardiogram-ecg-ekg) or [echocardiogram](/services/echocardiogram). You then decide on a plan together.
 
-### Does Dr. Nanavati offer second opinions by video?
+### Are second opinions offered by video?
 
 Yes. He offers [telehealth](/appointments/telehealth) second opinions in interventional cardiology, and [international consultations](/appointments/international).
 
-### Has Dr. Nanavati won any awards?
+### What awards has he received?
 
 He has been named a San Diego County Top Doctor several times, including in 2017, 2018, 2019, 2020 and 2021.
+
+### Which insurance plans are accepted?
+
+Plans change, so call before you book: (619) 585-0476 for the San Diego area or (530) 433-5427 for Redding. The staff can check your health plan and tell you if it needs a referral.
 
 ## Testimonials Happy Patients
 

@@ -91,7 +91,7 @@ A CT angiogram scan lasts seconds, with one to two hours for the full visit. A c
 
 ### What is the difference between an angiogram and an arteriogram?
 
-An arteriogram is an angiogram of the arteries. By definition, an angiogram is a picture of any blood vessels, so every arteriogram is an angiogram. For the heart, both words usually refer to pictures of the coronary arteries.
+An arteriogram is an angiogram of the arteries. By definition, an angiogram is a picture of any blood vessels, so every arteriogram is an angiogram. For the heart, both words usually refer to coronary angiography, meaning pictures of the coronary arteries. The pictures can come from a catheter or from computed tomography (CT).
 
 ## Talk it through with a cardiologist
 

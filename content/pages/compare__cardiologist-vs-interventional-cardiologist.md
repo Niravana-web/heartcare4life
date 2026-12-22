@@ -97,7 +97,7 @@ A cardiologist is a physician who finds, treats and helps prevent heart and bloo
 
 ### What are the main types of cardiologists?
 
-Common types are general (noninvasive) cardiologists, interventional cardiologists who open blocked arteries, and electrophysiologists who treat heart rhythm problems. Some also specialize in heart failure or heart imaging. Cardiologists are not surgeons; heart operations are done by cardiothoracic surgeons.
+Common types are general (noninvasive) cardiologists, interventional cardiologists who do interventional cardiology procedures to open blocked arteries, and electrophysiologists who treat heart rhythm problems. Some also specialize in heart failure or heart imaging. Cardiologists are not surgeons; heart operations are done by cardiothoracic surgeons.
 
 ### What is an interventionist cardiologist?
 

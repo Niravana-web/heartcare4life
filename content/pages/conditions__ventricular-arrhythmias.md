@@ -92,7 +92,7 @@ Treatment depends on the rhythm and on how strong the heart muscle is. Options i
 
 ### Who is at higher risk of ventricular arrhythmias?
 
-People with a past heart attack (myocardial infarction), heart failure, a weak left ventricle, inherited rhythm problems or thickened heart muscle are at higher risk. That is why an [echocardiogram](/services/echocardiogram) is a key part of the evaluation.
+People with a past heart attack (myocardial infarction), heart failure, weak left ventricular pumping, inherited rhythm problems or thickened heart muscle are at higher risk. That is why an [echocardiogram](/services/echocardiogram) is a key part of the evaluation.
 
 ## When to see a cardiologist
 

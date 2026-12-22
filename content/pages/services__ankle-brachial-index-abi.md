@@ -93,7 +93,7 @@ Anyone with leg pain or cramping on walking, foot wounds that heal slowly, or co
 
 ### How is the ankle brachial index calculated?
 
-The ankle brachial index test compares systolic blood pressures. The higher systolic pressure at each ankle is divided by the higher systolic pressure of the two arms. For example, an ankle pressure of 120 and an arm pressure of 120 give an index of 1.0, which is in the normal range.
+To calculate the ABI, the test compares systolic blood pressures. The higher systolic pressure at each ankle is divided by the higher systolic pressure of the two arms. For example, an ankle pressure of 120 and an arm pressure of 120 give an index of 1.0, which is in the normal range.
 
 ### Where is blood pressure taken at the ankle?
 
