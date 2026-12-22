@@ -16,7 +16,7 @@ export default function LocationView({ id, services }: { id: string; services: {
   return (
     <>
       <JsonLd data={graph(locationLd(l), webPageLd({ route, title: c.title, description: c.description, about: { "@id": ID.loc(l.id) }, extra: { mainEntity: { "@id": ID.loc(l.id) } } }), faqLd(faqs))} />
-      <PageHeader eyebrow={`${l.city}, California`} title={l.name} lede={c.intro} crumbs={[{ name: "Home", route: "/" }, { name: "Practice Locations", route: "/locations" }, { name: l.name, route }]} />
+      <PageHeader eyebrow={`${l.city}, California`} title={c.title} lede={c.intro} crumbs={[{ name: "Home", route: "/" }, { name: "Practice Locations", route: "/locations" }, { name: l.name, route }]} />
       <div className="container-x grid gap-12 py-14 lg:grid-cols-[1fr_1.2fr]">
         <div>
           <h2 className="display text-[1.75rem]">Address &amp; phone</h2>
