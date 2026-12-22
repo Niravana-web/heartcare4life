@@ -74,6 +74,10 @@ A technologist moves a probe over your chest with gel. It is painless and involv
 
 A heart murmur is the sound of turbulent blood flow heard with a stethoscope. An innocent heart murmur comes from a normal heart with fast or vigorous flow, as in children, pregnancy, fever or anemia. An abnormal murmur comes from a heart problem: a narrowed or leaking valve among the heart valves, a hole between heart chambers, or another heart defect.
 
+### What are the types of heart murmurs?
+
+Doctors sort murmurs by when they occur in the heartbeat. A systolic murmur happens while the heart squeezes, and it can be innocent or abnormal. A diastolic murmur happens while the heart fills, and it usually needs an echocardiogram. A continuous murmur runs through both. Loudness is graded too, with systolic murmurs rated from 1 to 6.
+
 ### What are heart murmur symptoms?
 
 An innocent murmur causes no symptoms. Heart murmur symptoms from an underlying heart disease can include shortness of breath, chest pain, dizziness or fainting, swelling of the ankles, tiredness, and in children poor feeding or growth.

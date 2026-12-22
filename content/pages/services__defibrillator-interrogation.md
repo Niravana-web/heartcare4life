@@ -78,6 +78,20 @@ There is a very small chance that a setting change causes a new sensation, such 
 
 The important safety points are outside the office. Keep your device identification card with you. Tell any physician, dentist, or surgeon that you have an ICD before a procedure. Keep cell phones and strong magnets away from the device. Avoid leaning over a running engine or industrial equipment with strong electromagnetic fields. Ask before having an MRI, since only certain devices are MRI conditional. If you receive a shock and feel well afterward, call the office promptly. If you receive multiple shocks or feel unwell, call 911.
 
+## Common questions
+
+### What does a defibrillator interrogation show?
+
+It shows whether the cardiac device is working properly: battery life, lead measurements and current settings. The device also stores information about your heart rate and rhythm. The report can reveal [atrial fibrillation](/conditions/atrial-fibrillation), fast rhythms from the lower chambers, and any shocks or pacing the device delivered.
+
+### How often should an ICD be checked?
+
+Commonly every three to six months, with some checks sent from a home transmitter instead of an office visit. Call sooner if you receive a shock, hear an alert from the device, faint or feel new palpitations.
+
+### Is an ICD check the same as a pacemaker check?
+
+The visit is very similar. Both pacemakers and ICDs are read wirelessly with a programmer. An ICD check also reviews any shocks and the settings that decide when one is given. If you have a pacemaker, see [pacemaker interrogation](/services/pacemaker-interrogation).
+
 ## Related services and conditions
 
 - [Ventricular arrhythmias](/conditions/ventricular-arrhythmias), the rhythms an ICD is designed to treat.

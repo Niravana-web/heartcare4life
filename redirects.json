@@ -653,5 +653,25 @@
   "source": "/submit-testimonials-interventional-cardiologist-bonita-redding-san-diego-ca",
   "destination": "/testimonials/submit",
   "permanent": true
+ },
+ {
+  "source": "/make-an-appointment",
+  "destination": "/appointments",
+  "permanent": true
+ },
+ {
+  "source": "/schedule",
+  "destination": "/appointments",
+  "permanent": true
+ },
+ {
+  "source": "/:junk(%7C.*|\\|.*)",
+  "destination": "/",
+  "permanent": true
+ },
+ {
+  "source": "/:junk(%3F.*|\\?.*)",
+  "destination": "/",
+  "permanent": true
  }
 ]

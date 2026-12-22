@@ -71,6 +71,20 @@ There is no radiation, no contrast dye, and no recovery period.
 
 The more meaningful caution is about interpretation. Lipid numbers move with illness, pregnancy, thyroid disease, alcohol intake, and recent weight change. So a single abnormal result is not a diagnosis. Advanced testing also does not replace a good risk conversation. It refines an estimate. Numbers are one input alongside your symptoms, examination, and family history. That is why you should review the results with your cardiologist rather than read them in isolation. You can do that at any of our [three office locations](/locations).
 
+## Common questions
+
+### What does advanced lipid testing show that a standard lipid panel does not?
+
+Standard lipid panels report how much cholesterol your blood carries. Advanced testing looks at the particles that carry it. It can measure apolipoprotein B (ApoB), LDL particle number and lipoprotein(a). Two people with the same LDL cholesterol can have very different particle counts, and a higher count means a higher risk of heart disease.
+
+### What is an ApoB test?
+
+ApoB is a protein found on each particle that can build plaque, including low-density lipoproteins (LDL) and very-low-density lipoproteins (VLDL). Each particle carries one ApoB, so the result is a direct count of those particles.
+
+### Who should ask about advanced lipid testing?
+
+It is most useful when a standard result does not settle the question. Examples are a family history of early heart attack, diabetes, high triglycerides, or plaque on a scan despite normal cholesterol. Lp(a) is mostly inherited, so many people need it measured only once.
+
 ## Related services and conditions
 
 - [Coronary artery disease](/conditions/coronary-artery-disease), the condition these numbers help predict.
