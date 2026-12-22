@@ -97,6 +97,10 @@ It shows how well blood flows through the heart arteries into the heart muscle. 
 
 Yes, for most people. Nuclear cardiology stress testing uses a small, measured dose of a radioactive tracer that leaves the body within a day or two. Serious problems are rare, and the test is supervised by staff trained to handle any rhythm change or chest pain.
 
+### Can a nuclear stress test show blocked blood vessels?
+
+It shows them indirectly. The images show how much blood reaches each part of the heart muscle at rest and during stress. An area that gets less blood during stress suggests a narrowed artery. An angiogram or [CT angiography](/compare/ct-angiography-vs-invasive-angiogram) shows the blood vessels themselves.
+
 ## Related services and conditions
 
 - [Treadmill stress test](/services/treadmill-stress-test) when exercise alone is enough.

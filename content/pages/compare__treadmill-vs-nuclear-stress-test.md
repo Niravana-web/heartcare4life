@@ -79,6 +79,10 @@ Yes. If you cannot walk fast enough on a treadmill, a pharmacological stress tes
 
 Alternatives to a nuclear stress test include a stress echocardiogram, which uses ultrasound and no radiation; coronary CT angiography, which shows the arteries directly; cardiac PET/CT, a sharper form of perfusion imaging; and cardiac MRI. The right cardiac stress test depends on your symptoms, such as chest pain or shortness of breath, your heart rhythm, and whether you can exercise.
 
+### Which stress test is better for finding heart disease?
+
+A nuclear stress test is generally better at finding coronary artery disease and showing where blood flow is reduced. A treadmill test is simpler, uses no radiation and is often enough for people who can exercise and have a normal resting EKG. Your cardiologist chooses based on your risk and your EKG.
+
 ## Talk it through with a cardiologist
 
 Dr. Vimal Nanavati, MD, FACC is board certified in cardiology and interventional cardiology, with 32 years in practice. He founded HeartCare4life in 1997.

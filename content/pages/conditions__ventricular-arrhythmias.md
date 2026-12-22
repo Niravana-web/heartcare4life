@@ -82,6 +82,14 @@ Ventricular extrasystoles, also called premature ventricular complexes (PVCs), a
 
 A ventricular arrhythmia starts in the ventricles, the heart's main pumping chambers, and ranges from harmless PVCs to life-threatening ventricular tachycardia. [Atrial fibrillation](/conditions/atrial-fibrillation) starts in the upper chambers and mainly raises the risk of stroke.
 
+### What do ventricular arrhythmias include?
+
+Ventricular arrhythmias include premature ventricular complexes (PVCs), ventricular tachycardia and ventricular fibrillation. PVCs are single extra beats and are often harmless. Ventricular tachycardia is a run of fast beats. Ventricular fibrillation stops the heart from pumping and needs a 911 call, CPR and an AED right away.
+
+### How do doctors treat ventricular arrhythmias?
+
+Treatment depends on the rhythm and on how strong the heart muscle is. Options include correcting triggers such as low potassium, medicines such as beta blockers, catheter ablation, and an implantable defibrillator (ICD) for people at high risk of sudden cardiac arrest.
+
 ## When to see a cardiologist
 
 See a cardiologist for frequent skipped beats or fainting of unknown cause. Come in for palpitations with any [chest pain](/conditions/chest-pain) or breathlessness. Also come in for PVCs found on an ECG when you have known heart disease. A family history of sudden death before age 50 warrants prompt evaluation. [Request an appointment online](/appointments/online) or call the Bonita office at (619) 585-0476.

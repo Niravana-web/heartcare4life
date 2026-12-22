@@ -96,6 +96,14 @@ The visit is very similar. Both pacemakers and ICDs are read wirelessly with a p
 
 It is a painless check of an implanted heart device, such as a pacemaker, ICD or loop recorder. A programmer reads the battery, leads, settings and any rhythms the device has stored. See also [pacemaker interrogation](/services/pacemaker-interrogation).
 
+### What information does a defibrillator store?
+
+An ICD stores information about your heart rate, abnormal rhythms such as [atrial fibrillation](/conditions/atrial-fibrillation) or ventricular tachycardia, any shocks or pacing it delivered, battery life and lead measurements. The doctor reads it at an office visit, and many devices can also send it from home.
+
+### Can a device check find a malfunction?
+
+Often, yes. Interrogation can show a low battery, a lead that is not working as it should, or settings that need changing. Call the office promptly if your device beeps or gives a shock. Call 911 if you have more than one shock, faint or have chest pain.
+
 ## Related services and conditions
 
 - [Ventricular arrhythmias](/conditions/ventricular-arrhythmias), the rhythms an ICD is designed to treat.

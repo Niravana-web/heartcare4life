@@ -91,6 +91,10 @@ An exercise ABI repeats the ankle pressures right after you walk on a treadmill 
 
 Anyone with leg pain or cramping on walking, foot wounds that heal slowly, or cold, pale feet. It is also used to screen people at higher risk of peripheral artery disease: smokers, people with diabetes, high blood pressure or high cholesterol, and adults over 65.
 
+### How is the ankle brachial index calculated?
+
+The ankle brachial index test compares systolic blood pressures. The higher systolic pressure at each ankle is divided by the higher systolic pressure of the two arms. For example, an ankle pressure of 120 and an arm pressure of 120 give an index of 1.0, which is in the normal range.
+
 ## Related services and conditions
 
 - [Arterial Doppler ultrasound](/services/arterial-ultrasound) to locate and grade a narrowing.
