@@ -100,6 +100,10 @@ On a rhythm strip, VT usually appears as a run of fast, wide heartbeats, at more
 
 In ventricular tachycardia the lower chambers beat too fast but still in an organized way. In ventricular fibrillation they only quiver and no blood is pumped. Ventricular fibrillation is cardiac arrest: call 911, start CPR and use a defibrillator.
 
+### Can you have ventricular tachycardia with a pulse?
+
+Yes. Some people in ventricular tachycardia still have a pulse and are awake, though they may feel dizzy, breathless or have chest pain. Others collapse without a pulse, which is cardiac arrest. Either way, a fast heartbeat that does not stop is an emergency, so call 911.
+
 ## When to see a cardiologist
 
 Seek prompt evaluation after any fainting episode or a documented run of VT. Do the same after a defibrillator shock. Also call for palpitations with [chest pain](/conditions/chest-pain) or breathlessness. Get assessed if you have had a prior heart attack or have a weakened heart muscle. The same applies to a family history of sudden death before age 50. The [ventricular arrhythmias](/conditions/ventricular-arrhythmias) page covers related rhythms. [Request an appointment online](/appointments/online) or call the Bonita office at (619) 585-0476.

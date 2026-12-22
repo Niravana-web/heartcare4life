@@ -99,6 +99,10 @@ You lie on an exam table while a small probe with gel is moved across your chest
 
 It does not show blockages inside the coronary arteries directly. If a blockage is suspected, a [stress test](/services/nuclear-stress-test) or [coronary CT angiography](/services/coronary-ct-angiography) may be the next step. See [echocardiogram vs EKG](/compare/echocardiogram-vs-ekg) for how the two basic tests differ.
 
+### What is the medical definition of an echocardiogram?
+
+An echocardiogram is an ultrasound examination of the heart. Echocardiography is the name of the technique, and "echo" is the short form of both. The meaning is the same: sound waves are used to make moving pictures of the heart's chambers, valves and pumping action. It is performed without radiation.
+
 ## Related services and conditions
 
 - [Electrocardiogram (ECG / EKG)](/services/electrocardiogram-ecg-ekg), the electrical companion test.

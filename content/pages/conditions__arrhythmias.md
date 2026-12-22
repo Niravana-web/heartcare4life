@@ -85,6 +85,10 @@ Diagnosis starts with an [ECG](/services/electrocardiogram-ecg-ekg). If the rhyt
 
 Arrhythmia treatment depends on the type and cause. Options include no treatment, lifestyle changes, medicines, cardioversion, catheter ablation, a pacemaker or an implanted defibrillator.
 
+### Is an arrhythmia the same as a heart rhythm disorder or dysrhythmia?
+
+Yes. By definition, all three terms describe a heartbeat that is too fast, too slow or irregular. Doctors use them for the same group of heart rhythm abnormalities.
+
 ## When to see a cardiologist
 
 See a cardiologist for repeated [palpitations](/conditions/heart-palpitations) or a persistently irregular pulse. Unexplained fainting is another reason. So are palpitations with [chest pain](/conditions/chest-pain) or breathlessness. A family history of sudden cardiac death deserves prompt evaluation. [Request an appointment online](/appointments/online) or call the Bonita office at (619) 585-0476.

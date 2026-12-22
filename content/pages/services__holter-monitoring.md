@@ -98,6 +98,10 @@ A Holter monitor usually records for one or two days. A patch can stay on for a 
 
 A smartwatch can be a useful prompt, but it does not record every beat the way medical cardiac monitoring does. Bring any alerts or tracings to your visit.
 
+### What are the types of external heart monitors?
+
+External heart monitors are worn on the body, not implanted. They include the Holter monitor for 24 to 48 hours, [patch and ambulatory monitors](/services/7-10-day-ambulatory-rhythm-monitor) for a week or longer, and event monitors that save the rhythm when symptoms happen. A home pulse or blood pressure machine shows heart rate but does not record an ECG in the same way.
+
 ## Related services and conditions
 
 - [7 to 10 day ambulatory rhythm monitor](/services/7-10-day-ambulatory-rhythm-monitor) for less frequent symptoms.

@@ -91,6 +91,14 @@ A cardiologist diagnoses heart disease and treats it with medicines and, for int
 
 A general cardiologist treats most heart conditions, including many cases of heart failure. A heart failure specialist has extra training in advanced heart failure, such as heart pumps and transplant evaluation. Your cardiologist can refer you if you need that care.
 
+### What does a cardiologist do?
+
+A cardiologist is a physician who finds, treats and helps prevent heart and blood vessel disease. The main function of a cardiologist is to examine you, order and read heart tests, prescribe medicines and guide long-term care. "Cardiovascular specialist" usually means the same thing.
+
+### What are the main types of cardiologists?
+
+Common types are general (noninvasive) cardiologists, interventional cardiologists who open blocked arteries, and electrophysiologists who treat heart rhythm problems. Some also specialize in heart failure or heart imaging. Cardiologists are not surgeons; heart operations are done by cardiothoracic surgeons.
+
 ## Talk it through with a cardiologist
 
 Dr. Vimal Nanavati, MD, FACC is board certified in both cardiology and interventional cardiology, with 32 years in practice. He founded HeartCare4life, also known as Advanced Heart Care, Inc., in 1997.

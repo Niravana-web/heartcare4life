@@ -96,6 +96,10 @@ Many patch monitors allow light exercise and brief showers, but not swimming or 
 
 The recording has to be downloaded and reviewed first. That usually takes several days to a couple of weeks. Call the office sooner if your symptoms get worse, and call 911 for fainting, severe chest pain or trouble breathing.
 
+### Is a patch monitor a portable heart monitor?
+
+Yes. It is a small, portable cardiac rhythm monitor that you wear on the chest while you carry on with normal life. It records continuously, so it can catch rhythm problems that a short EKG misses.
+
 ## Related services and conditions
 
 - [Holter monitoring](/services/holter-monitoring) for shorter 24 to 48 hour recordings.

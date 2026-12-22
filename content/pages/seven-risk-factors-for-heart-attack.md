@@ -50,6 +50,10 @@ You cannot change your age or your genes, but most other risk factors include so
 
 Stop smoking, treat high blood pressure and high cholesterol, control diabetes, be active most days, eat more vegetables, fruit and whole grains, and keep a healthy weight. Take prescribed medicines as directed. The American Heart Association's [Life's Essential 8](https://www.heart.org/en/healthy-living/healthy-lifestyle/lifes-essential-8) covers these ways to prevent a heart attack.
 
+### What are the main causes of a heart attack?
+
+Most heart attacks happen when plaque in a coronary artery breaks open and a blood clot blocks the flow. Coronary artery disease is the usual cause. Smoking, high blood pressure, high LDL cholesterol and diabetes make plaque more likely.
+
 ### What happens during a heart attack?
 
 A heart attack, or myocardial infarction, happens when a blood clot blocks one of the coronary arteries that feed the heart muscle. It usually starts at plaque left by coronary artery disease. Without blood flow, that part of the muscle begins to die within minutes, so fast treatment saves heart muscle.

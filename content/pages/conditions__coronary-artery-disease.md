@@ -93,6 +93,10 @@ Risk factors for CAD include high blood pressure, high LDL cholesterol, diabetes
 
 Treatment for coronary artery disease starts with lifestyle changes and medicines: statins to lower cholesterol, aspirin or other blood thinners, and drugs to control blood pressure and angina. When a blockage keeps limiting blood flow, the artery can be reopened with [angioplasty](/services/angioplasty) and [stenting](/services/coronary-stenting), or bypassed with surgery. Over years, untreated CAD can weaken the heart so it can't pump as well, which is why steady follow-up matters.
 
+### Is CAD the same as cardiovascular disease?
+
+Not quite. Cardiovascular disease is the broad term for diseases of the heart and blood vessels, including stroke and leg artery disease. Coronary artery disease (CAD) is one type, in which the arteries that feed the heart become narrowed.
+
 ## When to see a cardiologist
 
 See a cardiologist for exertional [chest pain](/conditions/chest-pain) or declining exercise tolerance. An elevated coronary calcium score is another reason. Evaluation is also worthwhile if you have diabetes, high cholesterol or high blood pressure. The same applies if a parent or sibling had early heart disease. [Request an appointment online](/appointments/online) or call the Bonita office at (619) 585-0476.

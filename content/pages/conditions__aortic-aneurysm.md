@@ -82,6 +82,10 @@ The U.S. Preventive Services Task Force recommends a one-time ultrasound for men
 
 The risk of rupture rises with size and with fast growth. An abdominal aorta 3 centimeters or wider is called an aneurysm. Repair is often considered at about 5.5 centimeters in men and somewhat smaller in women. Sudden severe back, belly or chest pain needs a 911 call.
 
+### Where can an aortic aneurysm form?
+
+An aortic aneurysm is a bulge in the aorta, the body's largest artery. It can form in the chest (thoracic) or in the belly (abdominal). The description on your report should include where it is and its width, because size and growth guide treatment.
+
 ## When to see a cardiologist
 
 Ask for an evaluation if an aneurysm was mentioned on any scan. Ask if a parent or sibling had an aortic aneurysm. Ask if you are a current or former smoker over 65. Anyone with known [coronary artery disease](/conditions/coronary-artery-disease) or unexplained [chest pain](/conditions/chest-pain) should also be assessed. You can [request an appointment online](/appointments/online) or call the Bonita office at (619) 585-0476.

@@ -99,6 +99,18 @@ A thin catheter is guided from the wrist or groin to the heart in a hospital cat
 
 Yes. Antiplatelet medicines help prevent a clot from forming in the new stent. Never stop them without speaking to your cardiologist first, even for dental work or surgery.
 
+### How long does a heart stent last?
+
+A stent is made to stay in the artery permanently, so it has no set lifespan and is not routinely replaced. The artery can narrow again inside or near the stent, which is why medicines, follow-up visits and risk factor control matter.
+
+### What does a heart stent look like, and how big is it?
+
+A heart stent looks like a tiny mesh tube, similar to the spring in a pen. Most are roughly 2 to 5 millimeters wide once opened. The doctor picks the size to match your artery.
+
+### Is stent placement an outpatient operation?
+
+It is a catheter procedure, not open surgery, and it leaves only a small mark at the wrist or groin. Some people with a planned stent go home the same day and others stay overnight. After a heart attack the hospital stay is longer.
+
 ## Related services and conditions
 
 - [Angioplasty](/services/angioplasty), the balloon step performed with stenting.

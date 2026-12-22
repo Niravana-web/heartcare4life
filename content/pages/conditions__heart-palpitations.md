@@ -89,6 +89,10 @@ Call 911 if they come with fainting, chest pain or severe shortness of breath. B
 
 Only if they happen during the recording. For palpitations that come and go, a [Holter monitor](/services/holter-monitoring) or a [7 to 10 day monitor](/services/7-10-day-ambulatory-rhythm-monitor) is more likely to catch the rhythm.
 
+### What are the types of heart palpitations?
+
+Palpitation is the medical term for being aware of your heartbeat. People describe skipped beats, extra beats, pounding, fluttering or racing. The cause may be a normal fast heartbeat, early beats, or an abnormal rhythm such as [atrial fibrillation](/conditions/atrial-fibrillation). An ECG recorded during symptoms is the best way to tell.
+
 ## When to see a cardiologist
 
 Get evaluated for palpitations that are frequent or worsening. Do the same for palpitations with [chest pain](/conditions/chest-pain), breathlessness or fainting. Evaluation is also warranted if you have known heart disease or a [heart murmur](/conditions/heart-murmur). A family history of sudden cardiac death at a young age is another reason. [Request an appointment online](/appointments/online) or call the Bonita office at (619) 585-0476.

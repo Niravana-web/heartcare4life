@@ -79,6 +79,18 @@ They are the tricuspid, pulmonary, mitral and aortic valves. They keep blood mov
 
 The coronary arteries branch off the aorta and wrap around the heart muscle. When plaque narrows them, the result is [coronary artery disease](/conditions/coronary-artery-disease).
 
+### How does the heart work in the circulatory system?
+
+The heart is the pump of the cardiovascular (circulatory) system. The right side sends blood to the lungs to pick up oxygen. The left side sends that blood to the rest of the body through the arteries, and the veins bring it back. Blood circulates this way with every heartbeat.
+
+### How is the structure of the heart related to its function?
+
+Each part is built for its job. The left ventricle has the thickest wall because it pumps blood to the whole body. The valves open one way so that blood cannot flow backward. The electrical system makes the chambers squeeze in the right order.
+
+### How do I read a labeled heart diagram?
+
+A heart diagram is drawn as if the person is facing you, so the right side of the heart is on the left of the picture. Find the two upper chambers (atria), the two lower chambers (ventricles), then the aorta, which is the large vessel leaving the top.
+
 ## When to see a cardiologist
 
 See a cardiologist if you have a murmur, an abnormal ECG, exertional breathlessness or palpitations. A family history of early heart disease is another reason. Screening also makes sense if you have high blood pressure, high cholesterol or diabetes. [Request an appointment online](/appointments/online) or call the Bonita office at (619) 585-0476.

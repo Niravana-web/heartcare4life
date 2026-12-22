@@ -48,6 +48,10 @@ An EKG and an office visit usually come first. Your symptoms, exam and risk fact
 
 A stress test looks for signs of reduced blood flow. Coronary CT angiography shows the arteries directly without a catheter. An invasive angiogram gives the most detail and allows treatment at the same time.
 
+### What does cardiovascular testing include?
+
+Cardiovascular testing covers the heart and the blood vessels. Heart tests include the EKG, echocardiogram, stress tests and rhythm monitors. Blood vessel tests include the [ankle brachial index](/services/ankle-brachial-index-abi), [arterial ultrasound](/services/arterial-ultrasound) and [carotid ultrasound](/services/carotid-ultrasound-doppler).
+
 ## Talk it through with a cardiologist
 
 Dr. Vimal Nanavati, MD, FACC is board certified in cardiology and interventional cardiology, with 32 years in practice. He founded HeartCare4life in 1997 and sees patients in South San Diego (Bonita), North San Diego, Poway, and Redding.

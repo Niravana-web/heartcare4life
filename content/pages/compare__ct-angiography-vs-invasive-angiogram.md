@@ -89,6 +89,10 @@ Both tests involve radiation exposure and contrast dye, so risks include an alle
 
 A CT angiogram scan lasts seconds, with one to two hours for the full visit. A catheter angiogram usually takes under an hour, plus several hours of recovery.
 
+### What is the difference between an angiogram and an arteriogram?
+
+An arteriogram is an angiogram of the arteries. By definition, an angiogram is a picture of any blood vessels, so every arteriogram is an angiogram. For the heart, both words usually refer to pictures of the coronary arteries.
+
 ## Talk it through with a cardiologist
 
 Dr. Vimal Nanavati, MD, FACC is board certified in cardiology and interventional cardiology, with 32 years in practice. He founded HeartCare4life in 1997 and sees patients in South San Diego (Bonita), North San Diego, Poway, and Redding.

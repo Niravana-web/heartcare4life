@@ -92,6 +92,10 @@ The upper chambers quiver instead of squeezing fully, so blood can pool and form
 
 Yes. AFib and other rhythm problems can make the heart pump less well, which may leave you short of breath. Call 911 if trouble breathing is severe or comes with chest pain or fainting.
 
+### What does long-term AFib management involve?
+
+Atrial fibrillation management has three main goals: lowering stroke risk, controlling the heart rate or rhythm, and treating causes such as high blood pressure, sleep apnea and heavy alcohol use. Regular visits check that the plan still fits.
+
 ## When to see a cardiologist
 
 Make an appointment if your pulse is irregular. Do the same if a watch or blood pressure cuff has flagged an irregular rhythm. Unexplained [palpitations](/conditions/heart-palpitations), breathlessness or fatigue are also reasons. AFib often accompanies [coronary artery disease](/conditions/coronary-artery-disease) and high blood pressure, so a full cardiac assessment is worthwhile. [Request an appointment online](/appointments/online) or call the Bonita office at (619) 585-0476.

@@ -98,6 +98,10 @@ The main ones are radiation exposure, an allergic reaction to the contrast dye, 
 
 Often not, if the scan is normal. If it shows an important narrowing, a catheter angiogram may follow. See [CT angiography vs invasive angiogram](/compare/ct-angiography-vs-invasive-angiogram).
 
+### Is a CT coronary angiogram the same as computerized tomography of the heart?
+
+It is one kind. Computerized tomography (CT) of the heart covers several scans. A CT coronary angiogram uses contrast dye to show the coronary artery anatomy and any narrowing. A calcium score scan uses no dye and only measures calcium in the artery walls.
+
 ## Related services and conditions
 
 - [Advanced stress testing](/services/advanced-stress-testing) when blood flow needs measuring.
