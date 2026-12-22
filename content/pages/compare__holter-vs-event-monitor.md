@@ -79,6 +79,10 @@ A Holter monitor records every heartbeat for 24 to 48 hours, with wires that con
 
 Yes. Both monitor devices are designed to record your heart during daily activities, including work, walking and sleep. Keep a short diary of symptoms and times. Most Holter recorders cannot get wet, so you skip showers while you wear the monitor.
 
+### Event monitor vs Holter: which one catches more?
+
+It depends on how often you have symptoms. Both record the heart's electrical activity. A Holter records everything but only for a day or two. A cardiac event recorder is worn for weeks, so it is more likely to catch a rare episode.
+
 ## Talk it through with a cardiologist
 
 Dr. Vimal Nanavati, MD, FACC is board certified in cardiology and interventional cardiology, with 32 years in practice. He founded HeartCare4life in 1997.

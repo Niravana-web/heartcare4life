@@ -102,6 +102,10 @@ Not directly. An EKG records the heart's electrical activity, not its sound. It 
 
 A heart murmur is a whooshing or swishing sound heard with a stethoscope during the heartbeat. It comes from blood moving in a turbulent way through the heart. It is a finding, not a disease. The diagnosis of its cause is usually made with an [echocardiogram](/services/echocardiogram).
 
+### Can a heart murmur be congenital?
+
+Yes. Some murmurs come from congenital heart conditions, meaning they were present at birth, such as a small hole between chambers or a valve with two flaps instead of three. Some are found only in adulthood.
+
 ## When to see a cardiologist
 
 Get evaluated if a clinician mentions a murmur you have never had checked. Get evaluated if a known murmur sounds louder. The same goes for a murmur that comes with breathlessness, swelling or fainting. Children with murmurs should be assessed, as should adults with a bicuspid aortic valve or a family history of valve disease. So should anyone with an [aortic aneurysm](/conditions/aortic-aneurysm). [Request an appointment online](/appointments/online) or call the Bonita office at (619) 585-0476.

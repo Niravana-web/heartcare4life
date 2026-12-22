@@ -99,6 +99,10 @@ A cardiologist is a physician who finds, treats and helps prevent heart and bloo
 
 Common types are general (noninvasive) cardiologists, interventional cardiologists who open blocked arteries, and electrophysiologists who treat heart rhythm problems. Some also specialize in heart failure or heart imaging. Cardiologists are not surgeons; heart operations are done by cardiothoracic surgeons.
 
+### What is an interventionist cardiologist?
+
+"Interventionist cardiologist" is another way to say interventional cardiologist: a heart doctor trained in catheter procedures that restore blood flow, such as [angioplasty](/services/angioplasty) and [coronary stenting](/services/coronary-stenting). They often care for high-risk patients, including people having a heart attack.
+
 ## Talk it through with a cardiologist
 
 Dr. Vimal Nanavati, MD, FACC is board certified in both cardiology and interventional cardiology, with 32 years in practice. He founded HeartCare4life, also known as Advanced Heart Care, Inc., in 1997.

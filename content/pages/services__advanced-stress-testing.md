@@ -92,6 +92,10 @@ Both evaluate blood flow to the heart. PET uses a different tracer and camera. I
 
 Plan on one to two hours. You can usually drive yourself home and return to work the same day unless you were sedated.
 
+### Is an exercise stress test different from advanced stress testing?
+
+An exercise stress test tracks your heart rate, blood pressure and EKG while you walk on a [treadmill](/services/treadmill-stress-test). Advanced testing adds pictures of the heart, as in a [nuclear stress test](/services/nuclear-stress-test).
+
 ## Related services and conditions
 
 - [Nuclear stress test](/services/nuclear-stress-test), a related imaging alternative.

@@ -85,6 +85,10 @@ ApoB is a protein found on each particle that can build plaque, including low-de
 
 It is most useful when a standard result does not settle the question. Examples are a family history of early heart attack, diabetes, high triglycerides, or plaque on a scan despite normal cholesterol. Lp(a) is mostly inherited, so many people need it measured only once.
 
+### Is this different from good and bad cholesterol?
+
+Yes. Standard lipid profiles report LDL ("bad" cholesterol), HDL ("good" cholesterol) and triglycerides. Advanced testing also looks at the number and type of cholesterol particles, which can show risk that a standard profile misses.
+
 ## Related services and conditions
 
 - [Coronary artery disease](/conditions/coronary-artery-disease), the condition these numbers help predict.

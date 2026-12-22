@@ -90,6 +90,10 @@ Ventricular arrhythmias include premature ventricular complexes (PVCs), ventricu
 
 Treatment depends on the rhythm and on how strong the heart muscle is. Options include correcting triggers such as low potassium, medicines such as beta blockers, catheter ablation, and an implantable defibrillator (ICD) for people at high risk of sudden cardiac arrest.
 
+### Who is at higher risk of ventricular arrhythmias?
+
+People with a past heart attack (myocardial infarction), heart failure, a weak left ventricle, inherited rhythm problems or thickened heart muscle are at higher risk. That is why an [echocardiogram](/services/echocardiogram) is a key part of the evaluation.
+
 ## When to see a cardiologist
 
 See a cardiologist for frequent skipped beats or fainting of unknown cause. Come in for palpitations with any [chest pain](/conditions/chest-pain) or breathlessness. Also come in for PVCs found on an ECG when you have known heart disease. A family history of sudden death before age 50 warrants prompt evaluation. [Request an appointment online](/appointments/online) or call the Bonita office at (619) 585-0476.

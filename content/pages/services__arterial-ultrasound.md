@@ -102,6 +102,10 @@ This imaging test uses high frequency sound waves to check blood flow through th
 
 Dr. Nanavati reviews the images and measurements and goes over the test results with you, usually at your follow-up visit. If a significant blockage is found, he will explain treatment options, from medicines and walking programs to procedures that reopen the artery.
 
+### How does ultrasound imaging show blood flow?
+
+The ultrasound uses sound waves, not radiation. The waves bounce off moving blood cells, and the Doppler part turns the change in the echo into the speed and direction of flow. Fast flow at one spot can mean a narrowed artery.
+
 ## Related services and conditions
 
 - [Ankle-brachial index (ABI)](/services/ankle-brachial-index-abi), the usual first screening test.
