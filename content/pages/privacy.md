@@ -226,6 +226,11 @@ Phone: (619) 585-0476
 5190 Governor Dr
 San Diego, CA 92122
 
+**Poway**
+15525 Pomerado Rd, Ste E6
+Poway, CA 92064
+Phone: (619) 585-0476
+
 **Northern California (Redding)**
 2510 Airpark Drive, Ste 205
 Redding, CA 96001

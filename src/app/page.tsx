@@ -5,7 +5,7 @@ import HomeView from "./HomeView";
 
 export const metadata = buildMetadata({
   title: HOME_TITLE,
-  description: "Board-certified interventional cardiologist Dr. Vimal Nanavati, 32 years of experience. Offices in Bonita, North San Diego and Redding, CA. Telehealth available.",
+  description: "Board-certified interventional cardiologist Dr. Vimal Nanavati, 32 years of experience. Offices in Bonita, San Diego, Poway and Redding, CA. Telehealth available.",
   route: "/",
 });
 

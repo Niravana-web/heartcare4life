@@ -9,7 +9,7 @@ import { buildMetadata, graph, webPageLd } from "@/lib/seo";
 
 const page = getPage("/appointments/general")!;
 export const metadata = buildMetadata({ title: "General Appointment | What to Expect", description: page.description, route: "/appointments/general" });
-const LOCS = ["South San Diego (Bonita)", "North San Diego", "Northern California (Redding)", "Telehealth / virtual"];
+const LOCS = ["South San Diego (Bonita)", "North San Diego", "Poway", "Northern California (Redding)", "Telehealth / virtual"];
 
 export default function GeneralAppointment() {
   return (

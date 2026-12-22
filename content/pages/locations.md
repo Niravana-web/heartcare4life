@@ -3,7 +3,7 @@
  "route": "/locations",
  "title": "Practice Locations | HeartCare4life | Interventional Cardiologist Chula Vista, CA",
  "h1": "Practice Locations",
- "description": "Addresses, maps and driving directions for our three cardiology offices: Bonita in South San Diego, Governor Drive in North San Diego, and Redding, CA.",
+ "description": "Addresses, maps and driving directions for our four cardiology offices: Bonita, Governor Drive in North San Diego, Poway, and Redding, CA.",
  "sourceUrl": "https://www.heartcare4life.com/practice-locations-interventional-cardiologist-bonita-redding-san-diego-ca/",
  "legacyUrls": [
   "https://www.heartcare4life.com/practice-locations-interventional-cardiologist-bonita-redding-ca/"

@@ -16,7 +16,7 @@ const HEAD = () => `# ${SITE.name} — Dr. Vimal Nanavati, MD, FACC
 - Education: ${DOCTOR.alumniOf.join("; ")}.
 - Honors: ${DOCTOR.awards.join("; ")}.
 - Specialties: cardiology, interventional cardiology, preventive cardiology, structural heart (left atrial appendage closure), venous ablation, advanced lipid testing, telehealth second opinions, international patient consultations.
-- Serves: Bonita / Chula Vista / South San Diego County; North San Diego / La Jolla / University City; Redding / Shasta County / Northern California; international patients via telehealth.
+- Serves: Bonita / Chula Vista / South San Diego County; North San Diego / La Jolla / University City; Poway / Rancho Bernardo; Redding / Shasta County / Northern California; international patients via telehealth.
 
 ## Office locations
 ${LOCATIONS.map((l) => `- ${l.name}: ${l.street}${l.suite ? ", " + l.suite : ""}, ${l.city}, ${l.state} ${l.zip}. Phone ${l.phone}. Page: ${SITE.url}/locations/${l.id}. Map: ${l.maps}`).join("\n")}

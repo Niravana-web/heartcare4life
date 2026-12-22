@@ -73,7 +73,7 @@ Complex cases deserve a heart team review. That means a cardiologist and a cardi
 
 ## Talk it through with a cardiologist
 
-Dr. Vimal Nanavati, MD, FACC is board certified in cardiology and interventional cardiology, with 32 years in practice. He founded HeartCare4life in 1997. He sees patients in South San Diego (Bonita), North San Diego, and Redding.
+Dr. Vimal Nanavati, MD, FACC is board certified in cardiology and interventional cardiology, with 32 years in practice. He founded HeartCare4life in 1997. He sees patients in South San Diego (Bonita), North San Diego, Poway, and Redding.
 
 He performs catheter based procedures at affiliated hospitals. When an operation is the better answer, he refers to a cardiac surgeon and coordinates the care. Recovery planning is part of either path, including [cardiac rehabilitation](/services/cardiac-rehabilitation).
 

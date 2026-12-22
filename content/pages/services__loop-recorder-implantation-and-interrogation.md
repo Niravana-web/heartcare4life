@@ -85,4 +85,4 @@ Call the office for spreading redness, drainage, fever, or worsening pain. Most 
 - [Defibrillator interrogation](/services/defibrillator-interrogation) for implanted defibrillator checks.
 - [Echocardiogram](/services/echocardiogram) to check heart structure and pumping function.
 - [Ventricular arrhythmias](/conditions/ventricular-arrhythmias), a rhythm group that monitoring can help identify.
-- [Cardiology services](/services/cardiology-services) offered across our three offices.
+- [Cardiology services](/services/cardiology-services) offered across our four offices.

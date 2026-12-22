@@ -3,7 +3,7 @@
  "route": "/contact",
  "title": "Contact Dr Vimal Nanavati | Interventional Cardiology Procedures Chula Vista, Bonita, CA",
  "h1": "Contact Us",
- "description": "Reach our cardiology offices in Bonita, San Diego and Redding. Phone numbers, addresses, maps, driving directions and a form to request an appointment.",
+ "description": "Reach our cardiology offices in Bonita, San Diego, Poway and Redding. Phone numbers, addresses, maps, driving directions and a form to request an appointment.",
  "sourceUrl": "https://www.heartcare4life.com/contact-us-interventional-cardiologist-bonita-redding-san-diego-ca/",
  "legacyUrls": [
   "https://www.heartcare4life.com/contact-us-interventional-cardiologist-bonita-redding-ca/"
@@ -14,7 +14,7 @@
 
 ## HeartCare4life
 
-If you wish to be advised on the most appropriate treatment, please call **South San Diego** / **Northern California** / **North San Diego** to schedule an appointment or request an appointment [online](/appointments/online).
+If you wish to be advised on the most appropriate treatment, please call **South San Diego** / **Northern California** / **North San Diego** / **Poway** to schedule an appointment or request an appointment [online](/appointments/online).
 
 We are happy to hear from you. Please contact us using the information below:
 

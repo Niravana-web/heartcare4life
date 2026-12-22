@@ -85,4 +85,4 @@ Dr. Vimal Nanavati, MD, FACC is board certified in cardiology and interventional
 
 Holter monitoring, extended rhythm monitoring, echocardiography, stress testing, and vascular ultrasound are all performed in the office. Device implantation is done at affiliated hospitals.
 
-[Request an appointment online](/appointments/online), call South San Diego at (619) 585-0476 or Redding at (530) 433-5427, view all [locations](/locations) including North San Diego, read about [Dr. Nanavati](/dr-vimal-nanavati), or browse our [FAQs](/faqs).
+[Request an appointment online](/appointments/online), call South San Diego at (619) 585-0476 or Redding at (530) 433-5427, view all [locations](/locations) including North San Diego and Poway, read about [Dr. Nanavati](/dr-vimal-nanavati), or browse our [FAQs](/faqs).

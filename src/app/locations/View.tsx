@@ -12,6 +12,7 @@ import { LOCATIONS, HOURS } from "@/lib/site";
 const BLURB: Record<string, string> = {
   "south-san-diego": "Our South San Diego office in Bonita serves Chula Vista, National City, Eastlake, Otay Ranch, Spring Valley and the South Bay. Full in-office diagnostic testing including echocardiography, stress testing, vascular ultrasound and Holter monitoring.",
   "north-san-diego": "Our North San Diego office on Governor Drive serves University City, La Jolla, Clairemont, Mira Mesa and central San Diego. Please call the South San Diego number to schedule.",
+  "poway": "Our Poway office on Pomerado Road is convenient for Poway, Rancho Bernardo, Rancho Peñasquitos, Scripps Ranch and inland North San Diego County. Please call (619) 585-0476 to schedule.",
   "northern-california": "Dr. Nanavati was recruited to Redding in 1997 to build a quality cardiology program for the Northern Coast of California. The Airpark Drive office serves Redding, Shasta County, Anderson, Red Bluff and the surrounding communities, with selected Saturday hours.",
 };
 
@@ -19,11 +20,11 @@ export default function LocationsView({ description }: { description: string }) 
   return (
     <>
       <JsonLd data={graph(...LOCATIONS.map(locationLd), webPageLd({ route: "/locations", title: "Heart Care in San Diego and Redding", description: description, type: "CollectionPage", about: { "@id": ID.org } }))} />
-      <PageHeader eyebrow="Practice locations" title="Heart Care in San Diego and Redding" lede="HeartCare4life provides heart care in San Diego and Redding from three offices, plus telehealth consultations for patients anywhere in the world." crumbs={[{ name: "Home", route: "/" }, { name: "Practice Locations", route: "/locations" }]} />
+      <PageHeader eyebrow="Practice locations" title="Heart Care in San Diego and Redding" lede="HeartCare4life provides heart care in San Diego and Redding from four offices, plus telehealth consultations for patients anywhere in the world." crumbs={[{ name: "Home", route: "/" }, { name: "Practice Locations", route: "/locations" }]} />
       <div className="container-x py-14">
         <section className="max-w-[75ch] pb-6 leading-relaxed text-ink-muted" aria-labelledby="choose-office">
           <h2 id="choose-office" className="display mb-4 text-[1.75rem] text-navy">Choosing an office</h2>
-          <p>Every office is staffed by the same cardiologist, Dr. Vimal Nanavati, so choose the one that is easiest for you to reach. The Bonita office is the primary Southern California clinic and has in-office echocardiography, stress testing, vascular ultrasound, Holter monitoring and advanced lipid testing. The North San Diego office in University City offers consultations, follow-up visits and preventive cardiology, and its appointments are booked through the Bonita team at (619) 585-0476. The Redding office serves Shasta County and the North State and is the only office with Saturday appointments, on selected Saturdays. If travel is difficult, a <Link href="/appointments/telehealth" className="link-u">telehealth visit</Link> may be an option.</p>
+          <p>Every office is staffed by the same cardiologist, Dr. Vimal Nanavati, so choose the one that is easiest for you to reach. The Bonita office is the primary Southern California clinic and has in-office echocardiography, stress testing, vascular ultrasound, Holter monitoring and advanced lipid testing. The North San Diego office in University City offers consultations, follow-up visits and preventive cardiology, and its appointments are booked through the Bonita team at (619) 585-0476. The Poway office on Pomerado Road is convenient for Rancho Bernardo and inland North San Diego County, and is booked at the same number. The Redding office serves Shasta County and the North State and is the only office with Saturday appointments, on selected Saturdays. If travel is difficult, a <Link href="/appointments/telehealth" className="link-u">telehealth visit</Link> may be an option.</p>
         </section>
         {LOCATIONS.map((l, i) => (
           <section key={l.id} id={l.id} className={`grid scroll-mt-24 gap-8 py-10 md:grid-cols-[1fr_1.2fr] ${i > 0 ? "border-t border-rule" : ""}`}>

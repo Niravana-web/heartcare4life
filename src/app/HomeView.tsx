@@ -52,7 +52,7 @@ export default function HomeView({ conditions }: { conditions: { route: string; 
       <section className="container-x pb-12 pt-16">
         <Reveal className="max-w-[76ch]">
           <p className="text-[1.15rem] leading-[1.65] text-ink">
-            Welcome to HeartCare4life. Dr. Vimal Nanavati is a board-certified <Link href="/dr-vimal-nanavati">interventional cardiologist</Link> with 32 years of experience, caring for patients in <Link href="/locations#south-san-diego">Bonita (South San Diego)</Link>, <Link href="/locations#north-san-diego">North San Diego</Link> and <Link href="/locations#northern-california">Redding (Northern California)</Link>. We provide comprehensive in-office testing to get to the correct diagnosis, and minimally invasive treatment when it is needed.
+            Welcome to HeartCare4life. Dr. Vimal Nanavati is a board-certified <Link href="/dr-vimal-nanavati">interventional cardiologist</Link> with 32 years of experience, caring for patients in <Link href="/locations#south-san-diego">Bonita (South San Diego)</Link>, <Link href="/locations#north-san-diego">North San Diego</Link>, <Link href="/locations#poway">Poway</Link> and <Link href="/locations#northern-california">Redding (Northern California)</Link>. We provide comprehensive in-office testing to get to the correct diagnosis, and minimally invasive treatment when it is needed.
           </p>
           <p className="mt-5 flex flex-wrap items-center gap-3 text-[.875rem] tracking-[.04em] text-ink-subtle">
             <span>Bonita · San Diego · Redding</span><span className="h-1 w-1 rounded-full bg-ink-subtle" />

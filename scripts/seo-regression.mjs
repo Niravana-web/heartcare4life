@@ -36,7 +36,7 @@ for (const u of urls) {
 }
 // Entity / GEO checks on home
 const home = await (await fetch(BASE + "/")).text();
-for (const t of ['"Physician"', '"MedicalOrganization"', '"MedicalClinic"', "Bonita", "Redding", "(619) 585-0476", "(530) 433-5427", "5190 Governor Dr", "Vimal Nanavati"]) if (!home.includes(t)) fail("/", `home missing ${t}`);
+for (const t of ['"Physician"', '"MedicalOrganization"', '"MedicalClinic"', "Bonita", "Redding", "(619) 585-0476", "(530) 433-5427", "5190 Governor Dr", "15525 Pomerado Rd", "Vimal Nanavati"]) if (!home.includes(t)) fail("/", `home missing ${t}`);
 // llms.txt
 for (const f of ["/llms.txt", "/llms-full.txt", "/robots.txt"]) { const r = await fetch(BASE + f); if (r.status !== 200) fail(f, `status ${r.status}`); else { const t = await r.text(); if (f.startsWith("/llms") && !/Nanavati[\s\S]*Bonita[\s\S]*Redding/.test(t)) fail(f, "missing entity facts"); if (f === "/robots.txt" && !/sitemap/i.test(t)) fail(f, "no sitemap line"); } }
 const full = await (await fetch(BASE + "/llms-full.txt")).text(); if (full.length < 150000) warn("/llms-full.txt", `only ${full.length} chars`);

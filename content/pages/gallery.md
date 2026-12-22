@@ -59,4 +59,4 @@ The cath lab photos show the teams of nurses and technologists who work beside D
 
 To meet Dr. Nanavati in person, visit one of our [office locations](/locations) or read what patients say in our [testimonials](/testimonials). You can also watch his talks on heart health on the [videos](/videos) page.
 
-HeartCare4life has three offices: South San Diego on Otay Lakes Road in Bonita, North San Diego on Governor Drive in University City, and Northern California on Airpark Drive in Redding. Call (619) 585-0476 for the San Diego offices or (530) 433-5427 for Redding to schedule a visit.
+HeartCare4life has four offices: South San Diego on Otay Lakes Road in Bonita, North San Diego on Governor Drive in University City, Poway on Pomerado Road, and Northern California on Airpark Drive in Redding. Call (619) 585-0476 for the San Diego offices or (530) 433-5427 for Redding to schedule a visit.

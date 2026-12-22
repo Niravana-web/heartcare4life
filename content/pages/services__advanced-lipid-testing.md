@@ -69,7 +69,7 @@ A blood draw is very low risk. The realistic downsides are a brief sting, a smal
 
 There is no radiation, no contrast dye, and no recovery period.
 
-The more meaningful caution is about interpretation. Lipid numbers move with illness, pregnancy, thyroid disease, alcohol intake, and recent weight change. So a single abnormal result is not a diagnosis. Advanced testing also does not replace a good risk conversation. It refines an estimate. Numbers are one input alongside your symptoms, examination, and family history. That is why you should review the results with your cardiologist rather than read them in isolation. You can do that at any of our [three office locations](/locations).
+The more meaningful caution is about interpretation. Lipid numbers move with illness, pregnancy, thyroid disease, alcohol intake, and recent weight change. So a single abnormal result is not a diagnosis. Advanced testing also does not replace a good risk conversation. It refines an estimate. Numbers are one input alongside your symptoms, examination, and family history. That is why you should review the results with your cardiologist rather than read them in isolation. You can do that at any of our [four office locations](/locations).
 
 ## Common questions
 

@@ -20,6 +20,6 @@ We try to be genuinely balanced. Where good evidence favors one option, we say s
 
 Nothing here replaces an examination. The same symptom can mean different things in different people, and the right answer depends on your test results, your history, and a conversation with a physician who has reviewed them.
 
-Dr. Vimal Nanavati, MD, FACC is board certified in cardiology and interventional cardiology, with 32 years in practice. He founded HeartCare4life in 1997 and sees patients in South San Diego (Bonita), North San Diego, and Redding.
+Dr. Vimal Nanavati, MD, FACC is board certified in cardiology and interventional cardiology, with 32 years in practice. He founded HeartCare4life in 1997 and sees patients in South San Diego (Bonita), North San Diego, Poway, and Redding.
 
 [Request an appointment online](/appointments/online), call South San Diego at (619) 585-0476 or Redding at (530) 433-5427, view all [locations](/locations), read about [Dr. Nanavati](/dr-vimal-nanavati), or browse our [FAQs](/faqs).

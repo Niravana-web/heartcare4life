@@ -35,7 +35,7 @@ export default function Footer() {
             <Image src="/images/heartcare4life-logo-light-160.png" alt="" width={160} height={152} unoptimized loading="lazy" className="mb-4 h-14 w-auto" />
             <p className="m-0 mb-3.5 font-serif text-[1.35rem] font-medium uppercase tracking-[.14em] text-[#f4eee0]">HeartCare4life</p>
             <p className="m-0 max-w-[52ch] text-[.85rem] leading-[1.65] text-[#f4eee099]">
-              Dr. Vimal Nanavati, MD, FACC — {SITE.tagline}. Advanced Heart Care, Inc. serves patients in Bonita and North San Diego (South &amp; North San Diego County), Redding (Northern California), and worldwide through telehealth consultations.
+              Dr. Vimal Nanavati, MD, FACC — {SITE.tagline}. Advanced Heart Care, Inc. serves patients in Bonita, North San Diego and Poway (South &amp; North San Diego County), Redding (Northern California), and worldwide through telehealth consultations.
             </p>
             <p className="ft-h mt-6">Let&apos;s connect</p>
             <ul className="m-0 flex list-none flex-wrap gap-[9px] p-0">

@@ -54,6 +54,8 @@ export default function Header() {
           <span className="mx-2 opacity-90">·</span>
           <Link href="/locations#north-san-diego" className="hover:text-navy">San Diego</Link>
           <span className="mx-2 opacity-90">·</span>
+          <Link href="/locations#poway" className="hover:text-navy">Poway</Link>
+          <span className="mx-2 opacity-90">·</span>
           <Link href="/locations#northern-california" className="hover:text-navy">Redding, California</Link>
         </p>
       </div>

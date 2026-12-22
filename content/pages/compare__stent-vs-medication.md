@@ -71,7 +71,7 @@ Your own priorities count. Some patients accept daily pills to avoid a procedure
 
 ## Talk it through with a cardiologist
 
-Dr. Vimal Nanavati, MD, FACC is board certified in cardiology and interventional cardiology, with 32 years in practice. He founded HeartCare4life in 1997. He sees patients in South San Diego (Bonita), North San Diego, and Redding.
+Dr. Vimal Nanavati, MD, FACC is board certified in cardiology and interventional cardiology, with 32 years in practice. He founded HeartCare4life in 1997. He sees patients in South San Diego (Bonita), North San Diego, Poway, and Redding.
 
 Diagnostic testing is done in the office. Catheter based procedures are performed at affiliated hospitals when they are genuinely indicated.
 

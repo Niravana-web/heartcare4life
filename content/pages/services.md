@@ -48,4 +48,4 @@ Cardiology Procedures
 
 <div class="kwn-mre"><a href="#">Know More</a></div>
 
-If you wish to be advised on the most appropriate treatment, please call **South San Diego** / **Northern California** / **North San Diego** to schedule an appointment or request an appointment [online](/appointments/online).
+If you wish to be advised on the most appropriate treatment, please call **South San Diego** / **Northern California** / **North San Diego** / **Poway** to schedule an appointment or request an appointment [online](/appointments/online).

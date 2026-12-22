@@ -11,7 +11,7 @@ const PLACES = [
   ["Cardiology services", "/services", "Diagnostic testing and interventional procedures."],
   ["Heart conditions", "/conditions", "What we diagnose and treat, in plain language."],
   ["Compare your options", "/compare", "Side-by-side guides to common heart procedures and tests."],
-  ["Office locations", "/locations", "Bonita, North San Diego and Redding, California."],
+  ["Office locations", "/locations", "Bonita, North San Diego, Poway and Redding, California."],
   ["Book an appointment", "/appointments/online", "Request a visit or a telehealth second opinion."],
   ["Questions we hear often", "/faqs", "Insurance, referrals, telehealth and what to expect."],
 ];

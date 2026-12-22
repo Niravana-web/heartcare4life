@@ -25,7 +25,7 @@ const routes = new Set(pages.map((p) => p.route));
 // Routes served by hand-built pages rather than a markdown file.
 const EXTRA = new Set([
   "/", "/locations", "/locations/south-san-diego", "/locations/north-san-diego",
-  "/locations/northern-california", "/contact", "/faqs", "/testimonials",
+  "/locations/poway", "/locations/northern-california", "/contact", "/faqs", "/testimonials",
   "/testimonials/submit", "/videos", "/news", "/site-map", "/media",
   "/patient-info", "/feedback", "/tell-a-friend", "/appointments/online",
   "/appointments/general", "/dr-vimal-nanavati",

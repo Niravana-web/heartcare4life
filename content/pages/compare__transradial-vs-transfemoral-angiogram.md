@@ -67,7 +67,7 @@ Finally, plans change mid procedure. If the anatomy will not cooperate, switchin
 
 ## Talk it through with a cardiologist
 
-Dr. Vimal Nanavati, MD, FACC is board certified in cardiology and interventional cardiology, with 32 years in practice. He founded HeartCare4life in 1997 and sees patients in South San Diego (Bonita), North San Diego, and Redding.
+Dr. Vimal Nanavati, MD, FACC is board certified in cardiology and interventional cardiology, with 32 years in practice. He founded HeartCare4life in 1997 and sees patients in South San Diego (Bonita), North San Diego, Poway, and Redding.
 
 Consultations and non invasive testing happen in the office. Catheter based procedures are performed at affiliated hospitals.
 

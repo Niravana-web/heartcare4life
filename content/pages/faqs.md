@@ -26,6 +26,7 @@ Appointments can be scheduled by calling one of our offices or by using the onli
 - *South San Diego*
 - *Northern California*
 - *North San Diego*
+- *Poway*
 
 ### Does HeartCare4life offer telehealth?
 
@@ -33,7 +34,7 @@ Yes. Dr. Nanavati offers virtual cardiology consultations and second opinions by
 
 ### Where are your offices located?
 
-HeartCare4life has three offices: South San Diego at 180 Otay Lakes Rd, Ste 110, Bonita, CA 91902 (619) 585-0476; North San Diego at 5190 Governor Dr, San Diego, CA 92122; and Northern California at 2510 Airpark Drive, Ste 205, Redding, CA 96001 (530) 433-5427. See [Practice Locations](/locations) for maps and directions.
+HeartCare4life has four offices: South San Diego at 180 Otay Lakes Rd, Ste 110, Bonita, CA 91902 (619) 585-0476; North San Diego at 5190 Governor Dr, San Diego, CA 92122; Poway at 15525 Pomerado Rd, Ste E6, Poway, CA 92064; and Northern California at 2510 Airpark Drive, Ste 205, Redding, CA 96001 (530) 433-5427. See [Practice Locations](/locations) for maps and directions.
 
 ### Do you accept insurance?
 

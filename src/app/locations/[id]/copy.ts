@@ -1,6 +1,6 @@
 import { LOCATIONS, HOURS } from "@/lib/site";
 
-export const COPY: Record<string, { title: string; description: string; intro: string; areas: string[]; note: string }> = {
+export const COPY: Record<string, { title: string; description: string; intro: string; areas: string[]; note: string; nearbyAnswer?: string }> = {
   "south-san-diego": {
     title: "Cardiologist in Bonita & Chula Vista, CA",
     description: "HeartCare4life South San Diego: 180 Otay Lakes Rd, Ste 110, Bonita, CA 91902. Call (619) 585-0476. Full in-office cardiac testing with Dr. Vimal Nanavati.",
@@ -14,6 +14,14 @@ export const COPY: Record<string, { title: string; description: string; intro: s
     intro: "Our North San Diego office on Governor Drive in University City serves La Jolla, Clairemont, Mira Mesa, Kearny Mesa and central San Diego. Scheduling for this office is handled by our South San Diego team, so please call (619) 585-0476 to book.",
     areas: ["University City", "La Jolla", "Clairemont", "Mira Mesa", "Kearny Mesa", "Pacific Beach", "Del Mar", "Sorrento Valley"],
     note: "Consultations, follow-up visits and preventive cardiology are offered at this location; diagnostic testing may be scheduled at our Bonita office.",
+  },
+  "poway": {
+    title: "Cardiologist in Poway, CA",
+    description: "HeartCare4life Poway: 15525 Pomerado Rd, Ste E6, Poway, CA 92064. Call (619) 585-0476 to schedule with Dr. Vimal Nanavati, interventional cardiologist.",
+    intro: "Our Poway office is on Pomerado Road, convenient for patients in Poway, Rancho Bernardo and the inland communities of North San Diego County. Every visit is with Dr. Vimal Nanavati, who is board certified in cardiology and interventional cardiology. Please call (619) 585-0476 to book.",
+    areas: ["Poway", "Rancho Bernardo", "Rancho Peñasquitos", "Carmel Mountain Ranch", "Sabre Springs", "Scripps Ranch", "4S Ranch", "Ramona"],
+    note: "Please call (619) 585-0476 before your visit to ask which tests are available at this office. Our Bonita office offers in-office echocardiography, stress testing, vascular ultrasound and Holter monitoring.",
+    nearbyAnswer: "Yes. The Poway office is a convenient choice for patients from Rancho Bernardo, Rancho Peñasquitos, Carmel Mountain Ranch, Sabre Springs, Scripps Ranch, 4S Ranch and Ramona. Call (619) 585-0476 or request a visit online to book an appointment.",
   },
   "northern-california": {
     title: "Cardiologist in Redding, CA",
@@ -37,7 +45,7 @@ export function faqsFor(id: string, l: (typeof LOCATIONS)[number], c: (typeof CO
     },
     {
       q: `Do you see patients from ${nearby}?`,
-      a: `Yes. This office regularly cares for patients from ${c.areas.join(", ")}. Call ${l.phone} or request a visit online to book an appointment.`,
+      a: c.nearbyAnswer ?? `Yes. This office regularly cares for patients from ${c.areas.join(", ")}. Call ${l.phone} or request a visit online to book an appointment.`,
     },
     {
       q: `What are the office hours?`,

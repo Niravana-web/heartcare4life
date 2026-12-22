@@ -75,6 +75,6 @@ Not sure who should check your legs in the first place? See our [cardiologist vs
 
 Dr. Vimal Nanavati, MD, FACC is board certified in cardiology and interventional cardiology, with 32 years in practice. He founded HeartCare4life in 1997.
 
-Vascular ultrasound, echocardiography, stress testing, and rhythm monitoring are performed in the office across all three practices: South San Diego (Bonita), North San Diego, and Redding.
+Vascular ultrasound, echocardiography, stress testing, and rhythm monitoring are performed in the office. We see patients in South San Diego (Bonita), North San Diego, Poway, and Redding.
 
 [Request an appointment online](/appointments/online), call South San Diego at (619) 585-0476 or Redding at (530) 433-5427, view all [locations](/locations), read about [Dr. Nanavati](/dr-vimal-nanavati), or browse our [FAQs](/faqs).

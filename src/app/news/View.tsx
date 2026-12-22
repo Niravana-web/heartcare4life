@@ -29,7 +29,7 @@ export default function NewsView({ description }: { description: string }) {
         ))}
         <section className="border-t border-ink pt-10 max-w-[75ch] leading-relaxed text-ink-muted" aria-labelledby="news-about">
           <h2 id="news-about" className="display mb-4 text-[1.75rem] text-navy">About Dr. Nanavati&apos;s work beyond the clinic</h2>
-          <p>Alongside patient care in Bonita, San Diego and Redding, Dr. Vimal Nanavati is active in organized medicine. Within the California Medical Association he has served as Chair of Cal-PAC since October 2024, and he chaired the Organized Medical Staff Section from 2020 to 2024. National meetings such as the American Medical Association bring physicians from every state together to work on the problems patients share, from access to care to the cost of medicines.</p>
+          <p>Alongside patient care in Bonita, San Diego, Poway and Redding, Dr. Vimal Nanavati is active in organized medicine. Within the California Medical Association he has served as Chair of Cal-PAC since October 2024, and he chaired the Organized Medical Staff Section from 2020 to 2024. National meetings such as the American Medical Association bring physicians from every state together to work on the problems patients share, from access to care to the cost of medicines.</p>
           <p className="mt-3">Read more about his training, credentials and leadership roles on the <Link href="/dr-vimal-nanavati" className="link-u">Dr. Vimal Nanavati</Link> page, or watch his talks on heart health on the <Link href="/videos" className="link-u">videos</Link> page. Journalists and event organizers can reach the practice through the <Link href="/contact" className="link-u">contact page</Link>.</p>
         </section>
       </div>

@@ -3,6 +3,7 @@
  "route": "/conditions/coronary-artery-disease",
  "title": "Coronary Artery Disease Symptoms and Treatment",
  "h1": "Coronary Artery Disease: Symptoms and Treatment",
+ "metaTitle": "Coronary Artery Disease Symptoms & Care",
  "description": "Coronary artery disease testing and treatment, from stress testing to stenting, with Dr. Vimal Nanavati, MD, FACC in Bonita, San Diego and Redding, CA.",
  "sourceUrl": "https://www.heartcare4life.com/coronary-artery-disease-interventional-cardiologist-bonita-redding-san-diego-ca/",
  "legacyUrls": [
@@ -96,6 +97,6 @@ Treatment for coronary artery disease starts with lifestyle changes and medicine
 
 See a cardiologist for exertional [chest pain](/conditions/chest-pain) or declining exercise tolerance. An elevated coronary calcium score is another reason. Evaluation is also worthwhile if you have diabetes, high cholesterol or high blood pressure. The same applies if a parent or sibling had early heart disease. [Request an appointment online](/appointments/online) or call the Bonita office at (619) 585-0476.
 
-[Dr. Vimal Nanavati, MD, FACC](/dr-vimal-nanavati) is board certified in cardiology and interventional cardiology. He has 32 years of experience. He founded Advanced Heart Care, Inc. in 1997. He sees patients at three [locations](/locations). The Bonita office is in South San Diego. It serves Chula Vista, Eastlake, Otay Ranch, National City, Spring Valley, Imperial Beach, San Ysidro and Coronado. The North San Diego office at 5190 Governor Dr serves University City, La Jolla, Clairemont and Mira Mesa. The Redding office serves Shasta County, Anderson, Red Bluff, Palo Cedro and Cottonwood.
+[Dr. Vimal Nanavati, MD, FACC](/dr-vimal-nanavati) is board certified in cardiology and interventional cardiology. He has 32 years of experience. He founded Advanced Heart Care, Inc. in 1997. He sees patients at four [locations](/locations). The Bonita office is in South San Diego. It serves Chula Vista, Eastlake, Otay Ranch, National City, Spring Valley, Imperial Beach, San Ysidro and Coronado. The North San Diego office at 5190 Governor Dr serves University City, La Jolla, Clairemont and Mira Mesa. The Poway office is at 15525 Pomerado Rd. The Redding office serves Shasta County, Anderson, Red Bluff, Palo Cedro and Cottonwood.
 
 [Other Related Diseases](/conditions)

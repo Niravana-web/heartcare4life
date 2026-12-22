@@ -16,7 +16,7 @@ export default function ContactView({ description }: { description: string }) {
       <JsonLd data={graph(webPageLd({ route: "/contact", title: "Contact Us", description: description, type: "ContactPage", about: { "@id": ID.org } }))} />
       <PageHeader eyebrow="HeartCare4life" title="Contact Us" lede="If you wish to be advised on the most appropriate treatment, please call the office nearest you to schedule an appointment, or request an appointment online. We are happy to hear from you." crumbs={[{ name: "Home", route: "/" }, { name: "Contact Us", route: "/contact" }]} />
       <div className="container-x py-14">
-        <div className="grid gap-10 md:grid-cols-3">
+        <div className="grid gap-10 md:grid-cols-2 xl:grid-cols-4">
           {LOCATIONS.map((l) => (
             <section key={l.id} id={l.id} className="scroll-mt-24 border-t border-rule-strong pt-6">
               <h2 className="m-0 font-serif text-[1.5rem] font-medium text-navy">{l.name}</h2>

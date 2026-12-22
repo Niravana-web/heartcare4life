@@ -26,7 +26,7 @@ With extensive experience in interventional cardiology, Dr. Nanavati performs mi
 
 Long-term heart health is the goal throughout. Dr. Nanavati works closely with patients on lifestyle modification, risk factor management, and ongoing monitoring. Through education, follow-up, and evidence-based treatment, he helps patients take an active role in their own cardiovascular health.
 
-You can [book an appointment online](/appointments/online) or see [our office locations](/locations) in Bonita, San Diego and Redding.
+You can [book an appointment online](/appointments/online) or see [our office locations](/locations) in Bonita, San Diego, Poway and Redding.
 
 ### Mission
 
@@ -38,7 +38,7 @@ To advocate for the patient with heart condition with knowledge and education. I
 
 ### Advanced Heart Care
 
-Dr. Nanavati leads Advanced Heart Care as its Chief Medical Officer. Patients know the practice as HeartCare4life. It has operated under his leadership since 1997, the year he came to California. Today it serves patients from offices in Bonita, San Diego and Redding. The practice is the center of his clinical work and the home of his cardiology and interventional cardiology practice.
+Dr. Nanavati leads Advanced Heart Care as its Chief Medical Officer. Patients know the practice as HeartCare4life. It has operated under his leadership since 1997, the year he came to California. Today it serves patients from offices in Bonita, San Diego, Poway and Redding. The practice is the center of his clinical work and the home of his cardiology and interventional cardiology practice.
 
 <!-- TODO: practice to confirm whether Advanced Heart Care was incorporated in 1995 or 1997; site-wide schema currently states 1997 -->
 

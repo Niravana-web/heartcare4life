@@ -2,7 +2,7 @@
 {
  "route": "/services/ptca",
  "title": "PTCA Medical Abbreviation: Balloon Angioplasty",
- "metaTitle": "PTCA Medical Abbreviation: Balloon Angioplasty",
+ "metaTitle": "PTCA Medical Abbreviation & Angioplasty",
  "h1": "PTCA (Percutaneous Transluminal Coronary Angioplasty)",
  "description": "PTCA uses a tiny balloon to reopen a narrowed heart artery. Learn who needs it, how to prepare, what the procedure feels like, and what recovery involves.",
  "sourceUrl": "https://www.heartcare4life.com/ptca-interventional-cardiologist-bonita-redding-san-diego-ca/",

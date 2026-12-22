@@ -85,4 +85,4 @@ Dr. Vimal Nanavati, MD, FACC is board certified in both cardiology and intervent
 
 Echocardiograms, stress tests, vascular ultrasound, Holter monitoring, and advanced lipid testing are done in the office. Catheter procedures are done at affiliated hospitals.
 
-[Request an appointment online](/appointments/online), call South San Diego at (619) 585-0476 or Redding at (530) 433-5427, view all [locations](/locations) including North San Diego, read about [Dr. Nanavati](/dr-vimal-nanavati), or browse our [FAQs](/faqs).
+[Request an appointment online](/appointments/online), call South San Diego at (619) 585-0476 or Redding at (530) 433-5427, view all [locations](/locations) including North San Diego and Poway, read about [Dr. Nanavati](/dr-vimal-nanavati), or browse our [FAQs](/faqs).

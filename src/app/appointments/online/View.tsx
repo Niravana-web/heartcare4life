@@ -8,7 +8,7 @@ import LocationsBlock from "@/components/LocationsBlock";
 import JsonLd from "@/components/JsonLd";
 import { graph, webPageLd } from "@/lib/seo";
 
-const LOCS = ["South San Diego (Bonita)", "North San Diego", "Northern California (Redding)", "Telehealth / virtual"];
+const LOCS = ["South San Diego (Bonita)", "North San Diego", "Poway", "Northern California (Redding)", "Telehealth / virtual"];
 
 export default function OnlineAppointmentView({ description }: { description: string }) {
   return (

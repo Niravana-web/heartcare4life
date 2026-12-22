@@ -14,7 +14,7 @@
 
 ## HeartCare4life
 
-If you wish to be advised on the most appropriate treatment, please call **South San Diego** / **Northern California** / **North San Diego** to schedule an appointment or request an appointment [online](/appointments/online).
+If you wish to be advised on the most appropriate treatment, please call **South San Diego** / **Northern California** / **North San Diego** / **Poway** to schedule an appointment or request an appointment [online](/appointments/online).
 
 We are happy to hear from you. Please contact us using the information below:
 

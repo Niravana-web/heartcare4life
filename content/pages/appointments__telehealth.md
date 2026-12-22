@@ -17,7 +17,7 @@ Virtual Interventional Cardiologist Consultations
 
 If you have been advised to undergo a heart procedure or have received a complex cardiovascular diagnosis, obtaining a cardiology second opinion can provide clarity and confidence before making important medical decisions.
 
-**[Dr. Nanavati](/dr-vimal-nanavati#Dr-Vimal-Nanavati)** offers comprehensive telemedicine second opinions in interventional cardiology for patients seeking expert review of their heart condition, diagnostic testing, or recommended treatment plan. Through a secure virtual consultation, patients can receive specialized guidance without traveling to our offices in Bonita or Redding, California.
+**[Dr. Nanavati](/dr-vimal-nanavati#Dr-Vimal-Nanavati)** offers comprehensive telemedicine second opinions in interventional cardiology for patients seeking expert review of their heart condition, diagnostic testing, or recommended treatment plan. Through a secure virtual consultation, patients can receive specialized guidance without traveling to our offices in California.
 
 ### Who Should Consider a Virtual Cardiology Second Opinion?
 

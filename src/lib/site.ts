@@ -6,7 +6,7 @@ export const SITE = {
   url: "https://www.heartcare4life.com",
   tagline: "Board Certified in Cardiology and Interventional Cardiology",
   description:
-    "Dr. Vimal Nanavati, MD, FACC, is a board-certified interventional cardiologist serving Bonita (South San Diego), Redding (Northern California) and North San Diego, CA. Diagnostic cardiology, coronary stenting, left atrial appendage closure, venous ablation, advanced lipid testing and telehealth second opinions.",
+    "Dr. Vimal Nanavati, MD, FACC, is a board-certified interventional cardiologist serving Bonita (South San Diego), North San Diego, Poway and Redding (Northern California), CA. Diagnostic cardiology, coronary stenting, left atrial appendage closure, venous ablation, advanced lipid testing and telehealth second opinions.",
   logo: "/images/heartcare4life-logo.png",
   ogImage: "/images/dr-vimal-nanavati-speaking.jpg", // photo chosen by Dr. Nanavati: JSON-LD image for the practice and offices
   shareImage: "/og/home?v=2", // 1200×630 social card: default og:image. Bump v when the card changes (LinkedIn caches by URL).
@@ -141,6 +141,21 @@ export const LOCATIONS: Location[] = [
     phoneHref: "tel:+16195850476",
     maps: "https://maps.app.goo.gl/6vNxnMM3yZousjau6",
     geo: { lat: 32.85698, lng: -117.18575 },
+  },
+  {
+    // Confirmed open by Dr. Nanavati 2026-12-23. Address from the practice NPI record.
+    id: "poway",
+    name: "Poway",
+    shortName: "Poway",
+    street: "15525 Pomerado Rd",
+    suite: "Ste E6",
+    city: "Poway",
+    state: "CA",
+    zip: "92064",
+    phone: "(619) 585-0476",
+    phoneHref: "tel:+16195850476",
+    maps: "https://www.google.com/maps/search/?api=1&query=15525+Pomerado+Rd+Ste+E6+Poway+CA+92064",
+    geo: { lat: 32.99591, lng: -117.05787 },
   },
 ];
 

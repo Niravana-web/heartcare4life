@@ -68,7 +68,7 @@ Results arrive on different schedules. An electrocardiogram is read immediately.
 
 Follow-up depends on what is found. Stable, well-controlled conditions are often reviewed every 6 to 12 months. A new symptom, a medication change, or a recent procedure calls for closer follow-up. We coordinate care with your primary care physician, so that everyone works from the same plan.
 
-Our Bonita office is at 180 Otay Lakes Rd Ste 110, Bonita, CA 91902, phone (619) 585-0476. We also see patients at 5190 Governor Dr, San Diego, CA 92122. Our Redding office is at 2510 Airpark Drive Ste 205, Redding, CA 96001, phone (530) 433-5427. Details for each are on our [locations page](/locations).
+Our Bonita office is at 180 Otay Lakes Rd Ste 110, Bonita, CA 91902, phone (619) 585-0476. We also see patients at 5190 Governor Dr, San Diego, CA 92122, and at 15525 Pomerado Rd Ste E6, Poway, CA 92064. Our Redding office is at 2510 Airpark Drive Ste 205, Redding, CA 96001, phone (530) 433-5427. Details for each are on our [locations page](/locations).
 
 ## Risks and safety
 
