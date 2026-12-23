@@ -11,7 +11,7 @@ import { LOCATIONS, HOURS } from "@/lib/site";
 
 const BLURB: Record<string, string> = {
   "south-san-diego": "Our South San Diego office in Bonita serves Chula Vista, National City, Eastlake, Otay Ranch, Spring Valley and the South Bay. Full in-office diagnostic testing including echocardiography, stress testing, vascular ultrasound and Holter monitoring.",
-  "north-san-diego": "Our North San Diego office on Governor Drive serves University City, La Jolla, Clairemont, Mira Mesa and central San Diego. Please call the South San Diego number to schedule.",
+  "north-san-diego": "Our North San Diego office on Governor Drive serves University City, La Jolla, Clairemont, Mira Mesa and central San Diego. Visits are by appointment only. Please call the South San Diego number to schedule.",
   "poway": "Our Poway office on Pomerado Road is convenient for Poway, Rancho Bernardo, Rancho Peñasquitos, Scripps Ranch and inland North San Diego County. Please call (619) 585-0476 to schedule.",
   "northern-california": "Dr. Nanavati was recruited to Redding in 1997 to build a quality cardiology program for the Northern Coast of California. The Airpark Drive office serves Redding, Shasta County, Anderson, Red Bluff and the surrounding communities, with selected Saturday hours.",
 };

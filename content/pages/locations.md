@@ -40,7 +40,7 @@ Redding, CA 96001
 
 North San Diego
 
-5190 Governor Dr,
+5190 Governor Dr, Ste 102,
 San Diego, CA 92122
 
 [Driving Directions](https://maps.app.goo.gl/dhbUkPsjf53NZr9q6)
@@ -51,5 +51,6 @@ San Diego, CA 92122
 
 Mon - Thu: 9:00 am - 5:00 pm
 Friday: 9:00 am - 12:00 pm
+Governor Dr office: by appointment only
 Saturday: Northern California only
 (Selected Saturdays only) Sunday: Closed

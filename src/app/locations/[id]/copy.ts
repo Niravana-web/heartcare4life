@@ -1,4 +1,4 @@
-import { LOCATIONS, HOURS } from "@/lib/site";
+import { LOCATIONS, hoursFor } from "@/lib/site";
 
 export const COPY: Record<string, { title: string; description: string; intro: string; areas: string[]; note: string; nearbyAnswer?: string }> = {
   "south-san-diego": {
@@ -10,8 +10,8 @@ export const COPY: Record<string, { title: string; description: string; intro: s
   },
   "north-san-diego": {
     title: "Cardiologist in University City, San Diego",
-    description: "HeartCare4life North San Diego: 5190 Governor Dr, San Diego, CA 92122. Call (619) 585-0476 to schedule with Dr. Vimal Nanavati, interventional cardiologist.",
-    intro: "Our North San Diego office on Governor Drive in University City serves La Jolla, Clairemont, Mira Mesa, Kearny Mesa and central San Diego. Scheduling for this office is handled by our South San Diego team, so please call (619) 585-0476 to book.",
+    description: "HeartCare4life North San Diego: 5190 Governor Dr, Ste 102, San Diego, CA 92122. By appointment only: call (619) 585-0476 to see Dr. Vimal Nanavati, cardiologist.",
+    intro: "Our North San Diego office on Governor Drive in University City serves La Jolla, Clairemont, Mira Mesa, Kearny Mesa and central San Diego. Visits are by appointment only. Scheduling for this office is handled by our South San Diego team, so please call (619) 585-0476 to book.",
     areas: ["University City", "La Jolla", "Clairemont", "Mira Mesa", "Kearny Mesa", "Pacific Beach", "Del Mar", "Sorrento Valley"],
     note: "Consultations, follow-up visits and preventive cardiology are offered at this location; diagnostic testing may be scheduled at our Bonita office.",
   },
@@ -49,7 +49,9 @@ export function faqsFor(id: string, l: (typeof LOCATIONS)[number], c: (typeof CO
     },
     {
       q: `What are the office hours?`,
-      a: HOURS.map((h) => `${h.days}: ${h.hours}`).join(". ") + ".",
+      a: l.appointmentOnly
+        ? `This office is open by appointment only, so please do not walk in. Call ${l.phone} to book a time.`
+        : hoursFor(l).map((h) => `${h.days}: ${h.hours}`).join(". ") + ".",
     },
     {
       q: `Which cardiology tests can be done at this office?`,

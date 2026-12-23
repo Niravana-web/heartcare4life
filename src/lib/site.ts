@@ -93,6 +93,8 @@ export type Location = {
   mapEmbed?: string;
   geo?: { lat: number; lng: number };
   saturdays?: boolean;
+  /** No fixed opening hours: the office opens for booked visits only. */
+  appointmentOnly?: boolean;
 };
 
 export const LOCATIONS: Location[] = [
@@ -134,6 +136,7 @@ export const LOCATIONS: Location[] = [
     name: "North San Diego",
     shortName: "North San Diego",
     street: "5190 Governor Dr",
+    suite: "Ste 102",
     city: "San Diego",
     state: "CA",
     zip: "92122",
@@ -141,9 +144,10 @@ export const LOCATIONS: Location[] = [
     phoneHref: "tel:+16195850476",
     maps: "https://maps.app.goo.gl/6vNxnMM3yZousjau6",
     geo: { lat: 32.85698, lng: -117.18575 },
+    appointmentOnly: true,
   },
   {
-    // Confirmed open by Dr. Nanavati 2026-12-23. Address from the practice NPI record.
+    // Office and address confirmed by the practice 2026-12-23.
     id: "poway",
     name: "Poway",
     shortName: "Poway",
@@ -164,7 +168,14 @@ export const HOURS = [
   { days: "Friday", hours: "9:00 am – 12:00 pm" },
   { days: "Saturday", hours: "Redding office only, by appointment on selected Saturdays — call (530) 433-5427" },
   { days: "Sunday", hours: "Closed" },
+  { days: "Governor Dr office", hours: "By appointment only — call (619) 585-0476" },
 ];
+
+/** Hours to show for one office. HOURS is the practice-wide list, with the Governor Dr exception as its last row. */
+export function hoursFor(l: Location) {
+  if (l.appointmentOnly) return [{ days: "All visits", hours: `By appointment only — call ${l.phone}` }];
+  return HOURS.filter((h) => h.days !== "Governor Dr office");
+}
 
 export const OPENING_SPEC = [
   { dayOfWeek: ["Monday", "Tuesday", "Wednesday", "Thursday"], opens: "09:00", closes: "17:00" },

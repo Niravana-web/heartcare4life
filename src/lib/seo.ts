@@ -95,10 +95,11 @@ export function locationLd(l: (typeof LOCATIONS)[number]) {
     ...(l.geo ? { geo: { "@type": "GeoCoordinates", latitude: l.geo.lat, longitude: l.geo.lng } } : {}),
     priceRange: "$$",
     hasMap: l.maps,
-    openingHoursSpecification: [
+    // An appointment-only office has no fixed hours, so none are claimed for it.
+    ...(l.appointmentOnly ? {} : { openingHoursSpecification: [
       ...OPENING_SPEC.map((s) => ({ "@type": "OpeningHoursSpecification", ...s })),
       ...(l.saturdays ? [{ "@type": "OpeningHoursSpecification", ...SATURDAY_SPEC }] : []),
-    ],
+    ] }),
     // Cardiovascular is the only cardiology member of the MedicalSpecialty
     // enumeration; "Cardiology" and "Interventional Cardiology" are free text and
     // were rejected as invalid enum values. The readable form lives in the copy.

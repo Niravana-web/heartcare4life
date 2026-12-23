@@ -223,7 +223,7 @@ Bonita, CA 91902
 Phone: (619) 585-0476
 
 **North San Diego**
-5190 Governor Dr
+5190 Governor Dr, Ste 102
 San Diego, CA 92122
 
 **Poway**
@@ -236,6 +236,6 @@ Phone: (619) 585-0476
 Redding, CA 96001
 Phone: (530) 433-5427
 
-Office hours are Monday through Thursday, 9:00 am to 5:00 pm, and Friday, 9:00 am to 12:00 pm. Selected Saturdays are available in Redding by appointment.
+Office hours are Monday through Thursday, 9:00 am to 5:00 pm, and Friday, 9:00 am to 12:00 pm. Selected Saturdays are available in Redding by appointment. The Governor Dr office is by appointment only.
 
 **A printed copy of our full Notice of Privacy Practices is available at any of our offices on request, at no charge.**

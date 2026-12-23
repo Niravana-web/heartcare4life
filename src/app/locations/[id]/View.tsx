@@ -6,7 +6,7 @@ import PageHeader from "@/components/PageHeader";
 import Cta from "@/components/Cta";
 import JsonLd from "@/components/JsonLd";
 import { graph, webPageLd, faqLd, ID, locationLd } from "@/lib/seo";
-import { LOCATIONS, HOURS } from "@/lib/site";
+import { LOCATIONS, hoursFor } from "@/lib/site";
 import { COPY, faqsFor } from "./copy";
 
 export default function LocationView({ id, services }: { id: string; services: { route: string; h1: string }[] }) {
@@ -24,7 +24,7 @@ export default function LocationView({ id, services }: { id: string; services: {
           <p className="mt-3"><a href={l.phoneHref} className="link-u text-[1.25rem] font-semibold text-ink">{l.phone}</a></p>
           <div className="mt-5 flex flex-wrap gap-3"><Link href="/appointments/online" className="btn-primary">Book an appointment</Link><a href={l.maps} target="_blank" rel="noopener" className="btn-secondary">Driving directions</a></div>
           <h2 className="display mt-10 text-[1.75rem]">Hours</h2>
-          <ul className="m-0 mt-4 list-none p-0">{HOURS.map((h) => (<li key={h.days} className="flex justify-between gap-6 border-b border-rule py-2 text-[.95rem]"><span className="font-semibold">{h.days}</span><span className="text-ink-muted">{h.hours}</span></li>))}</ul>
+          <ul className="m-0 mt-4 list-none p-0">{hoursFor(l).map((h) => (<li key={h.days} className="flex justify-between gap-6 border-b border-rule py-2 text-[.95rem]"><span className="font-semibold">{h.days}</span><span className="text-ink-muted">{h.hours}</span></li>))}</ul>
           <p className="mt-4 text-[.95rem] text-ink-muted">{c.note}</p>
           <h2 className="display mt-10 text-[1.75rem]">Communities we serve from this office</h2>
           <p className="mt-3 leading-relaxed text-ink-muted">{c.areas.join(" · ")}</p>

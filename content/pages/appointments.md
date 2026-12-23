@@ -26,7 +26,7 @@ There is more than one way to see Dr. Nanavati, and the right one depends on why
 
 We see patients in Bonita and South San Diego, in North San Diego, in Poway, and in Redding. Selected Saturdays are available in Redding by appointment. See [our locations](/locations) for addresses and directions.
 
-Call **(619) 585-0476** for the San Diego area or **(530) 433-5427** for Redding. Office hours are Monday through Thursday, 9:00 am to 5:00 pm, and Friday, 9:00 am to 12:00 pm.
+Call **(619) 585-0476** for the San Diego area or **(530) 433-5427** for Redding. Office hours are Monday through Thursday, 9:00 am to 5:00 pm, and Friday, 9:00 am to 12:00 pm. The Governor Dr office in San Diego is by appointment only.
 
 ## Before You Book
 

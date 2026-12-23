@@ -63,7 +63,7 @@ Tell us the page address, what you were trying to do, and what happened. If you 
 
 We aim to respond to accessibility reports within five business days. If we cannot fix a problem right away, we will tell you and give you another way to get the information or service you need in the meantime.
 
-Office hours are Monday through Thursday, 9:00 am to 5:00 pm, and Friday, 9:00 am to 12:00 pm.
+Office hours are Monday through Thursday, 9:00 am to 5:00 pm, and Friday, 9:00 am to 12:00 pm. The Governor Dr office in San Diego is by appointment only.
 
 ## Feedback
 
