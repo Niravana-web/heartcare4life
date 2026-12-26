@@ -9,7 +9,7 @@ const dir = path.join(root, "content", "pages");
 const files = fs.readdirSync(dir).filter((f) => f.endsWith(".md"));
 
 const pages = files.map((f) => {
-  const raw = fs.readFileSync(path.join(dir, f), "utf8");
+  const raw = fs.readFileSync(path.join(dir, f), "utf8").replace(/\r\n/g, "\n");
   const m = raw.match(/^---\n([\s\S]*?)\n---\n([\s\S]*)$/);
   assert.ok(m, `${f}: frontmatter fences not found`);
   let fm;
@@ -30,6 +30,8 @@ const EXTRA = new Set([
   "/patient-info", "/feedback", "/tell-a-friend", "/appointments/online",
   "/appointments/general", "/dr-vimal-nanavati",
 ]);
+
+for (const n of JSON.parse(fs.readFileSync(path.join(root, "content", "news.json"), "utf8"))) EXTRA.add(`/news/${n.slug}`);
 
 const fails = [];
 const warns = [];

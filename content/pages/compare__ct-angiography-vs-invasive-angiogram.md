@@ -77,6 +77,10 @@ No. A CT angiogram is a CT with contrast timed and set up to show the blood vess
 
 A coronary angiogram is the main part of a heart catheterization. During cardiac cath a catheter is passed to the heart, and contrast is injected so X-ray pictures show the blood vessels. The same procedure can measure pressures, check a heart valve, and, if a blockage is found, open it with a stent.
 
+### What is the difference between a CT scan and a CTA?
+
+A CTA is a type of CT scan. A regular CT scan takes pictures of organs, bones and soft tissue, with or without contrast dye. A CTA (CT angiography) always uses contrast dye, and the pictures are timed to show the inside of the blood vessels.
+
 ### What is angiography?
 
 Angiography is imaging of the blood vessels using contrast dye. The picture itself is called an angiogram. It can be done with a CT (computed tomography) scanner or with a catheter and X-ray.

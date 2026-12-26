@@ -90,6 +90,10 @@ It is a computed tomography (CT) scan of the coronary arteries. Contrast dye is 
 
 No. A calcium score is a quick CT without dye that measures calcified plaque. Coronary CT angiography uses dye and shows the inside of the arteries as well.
 
+### What does a calcium score mean?
+
+A coronary calcium score measures how much calcified plaque is in the heart arteries. A score of 0 means none was seen. Scores of 1 to 99 are mild, 100 to 399 moderate, and 400 or more a large amount. A higher score means a higher risk of a heart attack. A score of 0 does not rule out soft plaque, so new chest pain still needs to be checked.
+
 ### What are the risks of a CT coronary angiogram?
 
 The main ones are radiation exposure, an allergic reaction to the contrast dye, and strain on the kidneys in people with kidney disease. Tell the team about allergies, kidney problems, diabetes medicines and possible pregnancy.

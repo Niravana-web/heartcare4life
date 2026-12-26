@@ -81,6 +81,10 @@ Staff trained in cardiac emergencies stay with you the whole time. Tell them rig
 
 ## Common questions
 
+### What is a nuclear treadmill stress test?
+
+It is a nuclear stress test in which you walk on a treadmill to make the heart work harder. A small amount of tracer is injected at peak exercise, and a camera then shows how well blood reaches the heart muscle. If you cannot walk well enough, a medicine takes the place of the treadmill. See how it compares with a plain [treadmill test](/compare/treadmill-vs-nuclear-stress-test).
+
 ### How long does a nuclear stress test take?
 
 Plan on three to four hours. Two sets of pictures are taken, one at rest and one after stress, with a waiting period in between while the tracer settles in the heart muscle. The exercise or medication part itself lasts only about 10 minutes.
@@ -92,6 +96,10 @@ No. Avoid caffeine for 24 hours before the test, including coffee, tea, soda, ch
 ### What does a nuclear stress test show?
 
 It shows how well blood flows through the heart arteries into the heart muscle. An area that gets enough blood at rest but too little under stress suggests a narrowed artery from coronary artery disease (CAD). An area that is low in both sets of pictures can mean scar from an old heart attack. The test also measures how strongly the heart pumps, and the ECG during the test shows the heart rhythm.
+
+### What is the difference between a cardiac PET and a nuclear stress test?
+
+A cardiac PET stress test is one type of nuclear stress test. The other common type uses a SPECT camera. Both compare blood flow to the heart muscle at rest and under stress. PET pictures are usually sharper, which can help in people with a larger body size, and the scan is often shorter. PET is offered in fewer places, and the stress part is usually done with medicine instead of a treadmill.
 
 ### Is nuclear cardiology stress testing safe?
 

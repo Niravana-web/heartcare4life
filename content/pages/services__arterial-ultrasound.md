@@ -90,6 +90,10 @@ When part of the picture is missing, CT or MR angiography usually fills it in. R
 
 ## Common questions
 
+### What is a Doppler for arteries?
+
+A Doppler for arteries is an ultrasound that measures how blood moves through the arteries, most often in the legs. It finds arteries that are narrowed or blocked. A Doppler for veins is a different test that looks for blood clots and leaking valves. For that one, see [venous ultrasound](/services/venous-ultrasound).
+
 ### How long does an arterial Doppler test take?
 
 Most arterial Doppler ultrasound tests take 30 to 60 minutes, depending on how many arteries are checked in the legs or arms. There is no recovery time, and you can drive yourself home.
