@@ -98,7 +98,7 @@ Typically two to six hours, depending on how the artery is closed. Lying flat wi
 
 ### When should I call after a femoral angiogram?
 
-Call for growing swelling, fever, or a cold, numb or painful leg. If the site is bleeding, press on it firmly and call 911 if it does not stop.
+Call right away for growing swelling, a new lump, fever or drainage. If the site is bleeding, press on it firmly and call 911 if it does not stop. A leg that suddenly turns cold, pale, numb or very painful is also an emergency, so call 911.
 
 ## Related services and conditions
 

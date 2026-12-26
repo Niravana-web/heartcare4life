@@ -89,7 +89,7 @@ An exercise ABI repeats the ankle pressures right after you walk on a treadmill 
 
 ### Who should have an ABI test?
 
-Anyone with leg pain or cramping on walking, foot wounds that heal slowly, or cold, pale feet. It is also used to screen people at higher risk of peripheral artery disease: smokers, people with diabetes, high blood pressure or high cholesterol, and adults over 65.
+Anyone with leg pain or cramping on walking, foot wounds that heal slowly, or cold, pale feet. It is also used to screen people at higher risk of peripheral artery disease: smokers, people with diabetes, high blood pressure or high cholesterol, and adults 65 and older.
 
 ### How is the ankle brachial index calculated?
 

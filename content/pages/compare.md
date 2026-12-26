@@ -29,7 +29,7 @@ Nothing here replaces an examination. The same symptom can mean different things
 | [EKG (ECG)](/services/electrocardiogram-ecg-ekg) | Heart rhythm and electrical signals | About 5 minutes for the tracing |
 | [Echocardiogram](/services/echocardiogram) | Pumping strength, valves and chambers | 30 to 60 minutes |
 | [Treadmill stress test](/services/treadmill-stress-test) | How the heart responds to exercise | About an hour |
-| [Nuclear stress test](/services/nuclear-stress-test) | Blood flow to the heart muscle | Ask when you book |
+| [Nuclear stress test](/services/nuclear-stress-test) | Blood flow to the heart muscle | 3 to 4 hours |
 | [Holter monitor](/services/holter-monitoring) | Every heartbeat for 24 to 48 hours | 20 to 30 minutes for the fitting |
 | [Coronary CT angiography](/services/coronary-ct-angiography) | Plaque and narrowing in the heart arteries | 1 to 2 hours |
 | [Carotid ultrasound](/services/carotid-ultrasound-doppler) | Narrowing in the neck arteries | About 45 minutes |

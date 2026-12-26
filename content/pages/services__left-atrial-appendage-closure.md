@@ -97,7 +97,7 @@ It is considered for people with atrial fibrillation not caused by a heart valve
 
 ### Can I stop blood thinners after LAA closure?
 
-Not right away. Blood-thinning medicine is usually continued for a period, commonly around 45 days, while tissue grows over the device. Follow-up imaging then guides the next step. See [LAA closure vs blood thinners](/compare/watchman-vs-blood-thinners).
+Not right away. You will need a blood thinner, or two antiplatelet medicines, for a period while tissue grows over the device, commonly around 45 days. Follow-up imaging then guides the next step, which is often aspirin or another antiplatelet medicine. See [LAA closure vs blood thinners](/compare/watchman-vs-blood-thinners).
 
 ## Related services and conditions
 

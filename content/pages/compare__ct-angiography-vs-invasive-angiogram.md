@@ -71,7 +71,7 @@ One rule guides all of it. Do not enter an artery unless what you learn will cha
 
 ### Is a CT angiogram the same as a CT with contrast?
 
-No. A CT angiogram is a CT with contrast timed and set up to show the blood vessels in fine cross sections. A routine CT with contrast looks at organs. A coronary CT angiogram also slows the heart rate and takes pictures in step with the heartbeat to show the heart arteries.
+No. A CT angiogram is a CT with contrast timed and set up to show the blood vessels in fine cross sections. A routine CT with contrast looks at organs. For a coronary CT angiogram, you may be given medicine to slow your heart rate, and the pictures are taken in step with the heartbeat to show the heart arteries.
 
 ### Is an angiogram the same as a cardiac cath?
 

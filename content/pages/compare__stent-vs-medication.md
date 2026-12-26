@@ -77,7 +77,7 @@ Often, yes. For stable symptoms, medicines plus lifestyle changes are a proven f
 
 ### Does a stent prevent a future heart attack?
 
-During a heart attack, a stent saves heart muscle. In stable disease, large studies have not shown that adding a stent to good medical treatment prevents death overall, but it can relieve angina better. Medicines are still needed either way.
+During a heart attack, a stent saves heart muscle. In stable disease, large studies have not shown that adding a stent to good medical treatment lowers the overall risk of a heart attack or death for most patients. It can relieve angina better. Medicines are still needed either way.
 
 ### Do I still need medicine after a stent?
 

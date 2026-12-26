@@ -56,7 +56,7 @@ Most heart attacks happen when plaque in a coronary artery breaks open and a blo
 
 ### What happens during a heart attack?
 
-A heart attack, or myocardial infarction, happens when a blood clot blocks one of the coronary arteries that feed the heart muscle. It usually starts at plaque left by coronary artery disease. Without blood flow, that part of the muscle begins to die within minutes, so fast treatment saves heart muscle.
+A heart attack, or myocardial infarction, happens when a blood clot blocks one of the coronary arteries that feed the heart muscle. It usually starts at plaque left by coronary artery disease. Without blood flow, that part of the muscle begins to die within minutes, so fast treatment saves heart muscle. Call 911 at the first signs, and do not drive yourself.
 
 ### How can I find out my own risk?
 

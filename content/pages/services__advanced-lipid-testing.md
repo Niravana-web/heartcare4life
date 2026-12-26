@@ -83,7 +83,7 @@ ApoB is a protein found on each particle that can build plaque, including low-de
 
 ### Who should ask about advanced lipid testing?
 
-It is most useful when a standard result does not settle the question. Examples are a family history of early heart attack, diabetes, high triglycerides, or plaque on a scan despite normal cholesterol. Lp(a) is mostly inherited, so many people need it measured only once.
+It is most useful when a standard result does not settle the question. Examples are a family history of early heart attack, diabetes, high triglycerides, or plaque on a scan despite normal cholesterol. The [2026 ACC/AHA cholesterol guideline](https://newsroom.heart.org/news/accaha-issue-updated-guideline-for-managing-lipids-cholesterol) advises every adult to have Lp(a) measured at least once. It is mostly inherited, so most people do not need it repeated.
 
 ### Is this different from good and bad cholesterol?
 

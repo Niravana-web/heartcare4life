@@ -23,7 +23,7 @@ A camera then photographs blood flow in the heart muscle at rest and at peak str
 | What it involves | You walk on a treadmill at rising speed and incline. EKG, blood pressure, and symptoms are recorded throughout. | A radioactive tracer is injected through an IV. A camera images blood flow at rest and at peak stress, with exercise or medication. |
 | Where it is done | In the office at HeartCare4life, with a physician present throughout. | A nuclear imaging suite, because a gamma camera and licensed tracer handling are required. |
 | Anesthesia or sedation | None. | None. If you cannot walk, a medication such as regadenoson or dobutamine simulates exertion. |
-| Typical recovery | None. Roughly 30 to 45 minutes total, then you drive yourself home. | None, but plan on two to four hours because of rest and stress imaging sets. Drink fluids afterward. |
+| Typical recovery | None. Roughly 30 to 45 minutes total, then you drive yourself home. | None, but plan on three to four hours because of rest and stress imaging sets. Drink fluids afterward. |
 | Best suited for | Patients who can walk on a treadmill and have a readable resting EKG. | Patients who cannot exercise, have an abnormal baseline EKG, or need the location and size of ischemia measured. |
 
 ## Treadmill stress testing in detail

@@ -91,7 +91,7 @@ Risk factors for CAD include high blood pressure, high LDL cholesterol, diabetes
 
 ### What is the treatment for coronary artery disease?
 
-Treatment for coronary artery disease starts with lifestyle changes and medicines: statins to lower cholesterol, aspirin or other blood thinners, and drugs to control blood pressure and angina. When a blockage keeps limiting blood flow, the artery can be reopened with [angioplasty](/services/angioplasty) and [stenting](/services/coronary-stenting), or bypassed with surgery. Over years, untreated CAD can weaken the heart so it can't pump as well, which is why steady follow-up matters.
+Treatment for coronary artery disease starts with lifestyle changes and medicines: statins to lower cholesterol, aspirin or another antiplatelet medicine when your doctor advises it, and drugs to control blood pressure and angina. When a blockage keeps limiting blood flow, the artery can be reopened with [angioplasty](/services/angioplasty) and [stenting](/services/coronary-stenting), or bypassed with surgery. Over years, untreated CAD can weaken the heart so it can't pump as well, which is why steady follow-up matters.
 
 ### Is CAD the same as cardiovascular disease?
 

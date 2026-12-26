@@ -86,7 +86,7 @@ A cardiac PET scan stress test measures blood flow to the heart muscle at rest a
 
 ### How is a PET stress test different from a nuclear stress test?
 
-Both evaluate blood flow to the heart. PET uses a different tracer and camera. Its pictures are often sharper, which can help in larger patients or when an earlier test was unclear. A [nuclear stress test](/services/nuclear-stress-test) is more widely available.
+PET is one type of nuclear stress test. The more common type uses a SPECT camera. Both evaluate blood flow to the heart, but PET uses a different tracer and camera. Its pictures are often sharper, which can help in larger patients or when an earlier test was unclear. The standard [nuclear stress test](/services/nuclear-stress-test) is more widely available.
 
 ### How long does a PET stress test take?
 
